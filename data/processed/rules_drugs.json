@@ -1,0 +1,1018 @@
+[
+  {
+    "drug": "ibuprofen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "allergic reaction",
+    "target_type": "allergy",
+    "quote": "an allergic reaction to any other pain reliever/fever reducer",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (do_not_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "pain reliever/fever reducer",
+    "target_type": "medication",
+    "quote": "any other pain reliever/fever reducer",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (do_not_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "heart surgery",
+    "target_type": "condition",
+    "quote": "right before or after heart surgery",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (do_not_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "stomach bleeding warning",
+    "target_type": "condition",
+    "quote": "Ask a doctor before use if stomach bleeding warning applies to you",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "heartburn",
+    "target_type": "symptom",
+    "quote": "you have a history of stomach problems, such as heartburn",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "high blood pressure",
+    "target_type": "condition",
+    "quote": "you have high blood pressure",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "heart disease",
+    "target_type": "condition",
+    "quote": "heart disease",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "liver cirrhosis",
+    "target_type": "condition",
+    "quote": "liver cirrhosis",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "kidney disease",
+    "target_type": "condition",
+    "quote": "kidney disease",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "asthma",
+    "target_type": "condition",
+    "quote": "asthma",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "stroke",
+    "target_type": "condition",
+    "quote": "or had a stroke",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "diuretic",
+    "target_type": "medication",
+    "quote": "you are taking a diuretic",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "pain relievers or fever reducers",
+    "target_type": "medication",
+    "quote": "problems or serious side effects from taking pain relievers or fever reducers",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "serious condition",
+    "target_type": "condition",
+    "quote": "for any serious condition",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "aspirin for heart attack or stroke",
+    "target_type": "medication",
+    "quote": "taking aspirin for heart attack or stroke",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "ibuprofen",
+    "target_type": "medication",
+    "quote": "because ibuprofen may decrease this benefit of aspirin",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "other drug",
+    "target_type": "medication",
+    "quote": "taking any other drug",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "stomach bleeding",
+    "target_type": "condition",
+    "quote": "signs of stomach bleeding",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "feel faint",
+    "target_type": "symptom",
+    "quote": "feel faint",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "bloody or black stools",
+    "target_type": "symptom",
+    "quote": "have bloody or black stools",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "vomit blood",
+    "target_type": "symptom",
+    "quote": "vomit blood",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "stomach pain",
+    "target_type": "symptom",
+    "quote": "have stomach pain that does not get better",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "chest pain",
+    "target_type": "symptom",
+    "quote": "chest pain",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "slurred speech",
+    "target_type": "symptom",
+    "quote": "slurred speech",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "trouble breathing",
+    "target_type": "symptom",
+    "quote": "trouble breathing",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "leg swelling",
+    "target_type": "symptom",
+    "quote": "leg swelling",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "weakness in one part or side of body",
+    "target_type": "symptom",
+    "quote": "weakness in one part or side of body",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "pain gets worse or lasts more than 10 days",
+    "target_type": "symptom",
+    "quote": "pain gets worse or lasts more than 10 days",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "fever gets worse or lasts more than 3 days",
+    "target_type": "symptom",
+    "quote": "fever gets worse or lasts more than 3 days",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "redness or swelling is present in the painful area",
+    "target_type": "symptom",
+    "quote": "redness or swelling is present in the painful area",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "ibuprofen",
+    "relation": "STOP_USE_IF",
+    "target": "new symptoms appear",
+    "target_type": "symptom",
+    "quote": "any new symptoms appear",
+    "source": "openFDA label 00653b7c-7099-487e-9a01-e89781c21323 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "allergic reaction",
+    "target_type": "allergy",
+    "quote": "an allergic reaction to any other pain reliever/fever reducer",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (do_not_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "pain reliever/fever reducer",
+    "target_type": "medication",
+    "quote": "any other pain reliever/fever reducer",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (do_not_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "heart surgery",
+    "target_type": "condition",
+    "quote": "right before or after heart surgery",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (do_not_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "stomach bleeding warning",
+    "target_type": "condition",
+    "quote": "Ask a doctor before use if the stomach bleeding warning applies to you",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "history of stomach problems, such as heartburn",
+    "target_type": "condition",
+    "quote": "you have a history of stomach problems, such as heartburn",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "high blood pressure",
+    "target_type": "condition",
+    "quote": "you have high blood pressure",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "heart disease",
+    "target_type": "condition",
+    "quote": "heart disease",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "liver cirrhosis",
+    "target_type": "condition",
+    "quote": "liver cirrhosis",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "kidney disease",
+    "target_type": "condition",
+    "quote": "kidney disease",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "diuretic",
+    "target_type": "medication",
+    "quote": "you are taking a diuretic",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "problems or serious side effects from taking pain relievers or fever reducers",
+    "target_type": "condition",
+    "quote": "you have problems or serious side effects from taking pain relievers or fever reducers",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "asthma",
+    "target_type": "condition",
+    "quote": "you have asthma",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "serious condition",
+    "target_type": "condition",
+    "quote": "for any serious condition",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "drug",
+    "target_type": "medication",
+    "quote": "taking any other drug",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "stomach bleeding",
+    "target_type": "condition",
+    "quote": "signs of stomach bleeding",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "feel faint",
+    "target_type": "symptom",
+    "quote": "feel faint",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "vomit blood",
+    "target_type": "symptom",
+    "quote": "vomit blood",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "bloody or black stools",
+    "target_type": "symptom",
+    "quote": "have bloody or black stools",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "stomach pain",
+    "target_type": "symptom",
+    "quote": "stomach pain that does not get better",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "chest pain",
+    "target_type": "symptom",
+    "quote": "chest pain",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "trouble breathing",
+    "target_type": "symptom",
+    "quote": "trouble breathing",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "weakness in one part or side of body",
+    "target_type": "symptom",
+    "quote": "weakness in one part or side of body",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "slurred speech",
+    "target_type": "symptom",
+    "quote": "slurred speech",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "leg swelling",
+    "target_type": "symptom",
+    "quote": "leg swelling",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "difficulty swallowing",
+    "target_type": "symptom",
+    "quote": "have difficulty swallowing",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "pill is stuck in your throat",
+    "target_type": "symptom",
+    "quote": "it feels like the pill is stuck in your throat",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "redness or swelling",
+    "target_type": "symptom",
+    "quote": "redness or swelling is present in the painful area",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "naproxen",
+    "relation": "STOP_USE_IF",
+    "target": "fever",
+    "target_type": "condition",
+    "quote": "fever gets worse or lasts more than 3 days",
+    "source": "openFDA label 002052df-83ac-4efd-926c-b60a8f64cec4 (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "aspirin",
+    "target_type": "allergy",
+    "quote": "if you are allergic to aspirin",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (do_not_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "pain reliever/fever reducer",
+    "target_type": "allergy",
+    "quote": "or any other pain reliever/fever reducer",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (do_not_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "this product",
+    "target_type": "allergy",
+    "quote": "to his product or any of its ingredients",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (do_not_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "stomach bleeding warning",
+    "target_type": "condition",
+    "quote": "Ask a doctor before use if stomach bleeding warning applies to you",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "heartburn",
+    "target_type": "symptom",
+    "quote": "you have a history of stomach problems, such as heartburn",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "high blood pressure",
+    "target_type": "condition",
+    "quote": "you have high blood pressure",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "diuretic",
+    "target_type": "medication",
+    "quote": "you are taking a diuretic",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "asthma",
+    "target_type": "condition",
+    "quote": "you have asthma",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "prescription drug",
+    "target_type": "medication",
+    "quote": "if you are taking a prescription drug",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "gout",
+    "target_type": "condition",
+    "quote": "for gout",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "diabetes",
+    "target_type": "condition",
+    "quote": "diabetes",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "arthritis",
+    "target_type": "condition",
+    "quote": "arthritis",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "allergic reaction",
+    "target_type": "allergy",
+    "quote": "Stop use and ask a doctor if an allergic reaction occurs.",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "medical help right away",
+    "target_type": "other",
+    "quote": "Seek medical help right away.",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "signs of stomach bleeding",
+    "target_type": "symptom",
+    "quote": "you experience any of the following signs of stomach bleeding:",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "feel faint",
+    "target_type": "symptom",
+    "quote": "feel faint",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "vomit blood",
+    "target_type": "symptom",
+    "quote": "vomit blood",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "bloody or black stool",
+    "target_type": "symptom",
+    "quote": "have bloody or black stool",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "stomach pain that does not get better",
+    "target_type": "symptom",
+    "quote": "have stomach pain that does not get better",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "pain gets worse or lasts more than 10 days",
+    "target_type": "symptom",
+    "quote": "pain gets worse or lasts more than 10 days",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "redness or swelling is present",
+    "target_type": "symptom",
+    "quote": "redness or swelling is present",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "ringing in the ears or loss of hearing occurs",
+    "target_type": "symptom",
+    "quote": "ringing in the ears or loss of hearing occurs",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "new symptoms occur",
+    "target_type": "symptom",
+    "quote": "new symptoms occur",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "aspirin",
+    "relation": "STOP_USE_IF",
+    "target": "serious condition",
+    "target_type": "other",
+    "quote": "These could be signs of a serious condition",
+    "source": "openFDA label 0058175f-3474-40c3-a046-6cfaec86d84b (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "acetaminophen",
+    "target_type": "medication",
+    "quote": "acetaminophen",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (do_not_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "inactive ingredients",
+    "target_type": "other",
+    "quote": "any of the inactive ingredients in this product",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (do_not_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "allergy",
+    "target_type": "allergy",
+    "quote": "are allergic to acetaminophen or any of the inactive ingredients in this product",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (do_not_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "drug containing acetaminophen",
+    "target_type": "medication",
+    "quote": "any other drug containing acetaminophen (prescription or nonprescription)",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (do_not_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "DO_NOT_USE_IF",
+    "target": "doctor",
+    "target_type": "other",
+    "quote": "ask a doctor",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (do_not_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "liver disease",
+    "target_type": "condition",
+    "quote": "if you have liver disease.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (ask_doctor)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "blood thinning drug",
+    "target_type": "medication",
+    "quote": "the blood thinning drug warfarin",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "warfarin",
+    "target_type": "medication",
+    "quote": "warfarin",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "stop use and ask a doctor",
+    "target_type": "other",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "new symptoms occur",
+    "target_type": "symptom",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "pain gets worse",
+    "target_type": "symptom",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "pain lasts more than 10 days",
+    "target_type": "symptom",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "fever gets worse",
+    "target_type": "symptom",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "fever lasts more than 3 days",
+    "target_type": "symptom",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "redness or swelling",
+    "target_type": "symptom",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "acetaminophen",
+    "relation": "STOP_USE_IF",
+    "target": "serious condition",
+    "target_type": "other",
+    "quote": "Stop use and ask a doctor if new symptoms occur pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present These could be signs of a serious condition.",
+    "source": "openFDA label 0005aafa-08f8-4990-a54d-cc097195708f (stop_use)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "DO_NOT_USE_IF",
+    "target": "diphenhydramine",
+    "target_type": "medication",
+    "quote": "any other product containing diphenhydramine",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (do_not_use)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "DO_NOT_USE_IF",
+    "target": "sleepy",
+    "target_type": "symptom",
+    "quote": "Do not use to make a child sleepy",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (do_not_use)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "breathing problem",
+    "target_type": "condition",
+    "quote": "a breathing problem such as emphysema or chronic bronchitis",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "emphysema",
+    "target_type": "condition",
+    "quote": "a breathing problem such as emphysema or chronic bronchitis",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "chronic bronchitis",
+    "target_type": "condition",
+    "quote": "a breathing problem such as emphysema or chronic bronchitis",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "glaucoma",
+    "target_type": "condition",
+    "quote": "glaucoma",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "difficulty in urination",
+    "target_type": "symptom",
+    "quote": "difficulty in urination due to enlargement of the prostate gland",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "enlargement of the prostate gland",
+    "target_type": "condition",
+    "quote": "difficulty in urination due to enlargement of the prostate gland",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "sedatives",
+    "target_type": "medication",
+    "quote": "if you are taking sedatives",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "diphenhydramine",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "tranquilizers",
+    "target_type": "medication",
+    "quote": "or tranquilizers",
+    "source": "openFDA label 00f89eee-0edc-40dc-9297-8645afb91004 (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "DO_NOT_USE_IF",
+    "target": "bloody or black stool",
+    "target_type": "symptom",
+    "quote": "do not use if you have bloody or black stool",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (do_not_use)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "fever",
+    "target_type": "symptom",
+    "quote": "\u2022 fever",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (ask_doctor)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "mucus in the stool",
+    "target_type": "symptom",
+    "quote": "\u2022 mucus in the stool",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (ask_doctor)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "history of liver disease",
+    "target_type": "condition",
+    "quote": "\u2022 a history of liver disease",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (ask_doctor)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "history of abnormal heart rhythm",
+    "target_type": "condition",
+    "quote": "\u2022 a history of abnormal heart rhythm",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (ask_doctor)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "prescription drug",
+    "target_type": "medication",
+    "quote": "Ask a doctor or pharmacist before use if you are taking a prescription drug.",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "ASK_DOCTOR_IF",
+    "target": "loperamide",
+    "target_type": "medication",
+    "quote": "Loperamide may interact with certain prescription drugs.",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (ask_doctor_or_pharmacist)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "STOP_USE_IF",
+    "target": "symptoms",
+    "target_type": "symptom",
+    "quote": "symptoms get worse",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (stop_use)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "STOP_USE_IF",
+    "target": "diarrhea",
+    "target_type": "symptom",
+    "quote": "diarrhea lasts for more than 2 days",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (stop_use)"
+  },
+  {
+    "drug": "loperamide",
+    "relation": "STOP_USE_IF",
+    "target": "abdominal swelling or bulging",
+    "target_type": "symptom",
+    "quote": "you get abdominal swelling or bulging",
+    "source": "openFDA label 01964f8a-f05c-4f72-9530-e0cffd981ffa (stop_use)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "serious hypersensitivity reaction",
+    "target_type": "condition",
+    "quote": "serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome)",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "anaphylaxis",
+    "target_type": "condition",
+    "quote": "anaphylaxis",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "stevens-johnson syndrome",
+    "target_type": "condition",
+    "quote": "Stevens-Johnson syndrome",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "amoxicillin tablets",
+    "target_type": "medication",
+    "quote": "amoxicillin tablets",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "\u03b2-lactam antibacterial drugs",
+    "target_type": "medication",
+    "quote": "other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins)",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "penicillins",
+    "target_type": "medication",
+    "quote": "penicillins",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "cephalosporins",
+    "target_type": "medication",
+    "quote": "cepha\u200cl\u200co\u200csp\u200cor\u200ci\u200cns",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  },
+  {
+    "drug": "amoxicillin",
+    "relation": "DO_NOT_USE_IF",
+    "target": "history of a serious hypersensitivity reaction",
+    "target_type": "condition",
+    "quote": "History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins).",
+    "source": "openFDA label 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54 (contraindications)"
+  }
+]

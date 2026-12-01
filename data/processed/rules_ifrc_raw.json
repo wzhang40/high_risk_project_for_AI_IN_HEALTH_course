@@ -1,0 +1,3036 @@
+{
+  "General approach": [
+    {
+      "topic": "General approach",
+      "category": "General approach",
+      "page": 100,
+      "warning_sign": "The person is not breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Is the person breathing normally?",
+      "level_quote": "If there is any concern about cross-infection, do this assessment by observing the person\u2019s chest or abdomen for signs of breathing. If the person doesn\u2019t have any life-threatening conditions, you may be able to identify and provide support for any non-life-threatening conditions.",
+      "quote": "If there is any concern about cross-infection, do this assessment by observing the person\u2019s chest or abdomen for signs of breathing. If the person doesn\u2019t have any life-threatening conditions, you may be able to identify and provide support for any non-life-threatening conditions. ... Is the person breathing normally?",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Hand hygiene": [],
+  "Psychological first aid": [
+    {
+      "topic": "Psychological first aid",
+      "category": "General approach",
+      "page": 113,
+      "warning_sign": "has not been able to sleep for the last week and appears confused and disoriented",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has not been able to sleep for the last week and appears confused and disoriented",
+      "level_quote": "Refer for specialised psychological help if someone: has not been able to sleep for the last week and appears confused and disoriented",
+      "quote": "Refer for specialised psychological help if someone: has not been able to sleep for the last week and appears confused and disoriented ... has not been able to sleep for the last week and appears confused and disoriented",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Psychological first aid",
+      "category": "General approach",
+      "page": 113,
+      "warning_sign": "is so distressed that they are unable to function normally and care for themselves or their children",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "is so distressed that they are unable to function normally and care for themselves or their children",
+      "level_quote": "Refer for specialised psychological help if someone: is so distressed that they are unable to function normally and care for themselves or their children",
+      "quote": "Refer for specialised psychological help if someone: is so distressed that they are unable to function normally and care for themselves or their children ... is so distressed that they are unable to function normally and care for themselves or their children",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Psychological first aid",
+      "category": "General approach",
+      "page": 113,
+      "warning_sign": "loses control over their behaviour and behaves unpredictably or destructively",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "loses control over their behaviour and behaves unpredictably or destructively",
+      "level_quote": "Refer for specialised psychological help if someone: loses control over their behaviour and behaves unpredictably or destructively",
+      "quote": "Refer for specialised psychological help if someone: loses control over their behaviour and behaves unpredictably or destructively ... loses control over their behaviour and behaves unpredictably or destructively",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Psychological first aid",
+      "category": "General approach",
+      "page": 113,
+      "warning_sign": "threatens to harm themselves or others",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "threatens to harm themselves or others",
+      "level_quote": "Refer for specialised psychological help if someone: threatens to harm themselves or others",
+      "quote": "Refer for specialised psychological help if someone: threatens to harm themselves or others ... threatens to harm themselves or others",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "De-escalation techniques for violent behaviour": [],
+  "Medication administration": [],
+  "Oxygen administration": [
+    {
+      "topic": "Oxygen administration",
+      "category": "General approach",
+      "page": 124,
+      "warning_sign": "after exposure to carbon monoxide",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "experiencing breathing difficulties\nexperiencing hypoxia (SpO2 at 94% or less).",
+      "level_quote": "the administration of supplementary oxygen is reasonable for a person: after exposure to carbon monoxide",
+      "quote": "the administration of supplementary oxygen is reasonable for a person: after exposure to carbon monoxide ... experiencing breathing difficulties\nexperiencing hypoxia (SpO2 at 94% or less).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Oxygen administration",
+      "category": "General approach",
+      "page": 124,
+      "warning_sign": "experiencing decompression illness (e.g. a scuba diver)",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "experiencing decompression illness (e.g. a scuba diver)",
+      "level_quote": "the administration of supplementary oxygen is reasonable for a person: experiencing decompression illness (e.g. a scuba diver)",
+      "quote": "the administration of supplementary oxygen is reasonable for a person: experiencing decompression illness (e.g. a scuba diver) ... experiencing decompression illness (e.g. a scuba diver)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Oxygen administration",
+      "category": "General approach",
+      "page": 124,
+      "warning_sign": "experiencing breathing difficulties",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "experiencing breathing difficulties\nexperiencing hypoxia (SpO2 at 94% or less).",
+      "level_quote": "the administration of supplementary oxygen is reasonable for a person: experiencing breathing difficulties",
+      "quote": "the administration of supplementary oxygen is reasonable for a person: experiencing breathing difficulties ... experiencing breathing difficulties\nexperiencing hypoxia (SpO2 at 94% or less).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Oxygen administration",
+      "category": "General approach",
+      "page": 124,
+      "warning_sign": "SpO2 at 94% or less.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "experiencing breathing difficulties\nexperiencing hypoxia (SpO2 at 94% or less).",
+      "level_quote": "the administration of supplementary oxygen is reasonable for a person: experiencing breathing difficulties",
+      "quote": "the administration of supplementary oxygen is reasonable for a person: experiencing breathing difficulties ... experiencing breathing difficulties\nexperiencing hypoxia (SpO2 at 94% or less).",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Unresponsive and breathing normally": [
+    {
+      "topic": "Unresponsive and breathing normally",
+      "category": "Unresponsiveness",
+      "page": 128,
+      "warning_sign": "accessing emergency medical services (EMS) is needed",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "First aid providers should always access emergency medical services (EMS) for an unresponsive person who is breathing normally, as this may indicate a serious condition.",
+      "level_quote": "First aid providers should always access emergency medical services (EMS) for an unresponsive person who is breathing normally, as this may indicate a serious condition.",
+      "quote": "First aid providers should always access emergency medical services (EMS) for an unresponsive person who is breathing normally, as this may indicate a serious condition. ... First aid providers should always access emergency medical services (EMS) for an unresponsive person who is breathing normally, as this may indicate a serious condition.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Unresponsive and abnormal breathing (adolescent and adult)": [
+    {
+      "topic": "Unresponsive and abnormal breathing (adolescent and adult)",
+      "category": "Unresponsiveness",
+      "page": 134,
+      "warning_sign": "unresponsive with abnormal or no breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If a person is unresponsive with abnormal or no breathing, it is reasonable to assume the person is in cardiac arrest.",
+      "level_quote": "Immediately start chest compressions and access emergency medical services.",
+      "quote": "Immediately start chest compressions and access emergency medical services. ... If a person is unresponsive with abnormal or no breathing, it is reasonable to assume the person is in cardiac arrest.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing (adolescent and adult)",
+      "category": "Unresponsiveness",
+      "page": 134,
+      "warning_sign": "unresponsive with abnormal breathing (e.g., taking irregular or noisy breaths, or stop breathing altogether)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If a person is unresponsive with abnormal or no breathing, it is reasonable to assume the person is in cardiac arrest.",
+      "level_quote": "Immediately start chest compressions and access emergency medical services.",
+      "quote": "Immediately start chest compressions and access emergency medical services. ... If a person is unresponsive with abnormal or no breathing, it is reasonable to assume the person is in cardiac arrest.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing (adolescent and adult)",
+      "category": "Unresponsiveness",
+      "page": 134,
+      "warning_sign": "unresponsiveness with abnormal breathing (e.g., agonal breathing)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "The person may have agonal breathing (meaning they are barely breathing or gasping noisily). This type of breathing is not normal. If there is any doubt about whether breathing is normal, assume it is not.",
+      "level_quote": "Immediately start chest compressions and access emergency medical services.",
+      "quote": "Immediately start chest compressions and access emergency medical services. ... The person may have agonal breathing (meaning they are barely breathing or gasping noisily). This type of breathing is not normal. If there is any doubt about whether breathing is normal, assume it is not.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Unresponsive and abnormal breathing (baby and child)": [
+    {
+      "topic": "Unresponsive and abnormal breathing (baby and child)",
+      "category": "Unresponsiveness",
+      "page": 147,
+      "warning_sign": "unresponsive with abnormal breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If a baby or child is unresponsive with abnormal breathing (e.g., taking irregular or noisy breaths, or stopped breathing altogether) and has no signs of life, it indicates they are in cardiac arrest.",
+      "level_quote": "Immediately start rescue breaths and chest compressions and access emergency medical services.",
+      "quote": "Immediately start rescue breaths and chest compressions and access emergency medical services. ... If a baby or child is unresponsive with abnormal breathing (e.g., taking irregular or noisy breaths, or stopped breathing altogether) and has no signs of life, it indicates they are in cardiac arrest.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing (baby and child)",
+      "category": "Unresponsiveness",
+      "page": 147,
+      "warning_sign": "unresponsive with abnormal breathing (e.g., taking irregular or noisy breaths, or have stopped breathing altogether)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "CPR should be performed on a baby or child who is unresponsive with abnormal breathing (e.g. taking irregular or noisy breaths or have stopped breathing altogether).",
+      "level_quote": "Immediately start rescue breaths and chest compressions and access emergency medical services.",
+      "quote": "Immediately start rescue breaths and chest compressions and access emergency medical services. ... CPR should be performed on a baby or child who is unresponsive with abnormal breathing (e.g. taking irregular or noisy breaths or have stopped breathing altogether).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing (baby and child)",
+      "category": "Unresponsiveness",
+      "page": 147,
+      "warning_sign": "unresponsive baby with abnormal breathing (e.g., taking irregular or noisy breaths, or have stopped breathing altogether)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Rescue breaths should be given to a baby or child who is unresponsive with abnormal breathing.",
+      "level_quote": "Immediately start rescue breaths and chest compressions and access emergency medical services.",
+      "quote": "Immediately start rescue breaths and chest compressions and access emergency medical services. ... Rescue breaths should be given to a baby or child who is unresponsive with abnormal breathing.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing (baby and child)",
+      "category": "Unresponsiveness",
+      "page": 147,
+      "warning_sign": "unresponsive child with abnormal breathing (e.g., taking irregular or noisy breaths, or have stopped breathing altogether)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Rescue breaths should be given to a baby or child who is unresponsive with abnormal breathing.",
+      "level_quote": "Immediately start rescue breaths and chest compressions and access emergency medical services.",
+      "quote": "Immediately start rescue breaths and chest compressions and access emergency medical services. ... Rescue breaths should be given to a baby or child who is unresponsive with abnormal breathing.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing (baby and child)",
+      "category": "Unresponsiveness",
+      "page": 147,
+      "warning_sign": "unresponsive with agonal breathing (meaning they are barely breathing or gasping noisily and irregularly)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "First aid providers who are unwilling, untrained or unable to perform rescue breaths for a baby or child should perform chest-compression-only CPR.",
+      "level_quote": "Immediately start rescue breaths and chest compressions and access emergency medical services.",
+      "quote": "Immediately start rescue breaths and chest compressions and access emergency medical services. ... First aid providers who are unwilling, untrained or unable to perform rescue breaths for a baby or child should perform chest-compression-only CPR.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Unresponsive and abnormal breathing when a defibrillator is available": [
+    {
+      "topic": "Unresponsive and abnormal breathing when a defibrillator is available",
+      "category": "Unresponsiveness",
+      "page": 154,
+      "warning_sign": "unresponsive with abnormal breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A person is unresponsive with abnormal breathing.",
+      "level_quote": "CPR should be provided until the defibrillator is ready to start analysing the heart.",
+      "quote": "CPR should be provided until the defibrillator is ready to start analysing the heart. ... A person is unresponsive with abnormal breathing.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Unresponsive and abnormal breathing with suspected opioid overdose": [
+    {
+      "topic": "Unresponsive and abnormal breathing with suspected opioid overdose",
+      "category": "Unresponsiveness",
+      "page": 164,
+      "warning_sign": "unresponsive with abnormal breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "The person is unresponsive with abnormal breathing. Their breathing may be slow or absent, or they may make a snoring or gurgling sound (this should be considered (abnormal).",
+      "level_quote": "An opioid overdose is a life-threatening condition requiring urgent medical care.",
+      "quote": "An opioid overdose is a life-threatening condition requiring urgent medical care. ... The person is unresponsive with abnormal breathing. Their breathing may be slow or absent, or they may make a snoring or gurgling sound (this should be considered (abnormal).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Unresponsive and abnormal breathing with suspected opioid overdose",
+      "category": "Unresponsiveness",
+      "page": 164,
+      "warning_sign": "taking irregular or noisy breaths, or stopped breathing altogether",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "CPR should be started without delay on a person who is unresponsive and has abnormal breathing (e.g., taking irregular or noisy breaths, or they have stopped breathing altogether).",
+      "level_quote": "An opioid overdose is a life-threatening condition requiring urgent medical care.",
+      "quote": "An opioid overdose is a life-threatening condition requiring urgent medical care. ... CPR should be started without delay on a person who is unresponsive and has abnormal breathing (e.g., taking irregular or noisy breaths, or they have stopped breathing altogether).",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Choking": [
+    {
+      "topic": "Choking",
+      "category": "Breathing problems",
+      "page": 170,
+      "warning_sign": "Unable to cough, speak, cry or breathe",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Severe choking\n\u2022 Unable to cough, speak, cry or breathe",
+      "level_quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades.",
+      "quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades. ... Severe choking\n\u2022 Unable to cough, speak, cry or breathe",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Choking",
+      "category": "Breathing problems",
+      "page": 170,
+      "warning_sign": "Clutches the throat with one or both hands",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Severe choking\n\u2022 Clutches the throat with one or both hands",
+      "level_quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades.",
+      "quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades. ... Severe choking\n\u2022 Clutches the throat with one or both hands",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Choking",
+      "category": "Breathing problems",
+      "page": 170,
+      "warning_sign": "Panic",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Severe choking\n\u2022 Panic",
+      "level_quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades.",
+      "quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades. ... Severe choking\n\u2022 Panic",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Choking",
+      "category": "Breathing problems",
+      "page": 170,
+      "warning_sign": "Bluish colour to the skin of the lips, ears, fingers and toes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Severe choking\n\u2022 Bluish colour to the skin of the lips, ears, fingers and toes",
+      "level_quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades.",
+      "quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades. ... Severe choking\n\u2022 Bluish colour to the skin of the lips, ears, fingers and toes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Choking",
+      "category": "Breathing problems",
+      "page": 170,
+      "warning_sign": "Becomes unresponsive if the blockage is not removed",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Severe choking\n\u2022 Becomes unresponsive if the blockage is not removed",
+      "level_quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades.",
+      "quote": "If the person cannot cough, speak or breathe, give up to five firm blows between their shoulder blades. ... Severe choking\n\u2022 Becomes unresponsive if the blockage is not removed",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Breathing difficulties": [
+    {
+      "topic": "Breathing difficulties",
+      "category": "Breathing problems",
+      "page": 175,
+      "warning_sign": "their medication is ineffective after a couple of minutes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "their medication is ineffective after a couple of minutes",
+      "level_quote": "Access EMS immediately if: their medication is ineffective after a couple of minutes",
+      "quote": "Access EMS immediately if: their medication is ineffective after a couple of minutes ... their medication is ineffective after a couple of minutes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Breathing difficulties",
+      "category": "Breathing problems",
+      "page": 175,
+      "warning_sign": "the person is experiencing severe breathing difficulties",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person is experiencing severe breathing difficulties",
+      "level_quote": "Access EMS immediately if: the person is experiencing severe breathing difficulties",
+      "quote": "Access EMS immediately if: the person is experiencing severe breathing difficulties ... the person is experiencing severe breathing difficulties",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Breathing difficulties",
+      "category": "Breathing problems",
+      "page": 175,
+      "warning_sign": "the person has a change in mental status, such as confusion, drowsiness or unresponsiveness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person has a change in mental status, such as confusion, drowsiness or unresponsiveness",
+      "level_quote": "Access EMS immediately if: the person has a change in mental status, such as confusion, drowsiness or unresponsiveness",
+      "quote": "Access EMS immediately if: the person has a change in mental status, such as confusion, drowsiness or unresponsiveness ... the person has a change in mental status, such as confusion, drowsiness or unresponsiveness",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Breathing difficulties",
+      "category": "Breathing problems",
+      "page": 175,
+      "warning_sign": "their breathing becomes slow",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "their breathing becomes slow",
+      "level_quote": "Access EMS immediately if: their breathing becomes slow",
+      "quote": "Access EMS immediately if: their breathing becomes slow ... their breathing becomes slow",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Breathing difficulties",
+      "category": "Breathing problems",
+      "page": 175,
+      "warning_sign": "their lips, fingers or ears turn a bluish colour.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "their lips, fingers or ears turn a bluish colour.",
+      "level_quote": "Access EMS immediately if: their lips, fingers or ears turn a bluish colour.",
+      "quote": "Access EMS immediately if: their lips, fingers or ears turn a bluish colour. ... their lips, fingers or ears turn a bluish colour.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Asthma attack": [
+    {
+      "topic": "Asthma attack",
+      "category": "Breathing problems",
+      "page": 180,
+      "warning_sign": "the person has no inhaler and the attack lasts for several minutes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "a. the person has no inhaler and the attack lasts for several minutes",
+      "level_quote": "access EMS immediately",
+      "quote": "access EMS immediately ... a. the person has no inhaler and the attack lasts for several minutes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Asthma attack",
+      "category": "Breathing problems",
+      "page": 180,
+      "warning_sign": "the inhaler is ineffective within a few minutes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "b. the inhaler is ineffective within a few minutes",
+      "level_quote": "access EMS immediately",
+      "quote": "access EMS immediately ... b. the inhaler is ineffective within a few minutes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Asthma attack",
+      "category": "Breathing problems",
+      "page": 180,
+      "warning_sign": "the person is experiencing severe breathing difficulties",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "c. the person is experiencing severe breathing difficulties",
+      "level_quote": "access EMS immediately",
+      "quote": "access EMS immediately ... c. the person is experiencing severe breathing difficulties",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Asthma attack",
+      "category": "Breathing problems",
+      "page": 180,
+      "warning_sign": "the person\u2019s lips, ears, fingers or toes turn a bluish colour",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "d. the person\u2019s lips, ears, fingers or toes turn a bluish colour",
+      "level_quote": "access EMS immediately",
+      "quote": "access EMS immediately ... d. the person\u2019s lips, ears, fingers or toes turn a bluish colour",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Asthma attack",
+      "category": "Breathing problems",
+      "page": 180,
+      "warning_sign": "the person has a change in mental status, such as becoming confused or unresponsive",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "e. the person has a change in mental status, such as becoming confused or unresponsive",
+      "level_quote": "access EMS immediately",
+      "quote": "access EMS immediately ... e. the person has a change in mental status, such as becoming confused or unresponsive",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Asthma attack",
+      "category": "Breathing problems",
+      "page": 180,
+      "warning_sign": "their breathing becomes slow, less noisy, or if the person is getting tired",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "f. their breathing becomes slow, less noisy, or if the person is getting tired.",
+      "level_quote": "access EMS immediately",
+      "quote": "access EMS immediately ... f. their breathing becomes slow, less noisy, or if the person is getting tired.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Croup": [
+    {
+      "topic": "Croup",
+      "category": "Breathing problems",
+      "page": 184,
+      "warning_sign": "severe breathing difficulty",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If the child is having severe breathing difficulty (they are sitting up, bent forward, mouth open, using accessory muscles for breathing such as their neck and shoulders, moving their nostrils, or a hollow forms at the base of their neck)",
+      "level_quote": "access emergency medical services immediately",
+      "quote": "access emergency medical services immediately ... If the child is having severe breathing difficulty (they are sitting up, bent forward, mouth open, using accessory muscles for breathing such as their neck and shoulders, moving their nostrils, or a hollow forms at the base of their neck)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Croup",
+      "category": "Breathing problems",
+      "page": 184,
+      "warning_sign": "epiglottitis",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Epiglottitis is a croup-like condition which can cause a small flap in the throat to swell and block the airway. A child with epiglottitis needs urgent medical care.",
+      "level_quote": "If in any doubt access medical care",
+      "quote": "If in any doubt access medical care ... Epiglottitis is a croup-like condition which can cause a small flap in the throat to swell and block the airway. A child with epiglottitis needs urgent medical care.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Severe bleeding": [
+    {
+      "topic": "Severe bleeding",
+      "category": "Trauma",
+      "page": 187,
+      "warning_sign": "Blood is flowing from a wound.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Blood is flowing from a wound.",
+      "level_quote": "Severe bleeding is a life-threatening condition requiring medical care.",
+      "quote": "Severe bleeding is a life-threatening condition requiring medical care. ... Blood is flowing from a wound.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Severe bleeding",
+      "category": "Trauma",
+      "page": 187,
+      "warning_sign": "A cupful of blood, although not immediately life-threatening, can lead to fast deterioration if not stopped early on.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Even a cupful of blood, although not immediately life-threatening, can lead to fast deterioration if not stopped early on.",
+      "level_quote": "Severe bleeding is a life-threatening condition requiring medical care.",
+      "quote": "Severe bleeding is a life-threatening condition requiring medical care. ... Even a cupful of blood, although not immediately life-threatening, can lead to fast deterioration if not stopped early on.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Severe bleeding",
+      "category": "Trauma",
+      "page": 187,
+      "warning_sign": "The injured person can apply pressure to their own wound.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "If the injured person can apply pressure to their own wound, this can reduce the risk of cross-infection and keep both the first aid provider and the injured person safe.",
+      "level_quote": "First aid steps",
+      "quote": "First aid steps ... If the injured person can apply pressure to their own wound, this can reduce the risk of cross-infection and keep both the first aid provider and the injured person safe.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Chest and abdomen injuries": [
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Open chest wound",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "First aid providers should access emergency medical care for all penetrating chest or abdominal wounds.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... First aid providers should access emergency medical care for all penetrating chest or abdominal wounds.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Open chest wound with sucking or blowing sounds",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "It is also possible to have sucking or blowing chest wounds which can cause severe breathing difficulties.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... It is also possible to have sucking or blowing chest wounds which can cause severe breathing difficulties.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Significant external bleeding from a chest or abdominal wound",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If there is significant external bleeding from a chest or abdominal wound, direct pressure should be applied.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... If there is significant external bleeding from a chest or abdominal wound, direct pressure should be applied.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Open chest wound that is not actively bleeding",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "An open chest wound that is not actively bleeding may be left open, without the application of a dressing because a sealed wound may allow air to build up in the chest, which may lead to pneumothorax.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... An open chest wound that is not actively bleeding may be left open, without the application of a dressing because a sealed wound may allow air to build up in the chest, which may lead to pneumothorax.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Open abdominal wound with visible internal organs",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A sterile (or functionally clean) and wet dressing may be placed on open abdominal wounds where internal organs are visible.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... A sterile (or functionally clean) and wet dressing may be placed on open abdominal wounds where internal organs are visible.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Impaled object in the body",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Impaled objects in the body should be stabilised, and if the object is pulsating it should be allowed to continue to do so, loosely stabilised.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... Impaled objects in the body should be stabilised, and if the object is pulsating it should be allowed to continue to do so, loosely stabilised.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest and abdomen injuries",
+      "category": "Trauma",
+      "page": 195,
+      "warning_sign": "Signs of shock",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "First aid providers should treat the person for Shock. This could include helping the person to lie down in a comfortable position and keeping them warm.",
+      "level_quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention.",
+      "quote": "Access EMS immediately. Chest and abdominal injuries can be life-threatening and need medical attention. ... First aid providers should treat the person for Shock. This could include helping the person to lie down in a comfortable position and keeping them warm.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Amputation": [
+    {
+      "topic": "Amputation",
+      "category": "Trauma",
+      "page": 199,
+      "warning_sign": "A limb or part of a limb has been severed from the rest of the body.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A limb or part of a limb has been severed from the rest of the body.",
+      "level_quote": "Access emergency medical services (EMS).",
+      "quote": "Access emergency medical services (EMS). ... A limb or part of a limb has been severed from the rest of the body.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Cuts and grazes": [
+    {
+      "topic": "Cuts and grazes",
+      "category": "Trauma",
+      "page": 202,
+      "warning_sign": "skin around the wound becomes red, purple, or darker",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "If the skin around the wound becomes red, purple, or darker, and is warm and painful, or if the person develops a fever",
+      "level_quote": "advise them to seek medical advice",
+      "quote": "advise them to seek medical advice ... If the skin around the wound becomes red, purple, or darker, and is warm and painful, or if the person develops a fever",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Cuts and grazes",
+      "category": "Trauma",
+      "page": 202,
+      "warning_sign": "person develops a fever",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "If the skin around the wound becomes red, purple, or darker, and is warm and painful, or if the person develops a fever",
+      "level_quote": "advise them to seek medical advice",
+      "quote": "advise them to seek medical advice ... If the skin around the wound becomes red, purple, or darker, and is warm and painful, or if the person develops a fever",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Dental avulsion": [
+    {
+      "topic": "Dental avulsion",
+      "category": "Trauma",
+      "page": 206,
+      "warning_sign": "A tooth has been knocked out.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A tooth has been knocked out.",
+      "level_quote": "access a dentist as soon as possible, and to take their tooth with them.",
+      "quote": "access a dentist as soon as possible, and to take their tooth with them. ... A tooth has been knocked out.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Blister": [
+    {
+      "topic": "Blister",
+      "category": "Trauma",
+      "page": 209,
+      "warning_sign": "The person has been doing an activity likely to cause continuous rubbing or pressure for some time.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "Early recognition\n\u2022 The person has been doing an activity likely to cause continuous rubbing or pressure for some time.",
+      "level_quote": "If a friction blister filled with fluid causes serious discomfort or is at risk of self-draining, the first aider should consider draining it. This may reduce the pain associated with the blister.",
+      "quote": "If a friction blister filled with fluid causes serious discomfort or is at risk of self-draining, the first aider should consider draining it. This may reduce the pain associated with the blister. ... Early recognition\n\u2022 The person has been doing an activity likely to cause continuous rubbing or pressure for some time.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Blister",
+      "category": "Trauma",
+      "page": 209,
+      "warning_sign": "A small pocket of fluid can be seen in the upper layers of skin caused by the friction.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "Early recognition\n\u2022 A small pocket of fluid can be seen in the upper layers of skin caused by the friction.",
+      "level_quote": "If a friction blister filled with fluid causes serious discomfort or is at risk of self-draining, the first aider should consider draining it. This may reduce the pain associated with the blister.",
+      "quote": "If a friction blister filled with fluid causes serious discomfort or is at risk of self-draining, the first aider should consider draining it. This may reduce the pain associated with the blister. ... Early recognition\n\u2022 A small pocket of fluid can be seen in the upper layers of skin caused by the friction.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Blister",
+      "category": "Trauma",
+      "page": 209,
+      "warning_sign": "The blister becomes an open wound or shows signs of infection such as becoming hot and painful.",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access help\n\u2022 Seek medical advice:\n> if the blister becomes an open wound or shows signs of infection such as becoming hot and painful",
+      "level_quote": "Seek medical advice:",
+      "quote": "Seek medical advice: ... Access help\n\u2022 Seek medical advice:\n> if the blister becomes an open wound or shows signs of infection such as becoming hot and painful",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Blister",
+      "category": "Trauma",
+      "page": 209,
+      "warning_sign": "The person has diabetes or their immune system is compromised.",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access help\n\u2022 Seek medical advice:\n> if the person has diabetes or their immune system is compromised. In these people, wounds are more likely to become infected or have trouble healing.",
+      "level_quote": "Seek medical advice:",
+      "quote": "Seek medical advice: ... Access help\n\u2022 Seek medical advice:\n> if the person has diabetes or their immune system is compromised. In these people, wounds are more likely to become infected or have trouble healing.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Burns": [
+    {
+      "topic": "Burns",
+      "category": "Trauma",
+      "page": 213,
+      "warning_sign": "warmth or pain develops around the burn area",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If warmth or pain develops around the burn area, or the person develops a fever this is an indication of infection and the person should seek medical advice immediately.",
+      "level_quote": "the person should seek medical advice immediately.",
+      "quote": "the person should seek medical advice immediately. ... If warmth or pain develops around the burn area, or the person develops a fever this is an indication of infection and the person should seek medical advice immediately.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Burns",
+      "category": "Trauma",
+      "page": 213,
+      "warning_sign": "burn happens to a baby or a vulnerable person (e.g., older adult, diabetic)",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Seek medical advice if the burn happens to a baby or a vulnerable person (e.g., older adult, diabetic).",
+      "level_quote": "Seek medical advice if the burn happens to a baby or a vulnerable person (e.g., older adult, diabetic).",
+      "quote": "Seek medical advice if the burn happens to a baby or a vulnerable person (e.g., older adult, diabetic). ... Seek medical advice if the burn happens to a baby or a vulnerable person (e.g., older adult, diabetic).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Burns",
+      "category": "Trauma",
+      "page": 213,
+      "warning_sign": "burn is large, deep or close to the face, mouth, throat or genital area, or it is the result of chemical products, electricity or flames",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access EMS or nearest medical care.",
+      "level_quote": "Access EMS or nearest medical care.",
+      "quote": "Access EMS or nearest medical care. ... Access EMS or nearest medical care.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Flash eye": [
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "a feeling that something is in their eyes",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "a feeling that something is in their eyes",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... a feeling that something is in their eyes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "a burning sensation in their eyes",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "a burning sensation in their eyes",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... a burning sensation in their eyes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "blurred or loss of vision",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "blurred or loss of vision",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... blurred or loss of vision",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "red and watery eyes",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "red and watery eyes",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... red and watery eyes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "sensitivity to light",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "sensitivity to light",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... sensitivity to light",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "headaches",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "headaches",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... headaches",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Flash eye",
+      "category": "Trauma",
+      "page": 221,
+      "warning_sign": "swelling around the eyes",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "swelling around the eyes.",
+      "level_quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice.",
+      "quote": "If symptoms last longer than a day or if they worsen, the person should seek medical advice. ... swelling around the eyes.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Fractures, sprains and strains": [
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "a broken bone or bone fragments sticking out of the skin",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "a broken bone or bone fragments sticking out of the skin",
+      "level_quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position.",
+      "quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position. ... a broken bone or bone fragments sticking out of the skin",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "a sound of a snap or a pop when the injury happened",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the sound of a snap or a pop when the injury happened",
+      "level_quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position.",
+      "quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position. ... the sound of a snap or a pop when the injury happened",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "a sensation or sound of bones grating",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "a sensation or sound of bones grating",
+      "level_quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position.",
+      "quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position. ... a sensation or sound of bones grating",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "deformity, swelling, haematoma or bruising at the site of the injury",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "The person may have: deformity, swelling, haematoma or bruising at the site of the injury",
+      "level_quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position.",
+      "quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position. ... The person may have: deformity, swelling, haematoma or bruising at the site of the injury",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "pain and or difficulty in moving the body part",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "The person may have: deformity, swelling, haematoma or bruising at the site of the injury\nThe person may have: pain and or difficulty in moving the body part",
+      "level_quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position.",
+      "quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position. ... The person may have: deformity, swelling, haematoma or bruising at the site of the injury\nThe person may have: pain and or difficulty in moving the body part",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "shortening, twisting or bending of the limb",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "The person may have: shortening, twisting or bending of the limb",
+      "level_quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position.",
+      "quote": "Access emergency medical services (EMS), if the person has a lot of pain or swelling, or if the limb is in an abnormal position. ... The person may have: shortening, twisting or bending of the limb",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "the injured person must be moved and transportation is expected to be bumpy or jarring",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "In situations where the injured person must be moved, and transportation is expected to be bumpy or jarring, first aid providers should protect the limb (particularly a leg) by splinting.",
+      "level_quote": "First aid steps\n1. Help the person to keep the injury still.",
+      "quote": "First aid steps\n1. Help the person to keep the injury still. ... In situations where the injured person must be moved, and transportation is expected to be bumpy or jarring, first aid providers should protect the limb (particularly a leg) by splinting.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fractures, sprains and strains",
+      "category": "Trauma",
+      "page": 223,
+      "warning_sign": "the injured person is in a remote environment and the angulated fracture is cool and pale",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "When in a remote environment (or one with limited resources) and the angulated fracture is cool and pale, the first aid provider may consider straightening it if trained to do so.",
+      "level_quote": "First aid steps\n1. Help the person to keep the injury still.",
+      "quote": "First aid steps\n1. Help the person to keep the injury still. ... When in a remote environment (or one with limited resources) and the angulated fracture is cool and pale, the first aid provider may consider straightening it if trained to do so.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Spinal injury": [
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "fallen from a height greater than standing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "fallen from a height greater than standing",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... fallen from a height greater than standing",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "been involved in a road traffic collision",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "been involved in a road traffic collision",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... been involved in a road traffic collision",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "bumped their head while diving head-first into shallow water",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "bumped their head while diving head-first into shallow water",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... bumped their head while diving head-first into shallow water",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "been involved in a traumatic event (e.g., explosion, mechanical incident)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "been involved in a traumatic event (e.g., explosion, mechanical incident).",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... been involved in a traumatic event (e.g., explosion, mechanical incident).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "a tingling sensation in their arms or legs or other parts of the body",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "tingling sensation in the extremities or other parts of the body",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... tingling sensation in the extremities or other parts of the body",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "pain or tenderness in their neck or back",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "pain or tenderness in the neck or back",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... pain or tenderness in the neck or back",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "obvious deformity to their head, neck or spine",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "an obvious deformity to the head, neck or spine",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... an obvious deformity to the head, neck or spine",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "other painful injuries, especially at the head or neck",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "other painful injuries, especially at the head or neck",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... other painful injuries, especially at the head or neck",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "sensory deficit (e.g., numbness) or muscle weakness (e.g., paralysis) in the torso or upper extremities.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "sensory deficit or muscle weakness in the torso or upper extremities.",
+      "level_quote": "First aid providers should always access EMS when suspecting a spinal injury.",
+      "quote": "First aid providers should always access EMS when suspecting a spinal injury. ... sensory deficit or muscle weakness in the torso or upper extremities.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Spinal injury",
+      "category": "Trauma",
+      "page": 228,
+      "warning_sign": "a pelvic fracture (with associated signs and symptoms)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A person with a pelvic fracture may: Experience pain at the hip, pelvis, groin or even the knee. This gets worse when moving. Not be able to support his legs. Sometimes, the foot (on the side of the fracture) is in an abnormal position. Experience sensory disturbances and tingling sensations in the legs. No longer be able to pass urine. Sometimes, there is spontaneous loss of urine. In some cases, there is blood in the urine. Show signs of Shock.",
+      "level_quote": "First aid providers need specific training to recognise a pelvic fracture. Pelvic fracture may be associated with spinal injury.",
+      "quote": "First aid providers need specific training to recognise a pelvic fracture. Pelvic fracture may be associated with spinal injury. ... A person with a pelvic fracture may: Experience pain at the hip, pelvis, groin or even the knee. This gets worse when moving. Not be able to support his legs. Sometimes, the foot (on the side of the fracture) is in an abnormal position. Experience sensory disturbances and tingling sensations in the legs. No longer be able to pass urine. Sometimes, there is spontaneous loss of urine. In some cases, there is blood in the urine. Show signs of Shock.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Head injury": [
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "becomes unresponsive, even for just a few seconds",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "becomes unresponsive, even for just a few seconds",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: becomes unresponsive, even for just a few seconds",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: becomes unresponsive, even for just a few seconds ... becomes unresponsive, even for just a few seconds",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "starts behaving differently (they become aggressive, have slurred speech or a loss of balance, for example)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "starts behaving differently (they become aggressive, have slurred speech or a loss of balance, for example)",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing)",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing) ... starts behaving differently (they become aggressive, have slurred speech or a loss of balance, for example)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "they vomit more than once",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "they vomit more than once",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has a severe headache for more than two hours despite taking pain relief",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has a severe headache for more than two hours despite taking pain relief ... they vomit more than once",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing)",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing)",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing) ... has an altered mental status (e.g., they become aggressive, have slurred speech, have a seizure; children may have an abnormal attitude or be very quiet and stop playing)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "has a motor or sensory deficit of one or more limbs (e.g., tingling in a limb, or balance or coordination problems)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has a motor or sensory deficit of one or more limbs (e.g., tingling in a limb, or balance or coordination problems)",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has a motor or sensory deficit of one or more limbs (e.g., tingling in a limb, or balance or coordination problems)",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has a motor or sensory deficit of one or more limbs (e.g., tingling in a limb, or balance or coordination problems) ... has a motor or sensory deficit of one or more limbs (e.g., tingling in a limb, or balance or coordination problems)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "has a severe headache for more than two hours despite taking pain relief",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has a severe headache for more than two hours despite taking pain relief",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has a severe headache for more than two hours despite taking pain relief",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has a severe headache for more than two hours despite taking pain relief ... has a severe headache for more than two hours despite taking pain relief",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "has impaired vision (e.g., sensitivity to light, blurred or double vision)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has impaired vision (e.g., sensitivity to light, blurred or double vision)",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has impaired vision (e.g., sensitivity to light, blurred or double vision)",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has impaired vision (e.g., sensitivity to light, blurred or double vision) ... has impaired vision (e.g., sensitivity to light, blurred or double vision)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "has blood or a clear fluid coming out of their nose, ear or mouth",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has blood or a clear fluid coming out of their nose, ear or mouth",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has blood or a clear fluid coming out of their nose, ear or mouth",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: has blood or a clear fluid coming out of their nose, ear or mouth ... has blood or a clear fluid coming out of their nose, ear or mouth",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Head injury",
+      "category": "Trauma",
+      "page": 233,
+      "warning_sign": "is unresponsive with abnormal breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "is unresponsive with abnormal breathing",
+      "level_quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: is unresponsive with abnormal breathing",
+      "quote": "Emergency medical care should be accessed immediately following a blow to the head if the person: is unresponsive with abnormal breathing ... is unresponsive with abnormal breathing",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Acute lower back pain": [
+    {
+      "topic": "Acute lower back pain",
+      "category": "Trauma",
+      "page": 238,
+      "warning_sign": "is related to an incident that occurred some time ago (e.g., car accident) or they have been experiencing it for four weeks or more",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the back pain: is related to an incident that occurred some time ago (e.g., car accident) or they have been experiencing it for four weeks or more",
+      "level_quote": "The person should seek medical advice if the back pain:",
+      "quote": "The person should seek medical advice if the back pain: ... the back pain: is related to an incident that occurred some time ago (e.g., car accident) or they have been experiencing it for four weeks or more",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Acute lower back pain",
+      "category": "Trauma",
+      "page": 238,
+      "warning_sign": "spreads to one leg, especially if the leg feels weak",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the back pain: spreads to one leg, especially if the leg feels weak",
+      "level_quote": "The person should seek medical advice if the back pain:",
+      "quote": "The person should seek medical advice if the back pain: ... the back pain: spreads to one leg, especially if the leg feels weak",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Acute lower back pain",
+      "category": "Trauma",
+      "page": 238,
+      "warning_sign": "is combined with weak legs, sensory disturbances, or the person experiences bladder or bowel problems, or issues with sexual functionality.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the back pain: is combined with weak legs, sensory disturbances, or the person experiences bladder or bowel problems, or issues with sexual functionality.",
+      "level_quote": "The person should seek medical advice if the back pain:",
+      "quote": "The person should seek medical advice if the back pain: ... the back pain: is combined with weak legs, sensory disturbances, or the person experiences bladder or bowel problems, or issues with sexual functionality.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Acute lower back pain",
+      "category": "Trauma",
+      "page": 238,
+      "warning_sign": "has a history of cancer, a weakened immune system, osteoporosis or has used steroids (e.g., prednisolone) for a long time.",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "The person should seek medical advice if they have a history of cancer, a weakened immune system, osteoporosis or have used steroids (e.g., prednisolone) for a long time.",
+      "level_quote": "The person should seek medical advice if they have a history of cancer, a weakened immune system, osteoporosis or have used steroids (e.g., prednisolone) for a long time.",
+      "quote": "The person should seek medical advice if they have a history of cancer, a weakened immune system, osteoporosis or have used steroids (e.g., prednisolone) for a long time. ... The person should seek medical advice if they have a history of cancer, a weakened immune system, osteoporosis or have used steroids (e.g., prednisolone) for a long time.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Mammal bites": [
+    {
+      "topic": "Mammal bites",
+      "category": "Trauma",
+      "page": 242,
+      "warning_sign": "warmth or pain develops around the bite area",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If warmth or pain develops around the bite area, this is an indication of infection and the person should seek medical advice immediately.",
+      "level_quote": "the person should seek medical advice immediately.",
+      "quote": "the person should seek medical advice immediately. ... If warmth or pain develops around the bite area, this is an indication of infection and the person should seek medical advice immediately.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Mammal bites",
+      "category": "Trauma",
+      "page": 242,
+      "warning_sign": "visible teeth marks on their skin",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "The person has visible teeth marks on their skin.",
+      "level_quote": "seek further medical care as soon as possible if vaccination or skin closure is required.",
+      "quote": "seek further medical care as soon as possible if vaccination or skin closure is required. ... The person has visible teeth marks on their skin.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Mammal bites",
+      "category": "Trauma",
+      "page": 242,
+      "warning_sign": "was bitten by an animal or human",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "The person tells you they were bitten by an animal or human.",
+      "level_quote": "seek further medical care as soon as possible if vaccination or skin closure is required.",
+      "quote": "seek further medical care as soon as possible if vaccination or skin closure is required. ... The person tells you they were bitten by an animal or human.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Mammal bites",
+      "category": "Trauma",
+      "page": 242,
+      "warning_sign": "has not been vaccinated against tetanus and rabies in a prevalent area",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "If the injured person has not been vaccinated against tetanus, seek further medical care. If rabies is prevalent in the area and the injured person has not been vaccinated against it, seek further medical care.",
+      "level_quote": "seek further medical care.",
+      "quote": "seek further medical care. ... If the injured person has not been vaccinated against tetanus, seek further medical care. If rabies is prevalent in the area and the injured person has not been vaccinated against it, seek further medical care.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Insect bites or stings": [
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "The person is bitten or stung in the mouth or on the throat",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "The person is bitten or stung in the mouth or on the throat, as it can be dangerous as any swelling could block their airway.",
+      "level_quote": "Access EMS immediately if: The person is bitten or stung in the mouth or on the throat, as it can be dangerous as any swelling could block their airway. While waiting for medical care, try to cool the injured area with ice (for example, by letting the person suck on an ice cube) to reduce swelling.",
+      "quote": "Access EMS immediately if: The person is bitten or stung in the mouth or on the throat, as it can be dangerous as any swelling could block their airway. While waiting for medical care, try to cool the injured area with ice (for example, by letting the person suck on an ice cube) to reduce swelling. ... The person is bitten or stung in the mouth or on the throat, as it can be dangerous as any swelling could block their airway.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "The person shows any signs of a severe allergic reaction",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access EMS immediately if: The person shows any signs of a severe allergic reaction.",
+      "level_quote": "Access EMS immediately if: The person shows any signs of a severe allergic reaction.",
+      "quote": "Access EMS immediately if: The person shows any signs of a severe allergic reaction. ... Access EMS immediately if: The person shows any signs of a severe allergic reaction.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "You can\u2019t get the stinger out",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access medical care if: You can\u2019t get the stinger out.",
+      "level_quote": "Access medical care if: You can\u2019t get the stinger out.",
+      "quote": "Access medical care if: You can\u2019t get the stinger out. ... Access medical care if: You can\u2019t get the stinger out.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "The person develops a painful itchy swelling or a rash",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access medical care if: The person develops a painful itchy swelling or a rash.",
+      "level_quote": "Access medical care if: The person develops a painful itchy swelling or a rash.",
+      "quote": "Access medical care if: The person develops a painful itchy swelling or a rash. ... Access medical care if: The person develops a painful itchy swelling or a rash.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "The person feels progressively worse after being bitten or stung (this can occur up to 24 hours after the bite or sting)",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access medical care if: The person feels progressively worse after being bitten or stung (this can occur up to 24 hours after the bite or sting).",
+      "level_quote": "Access medical care if: The person feels progressively worse after being bitten or stung (this can occur up to 24 hours after the bite or sting).",
+      "quote": "Access medical care if: The person feels progressively worse after being bitten or stung (this can occur up to 24 hours after the bite or sting). ... Access medical care if: The person feels progressively worse after being bitten or stung (this can occur up to 24 hours after the bite or sting).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "The person was bitten or stung many times",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access medical care if: The person was bitten or stung many times.",
+      "level_quote": "Access medical care if: The person was bitten or stung many times.",
+      "quote": "Access medical care if: The person was bitten or stung many times. ... Access medical care if: The person was bitten or stung many times.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Insect bites or stings",
+      "category": "Trauma",
+      "page": 244,
+      "warning_sign": "The person suspects he is not sufficiently protected from tetanus",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Access medical care if: The person suspects he is not sufficiently protected from tetanus.",
+      "level_quote": "Access medical care if: The person suspects he is not sufficiently protected from tetanus.",
+      "quote": "Access medical care if: The person suspects he is not sufficiently protected from tetanus. ... Access medical care if: The person suspects he is not sufficiently protected from tetanus.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Aquatic animal injuries": [
+    {
+      "topic": "Aquatic animal injuries",
+      "category": "Trauma",
+      "page": 250,
+      "warning_sign": "stinging cells attached to the skin",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "The person has pain associated with puncture wounds from the stinging cells. You may be able to see stinging cells attached to the skin.",
+      "level_quote": "Advise the person to seek medical care if there is a risk of tetanus or persistent pain that is not relieved by treatment.",
+      "quote": "Advise the person to seek medical care if there is a risk of tetanus or persistent pain that is not relieved by treatment. ... The person has pain associated with puncture wounds from the stinging cells. You may be able to see stinging cells attached to the skin.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Aquatic animal injuries",
+      "category": "Trauma",
+      "page": 250,
+      "warning_sign": "severe allergic reaction",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Observe the person closely for any development of an allergic reaction. A rash can be more difficult to see on black or brown skin (Nolen, 2020). Checking lighter areas of skin such as the palms of hands or soles of feet may help you to see it.",
+      "level_quote": "If the sting injury is from a deadly species of aquatic animal, or if there is any doubt, access EMS immediately. If the person experiences a severe allergic reaction, access help immediately.",
+      "quote": "If the sting injury is from a deadly species of aquatic animal, or if there is any doubt, access EMS immediately. If the person experiences a severe allergic reaction, access help immediately. ... Observe the person closely for any development of an allergic reaction. A rash can be more difficult to see on black or brown skin (Nolen, 2020). Checking lighter areas of skin such as the palms of hands or soles of feet may help you to see it.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Aquatic animal injuries",
+      "category": "Trauma",
+      "page": 250,
+      "warning_sign": "warmth or pain developing around the site of the injury",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If warmth or pain develop around the site of the injury, this is an indication of infection and the person should seek medical advice immediately. The injury should be monitored as infection can happen in the hours or days after the bite occurs.",
+      "level_quote": "The injury should be monitored as infection can happen in the hours or days after the bite occurs.",
+      "quote": "The injury should be monitored as infection can happen in the hours or days after the bite occurs. ... If warmth or pain develop around the site of the injury, this is an indication of infection and the person should seek medical advice immediately. The injury should be monitored as infection can happen in the hours or days after the bite occurs.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Snakebites": [
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "be in pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A person with a snakebite may: be in pain",
+      "level_quote": "Access emergency medical services (EMS).",
+      "quote": "Access emergency medical services (EMS). ... A person with a snakebite may: be in pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "have a visible bite mark",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A person with a snakebite may: have a visible bite mark",
+      "level_quote": "Access emergency medical services (EMS).",
+      "quote": "Access emergency medical services (EMS). ... A person with a snakebite may: have a visible bite mark",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "experience swelling or discolouration of the skin around the area of the bite",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A person with a snakebite may: experience swelling or discolouration of the skin around the area of the bite.",
+      "level_quote": "Access emergency medical services (EMS).",
+      "quote": "Access emergency medical services (EMS). ... A person with a snakebite may: experience swelling or discolouration of the skin around the area of the bite.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "thirst",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "A venomous snake may also cause: thirst",
+      "level_quote": "It is reasonable to keep the injured area at or lower than the level of the heart.",
+      "quote": "It is reasonable to keep the injured area at or lower than the level of the heart. ... A venomous snake may also cause: thirst",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "nausea and vomiting",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "A venomous snake may also cause: nausea and vomiting",
+      "level_quote": "It is reasonable to keep the injured area at or lower than the level of the heart.",
+      "quote": "It is reasonable to keep the injured area at or lower than the level of the heart. ... A venomous snake may also cause: nausea and vomiting",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "blurred or double vision",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "A venomous snake may also cause: blurred or double vision",
+      "level_quote": "It is reasonable to keep the injured area at or lower than the level of the heart.",
+      "quote": "It is reasonable to keep the injured area at or lower than the level of the heart. ... A venomous snake may also cause: blurred or double vision",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "sensory disturbances or paralysis",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "A venomous snake may also cause: sensory disturbances or paralysis",
+      "level_quote": "It is reasonable to keep the injured area at or lower than the level of the heart.",
+      "quote": "It is reasonable to keep the injured area at or lower than the level of the heart. ... A venomous snake may also cause: sensory disturbances or paralysis",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "sweating and excessive production of saliva",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "A venomous snake may also cause: sweating and excessive production of saliva",
+      "level_quote": "It is reasonable to keep the injured area at or lower than the level of the heart.",
+      "quote": "It is reasonable to keep the injured area at or lower than the level of the heart. ... A venomous snake may also cause: sweating and excessive production of saliva",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "a sudden drop in blood pressure, leading to Shock",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A venomous snake may also cause: a sudden drop in blood pressure, leading to Shock",
+      "level_quote": "Access emergency medical services (EMS).",
+      "quote": "Access emergency medical services (EMS). ... A venomous snake may also cause: a sudden drop in blood pressure, leading to Shock",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Snakebites",
+      "category": "Trauma",
+      "page": 254,
+      "warning_sign": "Seizures.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A venomous snake may also cause: Seizures.",
+      "level_quote": "Access emergency medical services (EMS).",
+      "quote": "Access emergency medical services (EMS). ... A venomous snake may also cause: Seizures.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Poisoning": [
+    {
+      "topic": "Poisoning",
+      "category": "Trauma",
+      "page": 258,
+      "warning_sign": "breath smells like chemicals",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the breath may smell like chemicals, such as gasoline or paint thinner",
+      "level_quote": "It is important to tell the poison control centre (or equivalent) or EMS as much as you can about the type of poison the person may have been exposed to. This allows the professionals to give the most appropriate help based on the person\u2019s needs.",
+      "quote": "It is important to tell the poison control centre (or equivalent) or EMS as much as you can about the type of poison the person may have been exposed to. This allows the professionals to give the most appropriate help based on the person\u2019s needs. ... the breath may smell like chemicals, such as gasoline or paint thinner",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Poisoning",
+      "category": "Trauma",
+      "page": 258,
+      "warning_sign": "vomiting",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "vomiting",
+      "level_quote": "It is important to tell the poison control centre (or equivalent) or EMS as much as you can about the type of poison the person may have been exposed to. This allows the professionals to give the most appropriate help based on the person\u2019s needs.",
+      "quote": "It is important to tell the poison control centre (or equivalent) or EMS as much as you can about the type of poison the person may have been exposed to. This allows the professionals to give the most appropriate help based on the person\u2019s needs. ... vomiting",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Poisoning",
+      "category": "Trauma",
+      "page": 258,
+      "warning_sign": "difficulty breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "difficulty breathing",
+      "level_quote": "If life-threatening conditions are present (e.g., unresponsiveness or breathing difficulties) the first aid provider should access EMS. The first aid provider should start CPR or provide other first aid as necessary.",
+      "quote": "If life-threatening conditions are present (e.g., unresponsiveness or breathing difficulties) the first aid provider should access EMS. The first aid provider should start CPR or provide other first aid as necessary. ... difficulty breathing",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Poisoning",
+      "category": "Trauma",
+      "page": 258,
+      "warning_sign": "confusion or other altered mental status",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "confusion or other altered mental status",
+      "level_quote": "If life-threatening conditions are present (e.g., unresponsiveness or breathing difficulties) the first aid provider should access EMS. The first aid provider should start CPR or provide other first aid as necessary.",
+      "quote": "If life-threatening conditions are present (e.g., unresponsiveness or breathing difficulties) the first aid provider should access EMS. The first aid provider should start CPR or provide other first aid as necessary. ... confusion or other altered mental status",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Poisoning",
+      "category": "Trauma",
+      "page": 258,
+      "warning_sign": "burns around the mouth and lips",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "burns around the mouth and lips",
+      "level_quote": "It is important to tell the poison control centre (or equivalent) or EMS as much as you can about the type of poison the person may have been exposed to. This allows the professionals to give the most appropriate help based on the person\u2019s needs.",
+      "quote": "It is important to tell the poison control centre (or equivalent) or EMS as much as you can about the type of poison the person may have been exposed to. This allows the professionals to give the most appropriate help based on the person\u2019s needs. ... burns around the mouth and lips",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Chest pain": [
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "chest pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "chest pain",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... chest pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "chest pain in combination with pain in the arm or shoulder",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "chest pain in combination with pain in the arm or shoulder",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... chest pain in combination with pain in the arm or shoulder",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "chest pain in combination with sweating",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "chest pain in combination with sweating",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... chest pain in combination with sweating",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "chest pain in combination with palpitations.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "chest pain in combination with palpitations.",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... chest pain in combination with palpitations.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "pain described as discomfort, vice-like pressure, cramping, squeezing, burning",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Pain may be described as discomfort, vice-like pressure, cramping, squeezing, burning.",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... Pain may be described as discomfort, vice-like pressure, cramping, squeezing, burning.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "non-specific complaints especially in females such as nausea, shortness of breath, pain radiating to the jaw, pain in the upper abdomen, pain between the shoulder blades, pain that lasts more than a few minutes or it may come and go.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "A heart attack can start with non-specific complaints especially in females: nausea, shortness of breath, pain radiating to the jaw, pain in the upper abdomen, pain between the shoulder blades, pain that lasts more than a few minutes or it may come and go.",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... A heart attack can start with non-specific complaints especially in females: nausea, shortness of breath, pain radiating to the jaw, pain in the upper abdomen, pain between the shoulder blades, pain that lasts more than a few minutes or it may come and go.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Chest pain",
+      "category": "Medical conditions",
+      "page": 264,
+      "warning_sign": "paleness, anxiousness, bluish colour to the skin on their lips, ears, or fingers.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "People may also experience the following signs and symptoms. paleness, anxiousness, bluish colour to the skin on their lips, ears, or fingers.",
+      "level_quote": "Access EMS immediately if you suspect a heart attack.",
+      "quote": "Access EMS immediately if you suspect a heart attack. ... People may also experience the following signs and symptoms. paleness, anxiousness, bluish colour to the skin on their lips, ears, or fingers.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Stroke": [
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "sudden numbness or weakness of the face, arm or leg, especially on one side of the body",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sudden numbness or weakness of the face, arm or leg, especially on one side of the body.",
+      "level_quote": "If you suspect a stroke, access EMS immediately.",
+      "quote": "If you suspect a stroke, access EMS immediately. ... Sudden numbness or weakness of the face, arm or leg, especially on one side of the body.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "sudden confusion, trouble speaking or understanding",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sudden confusion, trouble speaking or understanding.",
+      "level_quote": "If you suspect a stroke, access EMS immediately.",
+      "quote": "If you suspect a stroke, access EMS immediately. ... Sudden confusion, trouble speaking or understanding.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "sudden trouble in seeing with one or both eyes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sudden trouble in seeing with one or both eyes.",
+      "level_quote": "If you suspect a stroke, access EMS immediately.",
+      "quote": "If you suspect a stroke, access EMS immediately. ... Sudden trouble in seeing with one or both eyes.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "sudden trouble walking or experiencing dizziness, loss of balance or coordination",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sudden trouble walking or experiencing dizziness, loss of balance or coordination.",
+      "level_quote": "If you suspect a stroke, access EMS immediately.",
+      "quote": "If you suspect a stroke, access EMS immediately. ... Sudden trouble walking or experiencing dizziness, loss of balance or coordination.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "sudden, severe headache with no known cause",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sudden, severe headache with no known cause.",
+      "level_quote": "If you suspect a stroke, access EMS immediately.",
+      "quote": "If you suspect a stroke, access EMS immediately. ... Sudden, severe headache with no known cause.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "seizure (of a non-epileptic person)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Seizure (of a non-epileptic person).",
+      "level_quote": "If you suspect a stroke, access EMS immediately.",
+      "quote": "If you suspect a stroke, access EMS immediately. ... Seizure (of a non-epileptic person).",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Stroke",
+      "category": "Medical conditions",
+      "page": 271,
+      "warning_sign": "mild stroke-like symptoms that last less than a few minutes",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Mild stroke-like symptoms that last less than a few minutes indicate a transient ischemic attack (TIA) or \u201cmini stroke\u201d. The person experiencing these symptoms should seek medical care as soon as possible to decrease the risk of more permanent outcomes.",
+      "level_quote": "The person experiencing these symptoms should seek medical care as soon as possible to decrease the risk of more permanent outcomes.",
+      "quote": "The person experiencing these symptoms should seek medical care as soon as possible to decrease the risk of more permanent outcomes. ... Mild stroke-like symptoms that last less than a few minutes indicate a transient ischemic attack (TIA) or \u201cmini stroke\u201d. The person experiencing these symptoms should seek medical care as soon as possible to decrease the risk of more permanent outcomes.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Allergic reaction and anaphylaxis": [
+    {
+      "topic": "Allergic reaction and anaphylaxis",
+      "category": "Medical conditions",
+      "page": 279,
+      "warning_sign": "difficulty breathing including shortness of breath, wheezing or asthma-like appearance",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "difficulty breathing including shortness of breath, wheezing or asthma-like appearance",
+      "level_quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS.",
+      "quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS. ... difficulty breathing including shortness of breath, wheezing or asthma-like appearance",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Allergic reaction and anaphylaxis",
+      "category": "Medical conditions",
+      "page": 279,
+      "warning_sign": "airway narrowing, swelling of the tongue, throat and larynx, causing hoarseness, noisy breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "airway narrowing, swelling of the tongue, throat and larynx, causing hoarseness, noisy breathing.",
+      "level_quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS.",
+      "quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS. ... airway narrowing, swelling of the tongue, throat and larynx, causing hoarseness, noisy breathing.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Allergic reaction and anaphylaxis",
+      "category": "Medical conditions",
+      "page": 279,
+      "warning_sign": "signs of shock including confusion or agitation, pale or ashen skin, which may lead to collapse and unresponsiveness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "signs of shock including confusion or agitation, pale or ashen skin, which may lead to collapse and unresponsiveness.",
+      "level_quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS.",
+      "quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS. ... signs of shock including confusion or agitation, pale or ashen skin, which may lead to collapse and unresponsiveness.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Allergic reaction and anaphylaxis",
+      "category": "Medical conditions",
+      "page": 279,
+      "warning_sign": "difficulty swallowing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Often, the first symptom occurring is difficulty swallowing.",
+      "level_quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS.",
+      "quote": "Anaphylaxis is a life-threatening condition requiring urgent medical attention. As soon as you suspect a severe allergic reaction, access EMS. ... Often, the first symptom occurring is difficulty swallowing.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Shock": [
+    {
+      "topic": "Shock",
+      "category": "Medical conditions",
+      "page": 288,
+      "warning_sign": "have ashen or pale skin with bluish lips, ears and fingers",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "have ashen or pale skin with bluish lips, ears and fingers",
+      "level_quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock.",
+      "quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock. ... have ashen or pale skin with bluish lips, ears and fingers",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Shock",
+      "category": "Medical conditions",
+      "page": 288,
+      "warning_sign": "have cool or clammy skin",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "have cool or clammy skin",
+      "level_quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock.",
+      "quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock. ... have cool or clammy skin",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Shock",
+      "category": "Medical conditions",
+      "page": 288,
+      "warning_sign": "sweat and shiver",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "sweat and shiver",
+      "level_quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock.",
+      "quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock. ... sweat and shiver",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Shock",
+      "category": "Medical conditions",
+      "page": 288,
+      "warning_sign": "feel weak, tired, or dizzy",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "feel weak, tired, or dizzy",
+      "level_quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock.",
+      "quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock. ... feel weak, tired, or dizzy",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Shock",
+      "category": "Medical conditions",
+      "page": 288,
+      "warning_sign": "have a rapid pulse and breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "have a rapid pulse and breathing",
+      "level_quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock.",
+      "quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock. ... have a rapid pulse and breathing",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Shock",
+      "category": "Medical conditions",
+      "page": 288,
+      "warning_sign": "display an altered mental status (anxious, sleepy)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "display an altered mental status (anxious, sleepy).",
+      "level_quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock.",
+      "quote": "Emergency medical care should be accessed immediately if it appears the person shows signs of shock. ... display an altered mental status (anxious, sleepy).",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Diabetic emergency": [
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "sweating with cold, clammy skin",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Someone with low blood sugar may experience: sweating with cold, clammy skin",
+      "level_quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever.",
+      "quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever. ... Someone with low blood sugar may experience: sweating with cold, clammy skin",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "weakness, faintness or hunger",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Someone with low blood sugar may experience: weakness, faintness or hunger",
+      "level_quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever.",
+      "quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever. ... Someone with low blood sugar may experience: weakness, faintness or hunger",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "drowsiness, restlessness, aggressiveness (often resembling drunkenness)",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Someone with low blood sugar may experience: drowsiness, restlessness, aggressiveness (often resembling drunkenness)",
+      "level_quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever.",
+      "quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever. ... Someone with low blood sugar may experience: drowsiness, restlessness, aggressiveness (often resembling drunkenness)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "headache",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Someone with low blood sugar may experience: headache",
+      "level_quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever.",
+      "quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever. ... Someone with low blood sugar may experience: headache",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "rapid pulse",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Someone with low blood sugar may experience: rapid pulse",
+      "level_quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever.",
+      "quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever. ... Someone with low blood sugar may experience: rapid pulse",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "muscle tremors",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Someone with low blood sugar may experience: muscle tremors",
+      "level_quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever.",
+      "quote": "Advise the person to seek medical help if their symptoms are occurring more frequently than usual or if they have a fever. ... Someone with low blood sugar may experience: muscle tremors",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Diabetic emergency",
+      "category": "Medical conditions",
+      "page": 291,
+      "warning_sign": "deteriorating level of response and leading eventually to seizures or unresponsiveness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Someone with low blood sugar may experience: deteriorating level of response and leading eventually to seizures or unresponsiveness.",
+      "level_quote": "If the person\u2019s condition does not improve quickly (around 30 minutes) or they become unresponsive access EMS.",
+      "quote": "If the person\u2019s condition does not improve quickly (around 30 minutes) or they become unresponsive access EMS. ... Someone with low blood sugar may experience: deteriorating level of response and leading eventually to seizures or unresponsiveness.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Seizure": [
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the person has hurt themselves",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person has hurt themselves",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: a. the person has hurt themselves",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: a. the person has hurt themselves ... the person has hurt themselves",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "it is the person\u2019s first seizure",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "it is the person\u2019s first seizure",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: b. it is the person\u2019s first seizure",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: b. it is the person\u2019s first seizure ... it is the person\u2019s first seizure",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the seizure lasts more than five consecutive minutes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the seizure lasts more than five consecutive minutes",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: c. the seizure lasts more than five consecutive minutes",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: c. the seizure lasts more than five consecutive minutes ... the seizure lasts more than five consecutive minutes",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the person does not regain responsiveness after the seizure",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person does not regain responsiveness after the seizure",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: d. the person does not regain responsiveness after the seizure",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: d. the person does not regain responsiveness after the seizure ... the person does not regain responsiveness after the seizure",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the person is experiencing repeated or different types of seizures than usual or the seizures have increased in frequency",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person is experiencing repeated or different types of seizures than usual or the seizures have increased in frequency",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: e. the person is experiencing repeated or different types of seizures than usual or the seizures have increased in frequency",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: e. the person is experiencing repeated or different types of seizures than usual or the seizures have increased in frequency ... the person is experiencing repeated or different types of seizures than usual or the seizures have increased in frequency",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the person is pregnant or diabetic",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person is pregnant or diabetic",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: f. the person is pregnant or diabetic",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: f. the person is pregnant or diabetic ... the person is pregnant or diabetic",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the person has a high fever",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person has a high fever",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: g. the person has a high fever",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: g. the person has a high fever ... the person has a high fever",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the person is under the influence of alcohol or drugs",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the person is under the influence of alcohol or drugs",
+      "level_quote": "Access emergency medical services (EMS) in any of the following cases: h. the person is under the influence of alcohol or drugs",
+      "quote": "Access emergency medical services (EMS) in any of the following cases: h. the person is under the influence of alcohol or drugs ... the person is under the influence of alcohol or drugs",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Seizure",
+      "category": "Medical conditions",
+      "page": 295,
+      "warning_sign": "the seizure lasts longer than five minutes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the seizure lasts longer than five minutes",
+      "level_quote": "A seizure that lasts longer than five minutes is called \u201cstatus epilepticus\u201d. It is a severe condition and requires immediate medical assistance \u2013 access help right away.",
+      "quote": "A seizure that lasts longer than five minutes is called \u201cstatus epilepticus\u201d. It is a severe condition and requires immediate medical assistance \u2013 access help right away. ... the seizure lasts longer than five minutes",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Feeling faint": [
+    {
+      "topic": "Feeling faint",
+      "category": "Medical conditions",
+      "page": 299,
+      "warning_sign": "The person does not become completely unresponsive and usually becomes fully responsive immediately after.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "More often, the person does not become completely unresponsive and usually becomes fully responsive immediately after.",
+      "level_quote": "Feeling faint and fainting does not usually require medical care.",
+      "quote": "Feeling faint and fainting does not usually require medical care. ... More often, the person does not become completely unresponsive and usually becomes fully responsive immediately after.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Feeling faint",
+      "category": "Medical conditions",
+      "page": 299,
+      "warning_sign": "The person is unresponsive after fainting.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "If the person does not become responsive immediately after fainting, they may be experiencing something more severe (e.g., a heart attack). Access help immediately.",
+      "level_quote": "Access help immediately.",
+      "quote": "Access help immediately. ... If the person does not become responsive immediately after fainting, they may be experiencing something more severe (e.g., a heart attack). Access help immediately.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Fever": [
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "a rash",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "a rash",
+      "level_quote": "Access emergency medical services immediately if the person has a fever combined with any of the following:",
+      "quote": "Access emergency medical services immediately if the person has a fever combined with any of the following: ... a rash",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "a change in mental status",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "a change in mental status",
+      "level_quote": "Access emergency medical services immediately if the person has a fever combined with any of the following:",
+      "quote": "Access emergency medical services immediately if the person has a fever combined with any of the following: ... a change in mental status",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "difficulty breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "difficulty breathing",
+      "level_quote": "Access emergency medical services immediately if the person has a fever combined with any of the following:",
+      "quote": "Access emergency medical services immediately if the person has a fever combined with any of the following: ... difficulty breathing",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "severe abdominal pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "severe abdominal pain",
+      "level_quote": "Access emergency medical services immediately if the person has a fever combined with any of the following:",
+      "quote": "Access emergency medical services immediately if the person has a fever combined with any of the following: ... severe abdominal pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "sensitivity to light and vomiting",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "sensitivity to light and vomiting",
+      "level_quote": "Access emergency medical services immediately if the person has a fever combined with any of the following:",
+      "quote": "Access emergency medical services immediately if the person has a fever combined with any of the following: ... sensitivity to light and vomiting",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "a baby under three months of age with a fever",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the baby with a fever is under three months of age",
+      "level_quote": "A baby, child or adult should receive medical care as soon as possible if:",
+      "quote": "A baby, child or adult should receive medical care as soon as possible if: ... the baby with a fever is under three months of age",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "a child with a temperature higher than 39\u00b0C (102.5\u00b0F)",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the child has a temperature higher than 39\u00b0 C (102.5\u00b0 F)",
+      "level_quote": "A baby, child or adult should receive medical care as soon as possible if:",
+      "quote": "A baby, child or adult should receive medical care as soon as possible if: ... the child has a temperature higher than 39\u00b0 C (102.5\u00b0 F)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "an adult with a fever over 65 years of age",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the person with fever is over 65 years of age",
+      "level_quote": "A baby, child or adult should receive medical care as soon as possible if:",
+      "quote": "A baby, child or adult should receive medical care as soon as possible if: ... the person with fever is over 65 years of age",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "a person with a fever who has cancer, a weakened immune system, sickle cell disease, or is taking medications which affect their immune system",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the person with fever has cancer, a weakened immune system, sickle cell disease, or is taking medications which affect their immune system",
+      "level_quote": "A baby, child or adult should receive medical care as soon as possible if:",
+      "quote": "A baby, child or adult should receive medical care as soon as possible if: ... the person with fever has cancer, a weakened immune system, sickle cell disease, or is taking medications which affect their immune system",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "a fever that does not decrease with paracetamol or lasts more than three days",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the fever does not decrease with paracetamol or lasts more than three days",
+      "level_quote": "A baby, child or adult should receive medical care as soon as possible if:",
+      "quote": "A baby, child or adult should receive medical care as soon as possible if: ... the fever does not decrease with paracetamol or lasts more than three days",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Fever",
+      "category": "Medical conditions",
+      "page": 304,
+      "warning_sign": "additional symptoms that worry you",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "additional symptoms occur that worry you.",
+      "level_quote": "A baby, child or adult should receive medical care as soon as possible if:",
+      "quote": "A baby, child or adult should receive medical care as soon as possible if: ... additional symptoms occur that worry you.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Abdominal pain": [
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "vomits blood",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "vomits blood",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... vomits blood",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "has chest pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has chest pain",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... has chest pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "was involved in an accident",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "was involved in an accident",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... was involved in an accident",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "has sharp and severe abdominal pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has sharp and severe abdominal pain",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... has sharp and severe abdominal pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "shows signs and symptoms of shock",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "shows signs and symptoms of shock",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... shows signs and symptoms of shock",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "has blood with bowel movements (this can appear as black, tarry bowel movements or red blood)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has blood with bowel movements (this can appear as black, tarry bowel movements or red blood)",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... has blood with bowel movements (this can appear as black, tarry bowel movements or red blood)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "experiences high fever (higher than 40\u00b0C for babies, children and older)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "experiences high fever (higher than 40\u00b0C for babies, children and older)",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... experiences high fever (higher than 40\u00b0C for babies, children and older)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "is bleeding while pregnant",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "is bleeding while pregnant",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... is bleeding while pregnant",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "has an altered level of responsiveness.",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has an altered level of responsiveness.",
+      "level_quote": "access emergency medical services",
+      "quote": "access emergency medical services ... has an altered level of responsiveness.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "the pain does not subside",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the pain does not subside",
+      "level_quote": "access medical care if",
+      "quote": "access medical care if ... the pain does not subside",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "abdominal pain is accompanied by severe diarrhoea and repeated vomiting, which can lead to dehydration especially in older people or young children",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "abdominal pain is accompanied by severe diarrhoea and repeated vomiting, which can lead to dehydration especially in older people or young children",
+      "level_quote": "access medical care if",
+      "quote": "access medical care if ... abdominal pain is accompanied by severe diarrhoea and repeated vomiting, which can lead to dehydration especially in older people or young children",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Abdominal pain",
+      "category": "Medical conditions",
+      "page": 308,
+      "warning_sign": "the person has a fever (higher than 38\u00b0C).",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the person has a fever (higher than 38\u00b0C).",
+      "level_quote": "access medical care if",
+      "quote": "access medical care if ... the person has a fever (higher than 38\u00b0C).",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Emergency childbirth": [
+    {
+      "topic": "Emergency childbirth",
+      "category": "Medical conditions",
+      "page": 313,
+      "warning_sign": "contractions occurring at increasingly short intervals",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "painful contractions occurring at increasingly short intervals",
+      "level_quote": "support the woman to notify her chosen birthing partner and preferred birth attendants, or to support her transportation to her chosen birth facility.",
+      "quote": "support the woman to notify her chosen birthing partner and preferred birth attendants, or to support her transportation to her chosen birth facility. ... painful contractions occurring at increasingly short intervals",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Emergency childbirth",
+      "category": "Medical conditions",
+      "page": 313,
+      "warning_sign": "contractions coming in short intervals (one contraction every five minutes)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the contractions come in short intervals (one contraction every five minutes)",
+      "level_quote": "support the woman to notify her chosen birthing partner and preferred birth attendants, or to support her transportation to her chosen birth facility.",
+      "quote": "support the woman to notify her chosen birthing partner and preferred birth attendants, or to support her transportation to her chosen birth facility. ... the contractions come in short intervals (one contraction every five minutes)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Emergency childbirth",
+      "category": "Medical conditions",
+      "page": 313,
+      "warning_sign": "the woman\u2019s waters break",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "the woman\u2019s waters break",
+      "level_quote": "support the woman to notify her chosen birthing partner and preferred birth attendants, or to support her transportation to her chosen birth facility.",
+      "quote": "support the woman to notify her chosen birthing partner and preferred birth attendants, or to support her transportation to her chosen birth facility. ... the woman\u2019s waters break",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Sore throat": [
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "difficulty breathing",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has difficulty breathing",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... has difficulty breathing",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "fever, dehydration, painful neck or rash",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "also experiences fever, dehydration, a painful neck or a rash",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... also experiences fever, dehydration, a painful neck or a rash",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "cannot drink",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "is not able to drink",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... is not able to drink",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "severe pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has severe pain",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... has severe pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "no improvement after multiple days",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "does not see any improvements after multiple days",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... does not see any improvements after multiple days",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "cannot manage secretions (e.g., drooling)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "is unable to manage ay secretions (e.g., drooling)",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... is unable to manage ay secretions (e.g., drooling)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "earache",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has an earache",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... has an earache",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Sore throat",
+      "category": "Medical conditions",
+      "page": 321,
+      "warning_sign": "frequent sore throat",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "experiences a sore throat frequently",
+      "level_quote": "The first aid provider should access medical care if someone with a sore throat:",
+      "quote": "The first aid provider should access medical care if someone with a sore throat: ... experiences a sore throat frequently",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Earache": [
+    {
+      "topic": "Earache",
+      "category": "Medical conditions",
+      "page": 324,
+      "warning_sign": "discharge coming from the ear",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "discharge coming from the ear",
+      "level_quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever.",
+      "quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever. ... discharge coming from the ear",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Earache",
+      "category": "Medical conditions",
+      "page": 324,
+      "warning_sign": "hearing loss",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "hearing loss",
+      "level_quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever.",
+      "quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever. ... hearing loss",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Earache",
+      "category": "Medical conditions",
+      "page": 324,
+      "warning_sign": "vertigo",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "vertigo",
+      "level_quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever.",
+      "quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever. ... vertigo",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Earache",
+      "category": "Medical conditions",
+      "page": 324,
+      "warning_sign": "fever",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "fever",
+      "level_quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever.",
+      "quote": "Seek medical advice if there is discharge coming from the ear, hearing loss, vertigo or fever. ... fever",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Earache",
+      "category": "Medical conditions",
+      "page": 324,
+      "warning_sign": "earache not improving within 48 hours",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "the earache does not improve within 48 hours",
+      "level_quote": "The person should seek medical advice if the symptoms don\u2019t get better (or get worse) within 48\u00a0hours.",
+      "quote": "The person should seek medical advice if the symptoms don\u2019t get better (or get worse) within 48\u00a0hours. ... the earache does not improve within 48 hours",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Headache": [
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "fever",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "a rash, as this may indicate meningitis",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... a rash, as this may indicate meningitis",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... a rash, as this may indicate meningitis ... a rash, as this may indicate meningitis",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "vomiting",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... vomiting",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... vomiting ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "a sore or stiff neck",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... a sore or stiff neck",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... a sore or stiff neck ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "memory loss",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... memory loss",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... memory loss ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "neck pain or stiffness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... neck pain or stiffness",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... neck pain or stiffness ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "coordination problems",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... coordination problems",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... coordination problems ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "problems with eyesight",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... problems with eyesight",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... problems with eyesight ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "drowsiness or sleepiness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... drowsiness or sleepiness",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... drowsiness or sleepiness ... Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "severe pain following a head injury",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... follows a Head injury",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... follows a Head injury ... Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "severe pain becoming worse very fast",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... becomes worse very fast",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... becomes worse very fast ... Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "severe pain occurring during exertion or a change in posture",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... occurs during exertion (e.g., exercise) or a change in posture",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... occurs during exertion (e.g., exercise) or a change in posture ... Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "severe pain starting suddenly within the last three months of pregnancy",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... started suddenly within the last three months of pregnancy",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... started suddenly within the last three months of pregnancy ... Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Headache",
+      "category": "Medical conditions",
+      "page": 326,
+      "warning_sign": "severe pain not going away even after taking painkillers or reducing potential causes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "level_quote": "Access emergency medical care if the headache is severe and is accompanied by: ... does not go away even after taking painkillers or reducing potential causes.",
+      "quote": "Access emergency medical care if the headache is severe and is accompanied by: ... does not go away even after taking painkillers or reducing potential causes. ... Sometimes headaches can indicate a more serious disorder. Access emergency medical care if the headache is severe and is accompanied by:",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Hiccups": [
+    {
+      "topic": "Hiccups",
+      "category": "Medical conditions",
+      "page": 330,
+      "warning_sign": "hiccups last longer than 48 hours",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Seek medical advice if the hiccups last longer than 48 hours or if the person has other symptoms in combination with hiccups, such as chest pain, weakness in their limbs or face, headache or trouble keeping balance.",
+      "level_quote": "Seek medical advice if the hiccups last longer than 48 hours",
+      "quote": "Seek medical advice if the hiccups last longer than 48 hours ... Seek medical advice if the hiccups last longer than 48 hours or if the person has other symptoms in combination with hiccups, such as chest pain, weakness in their limbs or face, headache or trouble keeping balance.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hiccups",
+      "category": "Medical conditions",
+      "page": 330,
+      "warning_sign": "other symptoms in combination with hiccups such as chest pain, weakness in their limbs or face, headache or trouble keeping balance",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Seek medical advice if the hiccups last longer than 48 hours or if the person has other symptoms in combination with hiccups, such as chest pain, weakness in their limbs or face, headache or trouble keeping balance.",
+      "level_quote": "Seek medical advice if the hiccups last longer than 48 hours",
+      "quote": "Seek medical advice if the hiccups last longer than 48 hours ... Seek medical advice if the hiccups last longer than 48 hours or if the person has other symptoms in combination with hiccups, such as chest pain, weakness in their limbs or face, headache or trouble keeping balance.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Hyperthermia": [
+    {
+      "topic": "Hyperthermia",
+      "category": "Environmental",
+      "page": 332,
+      "warning_sign": "shows unusual behaviour, confusion or becomes unresponsive",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "shows unusual behaviour, confusion or becomes unresponsive",
+      "level_quote": "access emergency medical services (EMS)",
+      "quote": "access emergency medical services (EMS) ... shows unusual behaviour, confusion or becomes unresponsive",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hyperthermia",
+      "category": "Environmental",
+      "page": 332,
+      "warning_sign": "has a seizure",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has a seizure",
+      "level_quote": "access emergency medical services (EMS)",
+      "quote": "access emergency medical services (EMS) ... has a seizure",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hyperthermia",
+      "category": "Environmental",
+      "page": 332,
+      "warning_sign": "has a body temperature above 39\u00b0C (102.2\u00b0F)",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "has a body temperature above 39\u00b0C (102.2\u00b0F)",
+      "level_quote": "access emergency medical services (EMS)",
+      "quote": "access emergency medical services (EMS) ... has a body temperature above 39\u00b0C (102.2\u00b0F)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hyperthermia",
+      "category": "Environmental",
+      "page": 332,
+      "warning_sign": "stops sweating",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "stops sweating",
+      "level_quote": "access emergency medical services (EMS)",
+      "quote": "access emergency medical services (EMS) ... stops sweating",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hyperthermia",
+      "category": "Environmental",
+      "page": 332,
+      "warning_sign": "cannot drink without vomiting",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "cannot drink without vomiting.",
+      "level_quote": "access emergency medical services (EMS)",
+      "quote": "access emergency medical services (EMS) ... cannot drink without vomiting.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Dehydration": [
+    {
+      "topic": "Dehydration",
+      "category": "Environmental",
+      "page": 337,
+      "warning_sign": "the person's condition does not improve quickly",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "they are losing more fluid than they can take in (e.g., because of vomiting or diarrhoea)",
+      "level_quote": "seek medical advice if they are in doubt, or if the person:",
+      "quote": "seek medical advice if they are in doubt, or if the person: ... they are losing more fluid than they can take in (e.g., because of vomiting or diarrhoea)",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Dehydration",
+      "category": "Environmental",
+      "page": 337,
+      "warning_sign": "the person urinates very little or not at all and the urine has a dark colour",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "they urinate very little or not at all and the urine has a dark colour",
+      "level_quote": "seek medical advice if they are in doubt, or if the person:",
+      "quote": "seek medical advice if they are in doubt, or if the person: ... they urinate very little or not at all and the urine has a dark colour",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Dehydration",
+      "category": "Environmental",
+      "page": 337,
+      "warning_sign": "the person has fever or signs of heat exhaustion",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "they have fever or signs of heat exhaustion",
+      "level_quote": "seek medical advice if they are in doubt, or if the person:",
+      "quote": "seek medical advice if they are in doubt, or if the person: ... they have fever or signs of heat exhaustion",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Dehydration",
+      "category": "Environmental",
+      "page": 337,
+      "warning_sign": "the person is a baby, child or older adult",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "is a baby, child or older adult",
+      "level_quote": "seek medical advice if they are in doubt, or if the person:",
+      "quote": "seek medical advice if they are in doubt, or if the person: ... is a baby, child or older adult",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Hypothermia": [
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "shivering",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 shivering",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 shivering",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "poor coordination",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 poor coordination",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 poor coordination",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "slow movements",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 slow movements",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 slow movements",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "mild confusion",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 mild confusion",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 mild confusion",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "skin becomes paler, ashen or loses its colour",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 skin becomes paler, ashen or loses its colour",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 skin becomes paler, ashen or loses its colour",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "bluish colouring to lips, ears, fingers and toes",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 bluish colouring to lips, ears, fingers and toes.",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 bluish colouring to lips, ears, fingers and toes.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "no shivering",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 no shivering",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 no shivering",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "disorientation, lack of memory",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 disorientation, lack of memory",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 disorientation, lack of memory",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "exposed skin becomes blue and swollen",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 exposed skin becomes blue and swollen",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 exposed skin becomes blue and swollen",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "the person may become incoherent or behave irrationally",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 the person may become incoherent or behave irrationally",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 the person may become incoherent or behave irrationally",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Hypothermia",
+      "category": "Environmental",
+      "page": 343,
+      "warning_sign": "coordination continues to worsen; the person cannot walk or use their hands",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 coordination continues to worsen; the person cannot walk or use their hands.",
+      "level_quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately.",
+      "quote": "For all cases of hypothermia, the first aid provider should access emergency medical care immediately. ... \u2022 coordination continues to worsen; the person cannot walk or use their hands.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Frostbite": [
+    {
+      "topic": "Frostbite",
+      "category": "Environmental",
+      "page": 349,
+      "warning_sign": "skin flushing can decrease as the skin cools, and it can appear paler from decreased blood flow",
+      "level": "SEEK_CARE_SOON",
+      "sign_quote": "Skin becomes cold, hard to the touch, waxy, and blisters can form. As frostbite progresses, the skin dies and turns dark blue or black.",
+      "level_quote": "Always access medical care in the case of frostbite.",
+      "quote": "Always access medical care in the case of frostbite. ... Skin becomes cold, hard to the touch, waxy, and blisters can form. As frostbite progresses, the skin dies and turns dark blue or black.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Altitude sickness": [
+    {
+      "topic": "Altitude sickness",
+      "category": "Environmental",
+      "page": 352,
+      "warning_sign": "difficulty breathing while resting",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "difficulty breathing while resting; coughing; weakness or decreased physical performance; chest tightness or congestion",
+      "level_quote": "requires immediate, safe descent",
+      "quote": "requires immediate, safe descent ... difficulty breathing while resting; coughing; weakness or decreased physical performance; chest tightness or congestion",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Altitude sickness",
+      "category": "Environmental",
+      "page": 352,
+      "warning_sign": "change in responsiveness, behaviour, normal movement or coordination",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "Change in responsiveness, behaviour, normal movement or coordination in a person either with or without acute mountain sickness.",
+      "level_quote": "It is life-threatening and requires immediate, safe descent.",
+      "quote": "It is life-threatening and requires immediate, safe descent. ... Change in responsiveness, behaviour, normal movement or coordination in a person either with or without acute mountain sickness.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Altitude sickness",
+      "category": "Environmental",
+      "page": 352,
+      "warning_sign": "at least two of the following signs: crackling or wheezing heard in one or both lungs when breathing; bluish colouring to the skin, lips and fingers; rapid breathing and elevated heart rate",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "At least two of the following signs: crackling or wheezing heard in one or both lungs when breathing; bluish colouring to the skin, lips and fingers; rapid breathing and elevated heart rate.",
+      "level_quote": "requires immediate, safe descent",
+      "quote": "requires immediate, safe descent ... At least two of the following signs: crackling or wheezing heard in one or both lungs when breathing; bluish colouring to the skin, lips and fingers; rapid breathing and elevated heart rate.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Motion sickness": [
+    {
+      "topic": "Motion sickness",
+      "category": "Environmental",
+      "page": 356,
+      "warning_sign": "The person\u2019s skin may become pale or ashen.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "Initially, the person\u2019s skin may become pale or ashen.",
+      "level_quote": "First aid steps",
+      "quote": "First aid steps ... Initially, the person\u2019s skin may become pale or ashen.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Motion sickness",
+      "category": "Environmental",
+      "page": 356,
+      "warning_sign": "The person may feel dizzy or have a headache.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "The person may feel dizzy or have a headache.",
+      "level_quote": "First aid steps",
+      "quote": "First aid steps ... The person may feel dizzy or have a headache.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Motion sickness",
+      "category": "Environmental",
+      "page": 356,
+      "warning_sign": "As symptoms progress, the person may experience nausea or vomiting.",
+      "level": "TREAT_IN_FIELD",
+      "sign_quote": "As symptoms progress, the person may experience nausea or vomiting.",
+      "level_quote": "First aid steps",
+      "quote": "First aid steps ... As symptoms progress, the person may experience nausea or vomiting.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Decompression illness": [
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "unusual fatigue",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 unusual fatigue",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 unusual fatigue",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "skin itch",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 skin itch",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 skin itch",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "pain in joints and muscles of the arms, legs or body",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 pain in joints and muscles of the arms, legs or body",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 pain in joints and muscles of the arms, legs or body",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "dizziness, vertigo, ringing in the ears",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 dizziness, vertigo, ringing in the ears",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 dizziness, vertigo, ringing in the ears",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "numbness, tingling, paralysis",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 numbness, tingling, paralysis",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 numbness, tingling, paralysis",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "shortness of breath",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 shortness of breath.",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 shortness of breath.",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "dizziness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 dizziness",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 dizziness",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "chest pain",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 chest pain",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 chest pain",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "disorientation",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 disorientation",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 disorientation",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "bloody froth from the mouth or nose",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 bloody froth from the mouth or nose",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 bloody froth from the mouth or nose",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "paralysis or weakness",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 paralysis or weakness",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 paralysis or weakness",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "convulsions",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 convulsions",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 convulsions",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Decompression illness",
+      "category": "Environmental",
+      "page": 360,
+      "warning_sign": "becoming unresponsive",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 becoming unresponsive.",
+      "level_quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111.",
+      "quote": "Access EMS. If possible, call the Divers Alert Network +1-919-684-9111. ... \u2022 becoming unresponsive.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Radiation injuries": [
+    {
+      "topic": "Radiation injuries",
+      "category": "Environmental",
+      "page": 363,
+      "warning_sign": "burns, blister or ulcers",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 burns, blister or ulcers",
+      "level_quote": "The first aid provider should protect their own safety and avoid touching or approaching suspected radioactive materials or accident scenes.",
+      "quote": "The first aid provider should protect their own safety and avoid touching or approaching suspected radioactive materials or accident scenes. ... \u2022 burns, blister or ulcers",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Radiation injuries",
+      "category": "Environmental",
+      "page": 363,
+      "warning_sign": "nausea, vomiting, diarrhoea",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 nausea, vomiting, diarrhoea",
+      "level_quote": "The first aid provider should protect their own safety and avoid touching or approaching suspected radioactive materials or accident scenes.",
+      "quote": "The first aid provider should protect their own safety and avoid touching or approaching suspected radioactive materials or accident scenes. ... \u2022 nausea, vomiting, diarrhoea",
+      "source": "IFRC First Aid Guidelines 2020"
+    },
+    {
+      "topic": "Radiation injuries",
+      "category": "Environmental",
+      "page": 363,
+      "warning_sign": "weakness, headaches, dizziness and or fatigue",
+      "level": "EVACUATE_NOW",
+      "sign_quote": "\u2022 weakness, headaches, dizziness and or fatigue.",
+      "level_quote": "The first aid provider should protect their own safety and avoid touching or approaching suspected radioactive materials or accident scenes.",
+      "quote": "The first aid provider should protect their own safety and avoid touching or approaching suspected radioactive materials or accident scenes. ... \u2022 weakness, headaches, dizziness and or fatigue.",
+      "source": "IFRC First Aid Guidelines 2020"
+    }
+  ],
+  "Traumatic event": [],
+  "Suicidal ideation": [],
+  "Acute grief": []
+}

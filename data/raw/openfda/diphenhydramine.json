@@ -1,0 +1,104 @@
+{
+  "spl_product_data_elements": [
+    "Allergy Relief Diphenhydramine HCl DIPHENHYDRAMINE HYDROCHLORIDE DIPHENHYDRAMINE STARCH, CORN D&C RED NO. 27 ALUMINUM LAKE DIBASIC CALCIUM PHOSPHATE DIHYDRATE MAGNESIUM STEARATE MICROCRYSTALLINE CELLULOSE POLYETHYLENE GLYCOL, UNSPECIFIED POLYVINYL ALCOHOL, UNSPECIFIED SILICON DIOXIDE STEARIC ACID TALC TITANIUM DIOXIDE 44;329"
+  ],
+  "active_ingredient": [
+    "Active ingredient (in each tablet) Diphenhydramine HCl 25 mg"
+  ],
+  "purpose": [
+    "Purpose Antihistamine"
+  ],
+  "indications_and_usage": [
+    "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: itchy, watery eyes sneezing runny nose itching of the nose or throat temporarily relieves these symptoms due to the common cold: sneezing runny nose"
+  ],
+  "warnings": [
+    "Warnings Do not use to make a child sleepy with any other product containing diphenhydramine, even one used on skin Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers. When using this product marked drowsiness may occur avoid alcoholic beverages alcohol, sedatives, and tranquilizers may increase drowsiness use caution when driving a motor vehicle or operating machinery excitability may occur, especially in children If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "do_not_use": [
+    "Do not use to make a child sleepy with any other product containing diphenhydramine, even one used on skin"
+  ],
+  "ask_doctor": [
+    "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland"
+  ],
+  "ask_doctor_or_pharmacist": [
+    "Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers."
+  ],
+  "when_using": [
+    "When using this product marked drowsiness may occur avoid alcoholic beverages alcohol, sedatives, and tranquilizers may increase drowsiness use caution when driving a motor vehicle or operating machinery excitability may occur, especially in children"
+  ],
+  "pregnancy_or_breast_feeding": [
+    "If pregnant or breast-feeding, ask a health professional before use."
+  ],
+  "keep_out_of_reach_of_children": [
+    "Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away."
+  ],
+  "dosage_and_administration": [
+    "Directions do not take more than directed take every 4 to 6 hours, or as directed by a doctor do not take more than 6 times in 24 hours adults and children 12 years and over 1 to 2 tablets children 6 to under 12 years 1 tablet children under 6 years do not use"
+  ],
+  "dosage_and_administration_table": [
+    "<table width=\"375px\"><col/><col/><tbody><tr><td styleCode=\" Botrule Toprule Lrule Rrule\">adults and children 12 years and over</td><td styleCode=\" Botrule Toprule Lrule Rrule\">1 to 2 tablets</td></tr><tr><td styleCode=\" Botrule Toprule Lrule Rrule\">children 6 to under 12 years</td><td styleCode=\" Botrule Toprule Lrule Rrule\">1 tablet</td></tr><tr><td styleCode=\" Botrule Toprule Lrule Rrule\">children under 6 years</td><td styleCode=\" Botrule Toprule Lrule Rrule\">do not use</td></tr></tbody></table>"
+  ],
+  "storage_and_handling": [
+    "Other information each tablet contains: calcium 30 mg store at 25\u00b0C (77\u00b0F); excursions permitted between 15\u00b0-30\u00b0C (59\u00b0-86\u00b0F) protect from moisture see end flap for expiration date and lot number"
+  ],
+  "inactive_ingredient": [
+    "Inactive ingredients corn starch, D&C red #27 aluminum lake, dibasic calcium phosphate dihydrate, magnesium stearate, microcrystalline cellulose, polyethylene glycol, polyvinyl alcohol, silicon dioxide, stearic acid, talc, titanium dioxide"
+  ],
+  "questions": [
+    "Questions or comments? 1-800-426-9391"
+  ],
+  "package_label_principal_display_panel": [
+    "Principal Display Panel \u2020 Compare to the active ingredient in Benadryl\u00ae Allergy ULTRATAB\u00ae Tablets NDC 71141-177-32 Allergy Relief DIPHENHYDRAMINE HCl 25 mg ANTIHISTAMINE by LiDL\u00ae RELIEVES: SNEEZING, RUNNY NOSE, ITCHY/WATERY EYES, AND ITCHY THROAT Actual Size 100 TABLETS TAMPER EVIDENT: DO NOT USE IF IMPRINTED SAFETY SEAL UNDER CAP IS BROKEN OR MISSING \u2020 This product is not manufactured or distributed by Johnson & Johnson Corporation, owner of the registered trademark Benadryl\u00ae Allergy ULTRATAB\u00ae Tablets. 50844 ORG072132912 DISTRIBUTED BY LIDL US, LLC ARLINGTON, VA 22202 1-844-344-5071 www.lidl.com Lidl 44-329 Lidl 44-329"
+  ],
+  "set_id": "00f89eee-0edc-40dc-9297-8645afb91004",
+  "id": "5fed2e36-83fa-4f60-859a-580e71fd61e8",
+  "effective_time": "20260414",
+  "version": "4",
+  "openfda": {
+    "application_number": [
+      "M012"
+    ],
+    "brand_name": [
+      "Allergy Relief"
+    ],
+    "generic_name": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "manufacturer_name": [
+      "Lidl US LLC"
+    ],
+    "product_ndc": [
+      "71141-177"
+    ],
+    "product_type": [
+      "HUMAN OTC DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "DIPHENHYDRAMINE HYDROCHLORIDE"
+    ],
+    "rxcui": [
+      "1049630"
+    ],
+    "spl_id": [
+      "5fed2e36-83fa-4f60-859a-580e71fd61e8"
+    ],
+    "spl_set_id": [
+      "00f89eee-0edc-40dc-9297-8645afb91004"
+    ],
+    "package_ndc": [
+      "71141-177-32"
+    ],
+    "is_original_packager": [
+      true
+    ],
+    "upc": [
+      "4056489731832"
+    ],
+    "unii": [
+      "TC2D6JAD40"
+    ]
+  }
+}

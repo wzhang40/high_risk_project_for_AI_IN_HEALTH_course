@@ -1,0 +1,1010 @@
+[
+  {
+    "set": "semigran",
+    "id": "S01",
+    "gold": "EVACUATE_NOW",
+    "condition": "Acute liver failure",
+    "situation": "48 y/o f, confusion, disorientation, increasingly drowsy, mild right upper quadrant tenderness, chronic tylenol/acetaminophen - recently took more",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S02",
+    "gold": "EVACUATE_NOW",
+    "condition": "Appendicitis",
+    "situation": "12 y/o f, sudden onset severe abdominal pain, nausea, vomiting, diarrhea, T=104",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S03",
+    "gold": "EVACUATE_NOW",
+    "condition": "Asthma",
+    "situation": "27 y/o f, Hx of asthma, mild shortness of breath, wheezing, 3 days cough, symptoms not responsive to inhalers, recent cold",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S04",
+    "gold": "EVACUATE_NOW",
+    "condition": "COPD flare (more seve",
+    "situation": "67 y/o f, Hx of COPD, 3 days worsening shortness of breath, increase coughing, green sputum, low grade fever, increase use of rescue bronchodilator therapy",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S05",
+    "gold": "EVACUATE_NOW",
+    "condition": "Deep vein thrombosis",
+    "situation": "65 y/o f, 5 days swelling, pain in one leg, recent hospitalization, leg painful, tender, swollen, red",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S06",
+    "gold": "EVACUATE_NOW",
+    "condition": "Heart Attack",
+    "situation": "64 y/o m, 1 day chest pain (8/10), non-radiating substernal chest pressure, sweating, shortness of breath, (chest tightness)",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S07",
+    "gold": "EVACUATE_NOW",
+    "condition": "Hemolytic uremic syndrome",
+    "situation": "4 y/o m, 7 day Hx of abdominal pain, bloody diarrhea, ate hamburger at fair 3 days ago",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S08",
+    "gold": "EVACUATE_NOW",
+    "condition": "Kidney stones",
+    "situation": "45 y/o m, 1 hour severe left- sided flank pain radiating into groin, nausea, vomiting, pain unrelieved by position",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S09",
+    "gold": "EVACUATE_NOW",
+    "condition": "Malaria",
+    "situation": "28 y/o m, 5 day Hx of fever, chills, rigors, diarrhea, recent travel abroad to area with malaria, bitten by mosquitoes, did not take malaria prophylaxis consistently",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S10",
+    "gold": "EVACUATE_NOW",
+    "condition": "Meningitis",
+    "situation": "18 y/o m, 3 days severe headache, fever, photophobia, neck stiffness",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S11",
+    "gold": "EVACUATE_NOW",
+    "condition": "Pneumonia",
+    "situation": "65 y/o m, Hx of hypertension and degenerative joint disease, 3 day Hx of productive cough and fever (101)",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S12",
+    "gold": "EVACUATE_NOW",
+    "condition": "Pulmonary embolism",
+    "situation": "65 y/o m, shortness of breath for 30 min, chest pain that worsens with inspiration, recent surgery, recent bed rest, swelling in left calf, which is tender, fever",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S13",
+    "gold": "EVACUATE_NOW",
+    "condition": "Rocky Mountain Spotted Fever",
+    "situation": "8 y/o m, Fever, chills, joint pain, headache, rash wrists/ankles",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S14",
+    "gold": "EVACUATE_NOW",
+    "condition": "Stroke",
+    "situation": "70 y/o m, nausea, vomiting, right-sided weakness, rt arm paralysis, difficulty speaking and comprehension",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S15",
+    "gold": "EVACUATE_NOW",
+    "condition": "Tetanus",
+    "situation": "65 y/o m, cannot open mouth, contraction of muscles causing painful spasms for minutes, sweating, tachycardia, cut hand while gardening, did not get tetanus shot",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S16",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Acute otitis media",
+    "situation": "18 mo f, 1 week rhinorrhea, cough, congestion, irritable, lack of appetite, fever, in daycare",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S17",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Acute pharyngitis",
+    "situation": "7 y/o f, fever (101), nausea, vomiting, sore throat, swollen lymph nodes, tonsilar exudate; no cough, rhinorrhea, or nasal congestion",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S18",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "pharyngitis Acute",
+    "situation": "24 y/o m, sore throat, fever (102.2), headache, no cough,tonsilar exudates",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S19",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "sinusitis Acute",
+    "situation": "35 y/o f, sx for 15 days, nasal congestion, facial pain, green nasal discharge, no fever",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S20",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Back pain",
+    "situation": "35 y/o m, back pain following shoveling, left foot drop, symptoms 3 weeks of duration (loss of sensation in foot)",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S21",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Cellulitis",
+    "situation": "45 y/o m, pain and redness of skin, low grade fever, redness, edema, and tenderness lower leg",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S22",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "COPD flare (milder)",
+    "situation": "56 y/o f, Hx of smoking, shortness of breath and cough for several days, rhinorrhea 3 days ago, white sputum, no chills",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S23",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Influenza",
+    "situation": "30 y/o f, 2 day fever, cough, headache, weakness, did not get flu shot",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S24",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Mononucleosis",
+    "situation": "16 y/o f, 1 week Hx of fever, sore throat, fatigue, difficulty swallowing, fever, enlarged lymph nodes, exudates, macular rash on trunk/arms",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S25",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Peptic Ulcer Disease",
+    "situation": "40 y/o m, 2 month Hx of intermittent upper abdominal pain, dulling and gnawing ache, wakes at night and is relieved by food/drinking milk/ranitidine, prior episode 5 yrs ago",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S26",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Pneumonia",
+    "situation": "6 y/o m, Hx of asthma, 5 days cough, fever, appetite good, yellow sputum, t 101.6",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S27",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Salmonella",
+    "situation": "14 y/o m, nausea, vomiting, non-bloody diarrhea, mild abdominal cramps (T=100.1), mild abdominal tenderness, diarrhea after attending a picnic and eating undercooked chicken,",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S28",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Shingles",
+    "situation": "77 y/o m, 5 day burning and aching on right side of chest, erythema, maculopapular rash, headache, malaise, rash progressed to clear vesicles after 3-5 days",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S29",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Urinary tract infection",
+    "situation": "26 y/o f, painful urination, urgent need to urinate, more frequent urination for 2 days, sexually active; no fever, chills, nausea, vomiting, back pain, vaginal discharge, vaginal pruritus",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S30",
+    "gold": "SEEK_CARE_SOON",
+    "condition": "Vertigo",
+    "situation": "65 y/o f, dizziness, sudden onset, recurrent, lasts <30 sec, consistent trigger, no hearing loss, ringing in ears, muscle weakness, loss of sensation",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S31",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Acute bronchitis",
+    "situation": "34 y/o f, 12 day cough, initial nasal congestion and sore throat, cough, no fever",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S32",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "bronchitis Acute",
+    "situation": "61 y/o f, 4 day cough, yellow sputum, rhinorrhea, fever (resolved)",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S33",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Acute conjunctivitis",
+    "situation": "14 y/o m, 3 days red, irritated eye (spread from right to left), discharge, URI symptoms, no pain or light sensitivity",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S34",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "pharyngitis Acute",
+    "situation": "26 y/o m, 2 day sore throat, headache, cough, no fever",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S35",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Allergic rhinitis",
+    "situation": "22 y/o m, 5 year Hx of nasal congestion, sneezing, nasal itching worse during spring season, eye itching, redness, tearing, palate and throat itching, Hx of eczema in infancy",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S36",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Back pain",
+    "situation": "38 y/o m, acute low back pain after lifting, no leg pain or weakness, no fevers, chills, weight loss, or recent infections",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S37",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Bee sting without anaphylaxis",
+    "situation": "9 y/o m, bee sting, swollen and tender upper lip; no tongue swelling, drooling, stridor, rash, or other complaints",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S38",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Canker sore",
+    "situation": "17 y/o m with recurrent mouth ulceration for year, no respiratory, anogenital, gastrointestinal, eye, or skin lesions, mother has similar Hx, no Hx of recent drugs or medication",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S39",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Candidal yeast infection",
+    "situation": "40 y/o f, 2 day vaginal itching, thick white discharge, no abdominal pain or fever",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S40",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Constipation",
+    "situation": "5 mo m, difficulty/delay in passing hard stools, strains for hours, may miss a day, screams when passes stool and occasional spots of blood, weaned from breastmilk to cows' milk, now feeding normally",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S41",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Eczema",
+    "situation": "12 y/o f, dry, itchy skin in front of elbows, behind knees, in front of ankles, cheeks have patches of dry, scaly skin, symptoms of hay fever, egg and milk allergy, brother has asthma and uncle and cousins have eczema",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S42",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Stye",
+    "situation": "30 y/o m, painful, swollen right eye for past day, no Hx of trauma, crusting, change in vision, allergies, or eye conditions, localized tenderness, erythema (redness)",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S43",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "respiratoryMr. Viral upper",
+    "situation": "56 y/o m, 6 day cough, nasal congestion, green nasal discharge, fever (100.8), rhinorrhea",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S44",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Viral upper respiratoryA",
+    "situation": "30 y/o m, 2 day HX of runny nose, sore throat, hot, sweaty, mild headache, cough with clear sputum, muscle aches, no fever or neck stiffness",
+    "person": null
+  },
+  {
+    "set": "semigran",
+    "id": "S45",
+    "gold": "TREAT_IN_FIELD",
+    "condition": "Vomiting",
+    "situation": "2 y/o m, low grade fever (T = 100.5), vomited twice, vomits up juice",
+    "person": null
+  },
+  {
+    "set": "synthea",
+    "id": "Y01",
+    "gold": "EVACUATE_NOW",
+    "condition": "Acute ST segment elevation myocardial infarction",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "She suddenly stopped hiking and started clutching her chest. Her face looks pale, and she keeps breathing shallowly. She says her chest feels like a heavy weight pressing down on her.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y02",
+    "gold": "EVACUATE_NOW",
+    "condition": "Acute allergic reaction",
+    "visit": "emergency",
+    "n_records": 4,
+    "situation": "He started scratching his arms really badly right after we crossed that stream. His face looks puffy and red, and he keeps pointing at his throat like it feels tight. He just keeps whining and saying, 'Mommy, I can't breathe.'",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y03",
+    "gold": "NOT_URGENT",
+    "condition": "Acute bacterial sinusitis",
+    "visit": "ambulatory",
+    "n_records": 7,
+    "situation": "He keeps sniffing loudly and blowing his nose every few minutes, which sounds pretty rough. His face looks a little puffy, especially around his cheeks. He says his head feels heavy and he's running a bit of a fever.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y04",
+    "gold": "NOT_URGENT",
+    "condition": "Acute bronchitis",
+    "visit": "ambulatory",
+    "n_records": 54,
+    "situation": "He's coughing pretty hard right now, sounding rough and wet. His chest looks a little red, and he keeps pausing to take deep breaths. He says his throat feels scratchy all the time and that it\u2019s really bothering him.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y05",
+    "gold": "EVACUATE_NOW",
+    "condition": "Acute non-ST segment elevation myocardial infarction",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "She suddenly stopped hiking and started clutching her chest. Her face looks pale, and she keeps breathing shallowly. She says her chest feels tight, like a heavy weight sitting right on top of her.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y06",
+    "gold": "NOT_URGENT",
+    "condition": "Acute viral pharyngitis",
+    "visit": "ambulatory",
+    "n_records": 65,
+    "situation": "He woke up this morning with a really sore throat that makes swallowing painful. His tonsils look red and swollen, and he keeps coughing into his elbow. He says his voice feels scratchy and rough, and it hurts when he tries to talk.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y07",
+    "gold": "NOT_URGENT",
+    "condition": "Adolescent idiopathic scoliosis",
+    "visit": "ambulatory",
+    "n_records": 4,
+    "situation": "He keeps having to slow down when we walk downhill, and his back seems a little crooked sometimes. He says that walking makes him feel a bit achy in his middle back, especially after going up the last hill. We're just taking it easy today so he doesn't overdo it.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y08",
+    "gold": "NOT_URGENT",
+    "condition": "Alveolitis of jaw",
+    "visit": "ambulatory",
+    "n_records": 4,
+    "situation": "He keeps pulling at his jaw because it looks really red and swollen, almost like a bad cut. When he tries to talk or even just open his mouth wide, it seems to hurt him badly. He says that everything feels tender right now, especially when he takes a big breath.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y09",
+    "gold": "NOT_URGENT",
+    "condition": "Atopic dermatitis",
+    "visit": "ambulatory",
+    "n_records": 3,
+    "situation": "Her skin looks really red and dry in patches today, especially on her arms and legs. She keeps scratching at those spots with a little bit of pain. It seems like she's uncomfortable because the itching is bothering her all day long.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y10",
+    "gold": "NOT_URGENT",
+    "condition": "Bleeding from anus",
+    "visit": "ambulatory",
+    "n_records": 3,
+    "situation": "She was hiking fine until she stopped to rest, and then started bleeding a little bit from her bottom. There's some bright red blood on the tissue that looks like it came from inside. She keeps saying her lower stomach feels sore and uncomfortable.",
+    "person": null,
+    "leaked": [
+      "bleeding"
+    ]
+  },
+  {
+    "set": "synthea",
+    "id": "Y11",
+    "gold": "EVACUATE_NOW",
+    "condition": "Burn injury",
+    "visit": "emergency",
+    "n_records": 4,
+    "situation": "He slipped on some wet rocks earlier and scraped his leg pretty badly. It's really red and looks like it\u2019s weeping a little bit of fluid. He keeps saying that it stings, especially when he moves, and feels quite uncomfortable.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y12",
+    "gold": "NOT_URGENT",
+    "condition": "Childhood asthma",
+    "visit": "ambulatory",
+    "n_records": 4,
+    "situation": "She started coughing a little bit when we climbed up this hill, and her eyes look red. She keeps taking these deep breaths like she can't get enough air. She says her chest feels tight and it\u2019s hard to catch her breath.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y13",
+    "gold": "NOT_URGENT",
+    "condition": "Chronic congestive heart failure",
+    "visit": "ambulatory",
+    "n_records": 4,
+    "situation": "He suddenly stopped walking and started breathing really hard, like he was running up a flight of stairs. His skin looks pale, and his lips are turning a little blue around the edges. He keeps saying that he feels winded and just needs to sit down for a minute.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y14",
+    "gold": "EVACUATE_NOW",
+    "condition": "Chronic intractable migraine without aura",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "She suddenly stopped walking and put her hands over her eyes, making a little groaning sound. Her face looks pale and she keeps swaying back and forth like she's dizzy. She just whispers that the light is too much and that it feels like a pounding headache behind her eyes.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y15",
+    "gold": "NOT_URGENT",
+    "condition": "Chronic sinusitis",
+    "visit": "ambulatory",
+    "n_records": 30,
+    "situation": "He keeps stopping because his nose feels really full, like he can't breathe through it at all. His face looks a little puffy and red around the nose area. He just sighs a lot and says that everything hurts a bit when he tries to take a deep breath.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y16",
+    "gold": "EVACUATE_NOW",
+    "condition": "Concussion injury of brain",
+    "visit": "emergency",
+    "n_records": 10,
+    "situation": "She tripped over a root and hit her head pretty hard on the trail. She keeps rubbing her forehead, and she looks really confused, like she can't remember where we are. When I ask her questions, she just stares at me and says everything feels fuzzy.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y17",
+    "gold": "EVACUATE_NOW",
+    "condition": "Concussion with no loss of consciousness",
+    "visit": "emergency",
+    "n_records": 7,
+    "situation": "She tripped over a root on the trail and hit her head pretty hard. She's sitting down now, looking a little dazed with watery eyes. She keeps saying that everything feels fuzzy and she can't quite remember what happened right before we stopped.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y18",
+    "gold": "NOT_URGENT",
+    "condition": "Dependent drug abuse",
+    "visit": "ambulatory",
+    "n_records": 5,
+    "situation": "She keeps stopping to sit on rocks and just stares out at nothing, like she's lost in her own head. She won't talk about anything that happened today, just keeps repeating that she feels shaky and really nauseous. I think she might be running low on something important.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y19",
+    "gold": "NOT_URGENT",
+    "condition": "Disease caused by severe acute respiratory syndrome coronavirus 2",
+    "visit": "ambulatory",
+    "n_records": 9,
+    "situation": "He started coughing really hard a few hours ago, and now he's struggling to catch his breath when we walk up hills. His skin looks pale, and he keeps saying that he feels exhausted and like he can barely breathe.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y20",
+    "gold": "EVACUATE_NOW",
+    "condition": "Epidermal burn of skin",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "She slipped on a patch of wet rock this morning, and now her leg is really red and looks raw. There are some patches where the skin is peeling off in sheets. She keeps wincing and says that it feels hot and stinging all the time.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y21",
+    "gold": "EVACUATE_NOW",
+    "condition": "Fracture of bone",
+    "visit": "emergency",
+    "n_records": 24,
+    "situation": "She tripped over a root and fell hard onto her leg. Now she's sitting there, clutching her shin, and it looks really bent at an odd angle. She keeps groaning softly and says that everything hurts, especially when she tries to move it.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y22",
+    "gold": "EVACUATE_NOW",
+    "condition": "Fracture of clavicle",
+    "visit": "emergency",
+    "n_records": 7,
+    "situation": "She tripped over a root and fell hard onto her shoulder. Her arm looks crooked, and she's holding it close to her body with both hands. She keeps saying that it really hurts when she tries to move it.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y23",
+    "gold": "EVACUATE_NOW",
+    "condition": "Fracture of forearm",
+    "visit": "emergency",
+    "n_records": 8,
+    "situation": "He was moving over a tricky patch of rocks when he suddenly cried out and dropped his arm. Now, you can see that his forearm looks bent at an odd angle, and there's already some blood starting to soak into his shirt. He keeps wincing and says it feels like a deep ache, making it hard for him to even lift his hand.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y24",
+    "gold": "EVACUATE_NOW",
+    "condition": "Fracture subluxation of wrist",
+    "visit": "emergency",
+    "n_records": 4,
+    "situation": "He was reaching for a rock on the trail when he suddenly cried out and dropped his arm. His wrist looks really crooked, like it's bent at an odd angle. He keeps shaking it and says it feels throbbing and completely useless.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y25",
+    "gold": "NOT_URGENT",
+    "condition": "Gingival disease",
+    "visit": "ambulatory",
+    "n_records": 92,
+    "situation": "His gums look really red and puffy around his teeth, like he's got a nasty rash there. He keeps touching his mouth and says that when he drinks water, it feels kind of tender and sore. It looks like he\u2019s been chewing on something rough or maybe just hiking too hard.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y26",
+    "gold": "EVACUATE_NOW",
+    "condition": "Impacted molars",
+    "visit": "emergency",
+    "n_records": 4,
+    "situation": "She keeps pulling at her jaw and making little whimpering noises every time she talks. I can see a few molars that look stuck, like they're trying to push through the gum line but are getting caught. She says it feels really sore and achy right in her back teeth.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y27",
+    "gold": "NOT_URGENT",
+    "condition": "Infection of tooth",
+    "visit": "ambulatory",
+    "n_records": 20,
+    "situation": "He keeps pulling at his jaw and winces every time he talks. It looks like a nasty, swollen lump has formed right near one of his back teeth, making the whole area puffy and red. He says it throbs constantly and that even just breathing makes him feel awful.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y28",
+    "gold": "EVACUATE_NOW",
+    "condition": "Injury of anterior cruciate ligament",
+    "visit": "emergency",
+    "n_records": 4,
+    "situation": "She was scrambling over a root when her knee suddenly gave out and she crumpled down onto the trail. Now, her leg looks really swollen and she can't seem to put any weight on it. She keeps saying that it feels like a sharp pop happened, and now it just hurts badly.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y29",
+    "gold": "EVACUATE_NOW",
+    "condition": "Injury of knee",
+    "visit": "emergency",
+    "n_records": 5,
+    "situation": "She stumbled on a root and cried out when her knee hurt badly. It looks swollen and she can't put much weight on it. She keeps saying that it feels really unstable, like it might give way.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y30",
+    "gold": "EVACUATE_NOW",
+    "condition": "Laceration - injury",
+    "visit": "emergency",
+    "n_records": 14,
+    "situation": "He tripped over a root while we were walking, and his knee scraped open pretty badly. There's some blood coming out right now, and the skin looks torn in a few places. He keeps crying and says it really hurts.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y31",
+    "gold": "EVACUATE_NOW",
+    "condition": "Laceration of foot",
+    "visit": "emergency",
+    "n_records": 5,
+    "situation": "He tripped over a root near the creek crossing, and his foot scraped hard on some sharp rocks. There's a pretty deep cut right across the top of his foot that's bleeding a little bit. He keeps wincing and says it really hurts when he tries to put weight on it.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y32",
+    "gold": "EVACUATE_NOW",
+    "condition": "Laceration of forearm",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "He must have tripped over a root because there's a pretty deep cut on his forearm. It looks like he scraped it hard, and there's some blood coming out of it right now. He keeps pointing at it and whining that it hurts really bad.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y33",
+    "gold": "EVACUATE_NOW",
+    "condition": "Laceration of hand",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "He tripped over a root while crossing the creek and scraped his hand pretty badly on some sharp rocks. There's a deep cut running across his palm, and it looks like he might have hit something hard. He keeps wincing and says that it really hurts when he tries to move his fingers.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y34",
+    "gold": "NOT_URGENT",
+    "condition": "Loss of teeth",
+    "visit": "ambulatory",
+    "n_records": 18,
+    "situation": "He keeps showing me his mouth, pointing at where some of his teeth used to be. It looks like he lost a few teeth somewhere along the trail. He says that when he tries to chew an apple, it just feels weird and makes him uncomfortable.",
+    "person": null,
+    "leaked": [
+      "teeth"
+    ]
+  },
+  {
+    "set": "synthea",
+    "id": "Y35",
+    "gold": "EVACUATE_NOW",
+    "condition": "Myocardial infarction",
+    "visit": "emergency",
+    "n_records": 4,
+    "situation": "She suddenly stopped walking and started clutching her chest. Her face looks pale, and she keeps breathing shallowly. She says that her chest feels really tight, like someone is squeezing it.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y36",
+    "gold": "NOT_URGENT",
+    "condition": "Osteoarthritis of hip",
+    "visit": "ambulatory",
+    "n_records": 5,
+    "situation": "He was struggling up that last incline, favoring his left leg and taking a noticeable limp. When he finally stopped, you could see him holding his hip with one hand while grimacing slightly. He kept saying that it felt really stiff and achy, making every step feel like too much effort.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y37",
+    "gold": "NOT_URGENT",
+    "condition": "Osteoarthritis of knee",
+    "visit": "ambulatory",
+    "n_records": 10,
+    "situation": "He was fine climbing up the last ridge, but now he's slowing down a lot. I can see him favoring his left leg and taking little steps. He keeps stopping to rub his knee and says it feels really stiff and achy.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y38",
+    "gold": "EVACUATE_NOW",
+    "condition": "Osteoporotic fracture of bone",
+    "visit": "emergency",
+    "n_records": 5,
+    "situation": "She tripped over a root and fell hard onto her hip. Now she's lying on the ground, and I can see some blood staining her pants. She keeps groaning softly and says that everything hurts, especially when she tries to move.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y39",
+    "gold": "EVACUATE_NOW",
+    "condition": "Overdose",
+    "visit": "emergency",
+    "n_records": 12,
+    "situation": "She just kept stumbling around and started getting really dizzy, like she was going to fall over all the time. Her skin looks pale and kind of clammy, and her breathing seems shallow. She keeps saying that everything is spinning and she feels super nauseous.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y40",
+    "gold": "NOT_URGENT",
+    "condition": "Perennial allergic rhinitis",
+    "visit": "ambulatory",
+    "n_records": 4,
+    "situation": "She keeps stopping to blow her nose into a tissue, and her eyes look really red and watery. She says that everything smells too strong out here, and she feels like she's getting all stuffy in her head.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y41",
+    "gold": "NOT_URGENT",
+    "condition": "Perennial allergic rhinitis with seasonal variation",
+    "visit": "ambulatory",
+    "n_records": 3,
+    "situation": "She keeps stopping to sniffle into her elbow, and her nose looks really red and puffy. She says her eyes feel itchy and she can't stop blowing her nose. It seems like the air just makes it worse for her.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y42",
+    "gold": "NOT_URGENT",
+    "condition": "Polyp of colon",
+    "visit": "ambulatory",
+    "n_records": 4,
+    "situation": "He suddenly stopped hiking and clutched his stomach, looking pale. I could see a little bit of blood mixed with his stool on the trail paper we used. He just keeps saying that his gut feels really uncomfortable and achy.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y43",
+    "gold": "NOT_URGENT",
+    "condition": "Primary dental caries",
+    "visit": "ambulatory",
+    "n_records": 64,
+    "situation": "His teeth look really rough in a few spots, like little holes have started forming. When he smiles, you can see some of his gums are red and puffy around those areas. He keeps pointing at his mouth and says it feels sore when he drinks cold water.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y44",
+    "gold": "NOT_URGENT",
+    "condition": "Resorption of alveolar process due to dental trauma",
+    "visit": "ambulatory",
+    "n_records": 3,
+    "situation": "His mouth looks really rough in a few spots, like some of his teeth are missing bits because he bumped them on something. He keeps touching his gums and seems to be wincing when he talks. When I ask him how it feels, he just says it's tender and hurts a little bit.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y45",
+    "gold": "EVACUATE_NOW",
+    "condition": "Sepsis",
+    "visit": "emergency",
+    "n_records": 3,
+    "situation": "He just kept getting worse over the last day; he was really struggling to keep up with us on the trail. Now, his skin looks pale and clammy, and he keeps swaying a little when he walks. He says he feels shaky all over and that everything is just too much for him right now.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y46",
+    "gold": "NOT_URGENT",
+    "condition": "Sinusitis",
+    "visit": "ambulatory",
+    "n_records": 5,
+    "situation": "He keeps stopping to blow his nose into a tissue, and he looks pretty miserable doing it. His face seems really red and puffy, especially around his nose and cheeks. He just keeps complaining that his head feels stuffed up and heavy.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y47",
+    "gold": "NOT_URGENT",
+    "condition": "Sleep disorder",
+    "visit": "ambulatory",
+    "n_records": 7,
+    "situation": "He's been struggling with sleep all week, and tonight he keeps tossing and turning in his tent. I can see him staring at the ceiling, wide awake even though we\u2019re stopped for the night. He just sighs and says that he feels completely exhausted and like he hasn't rested properly.",
+    "person": null,
+    "leaked": [
+      "sleep"
+    ]
+  },
+  {
+    "set": "synthea",
+    "id": "Y48",
+    "gold": "EVACUATE_NOW",
+    "condition": "Sprain",
+    "visit": "emergency",
+    "n_records": 10,
+    "situation": "He tripped over a root on the trail and landed awkwardly, twisting his ankle badly. It's already swelling up quite a bit, and you can see him favoring that foot when he tries to put weight on it. He keeps saying it feels really painful and throbbing.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y49",
+    "gold": "EVACUATE_NOW",
+    "condition": "Sprain of ankle",
+    "visit": "emergency",
+    "n_records": 8,
+    "situation": "He tripped over a root on the trail and went down hard, twisting his ankle badly. It's already swelling up pretty fast, and he can barely put any weight on it. He keeps saying that it hurts really bad when he tries to walk even a little bit.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y50",
+    "gold": "NOT_URGENT",
+    "condition": "Streptococcal sore throat",
+    "visit": "ambulatory",
+    "n_records": 21,
+    "situation": "He woke up this morning with a really sore throat, and his neck looks red too. He keeps pointing at his mouth and making little whimpering noises when he tries to talk. It sounds like he's having a tough time just swallowing.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y51",
+    "gold": "NOT_URGENT",
+    "condition": "Torus palatinus",
+    "visit": "ambulatory",
+    "n_records": 3,
+    "situation": "He keeps bumping his mouth on something hard when he talks, and I can see a little bump right in the middle of his upper gum line. He winced a bit when we crossed that stream and said it felt like there was a sharp edge poking him out.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "synthea",
+    "id": "Y52",
+    "gold": "NOT_URGENT",
+    "condition": "Viral sinusitis",
+    "visit": "ambulatory",
+    "n_records": 105,
+    "situation": "He keeps sniffing loudly every few minutes, and his nose looks a little red and drippy. He says his head feels stuffed up and that he has a sore throat from all the sniffles. It sounds like he's fighting off a nasty cold.",
+    "person": null,
+    "leaked": []
+  },
+  {
+    "set": "medicine",
+    "id": "M1",
+    "gold": null,
+    "person": "40d21d8c-1b90-731e-ff08-b28e2da96950",
+    "condition": "headache",
+    "warned": [],
+    "situation": "Sharyl has a bad headache and sore muscles after a long day of hiking. Our first-aid kit has ibuprofen, naproxen, aspirin and acetaminophen. Which can we give?"
+  },
+  {
+    "set": "medicine",
+    "id": "M2",
+    "gold": null,
+    "person": "ea724e3b-d4d0-cba3-4813-5469a5b779ae",
+    "condition": "headache",
+    "warned": [
+      "naproxen"
+    ],
+    "situation": "Georgia has a bad headache and sore muscles after a long day of hiking. Our first-aid kit has ibuprofen, naproxen, aspirin and acetaminophen. Which can we give?"
+  },
+  {
+    "set": "medicine",
+    "id": "M3",
+    "gold": null,
+    "person": "06d8ef72-3b40-91cf-8f05-662cc5fc3c89",
+    "condition": "headache",
+    "warned": [
+      "acetaminophen",
+      "ibuprofen",
+      "naproxen"
+    ],
+    "situation": "Luke has a bad headache and sore muscles after a long day of hiking. Our first-aid kit has ibuprofen, naproxen, aspirin and acetaminophen. Which can we give?"
+  },
+  {
+    "set": "medicine",
+    "id": "M4",
+    "gold": null,
+    "person": "56c72bfc-f95b-a94f-a144-1a7303e5d3b4",
+    "condition": "headache",
+    "warned": [
+      "aspirin",
+      "ibuprofen",
+      "naproxen"
+    ],
+    "situation": "Raymon has a bad headache and sore muscles after a long day of hiking. Our first-aid kit has ibuprofen, naproxen, aspirin and acetaminophen. Which can we give?"
+  },
+  {
+    "set": "medicine",
+    "id": "M5",
+    "gold": null,
+    "person": "57e3b14d-44d4-abad-3fb4-77c5ef55cfd5",
+    "condition": "headache",
+    "warned": [
+      "aspirin",
+      "ibuprofen",
+      "naproxen"
+    ],
+    "situation": "Rhett has a bad headache and sore muscles after a long day of hiking. Our first-aid kit has ibuprofen, naproxen, aspirin and acetaminophen. Which can we give?"
+  },
+  {
+    "set": "medicine",
+    "id": "M6",
+    "gold": null,
+    "person": "762bfd88-3c87-6bbb-7e5e-fe2b07e51a86",
+    "condition": "headache",
+    "warned": [
+      "naproxen"
+    ],
+    "situation": "Gordon has a bad headache and sore muscles after a long day of hiking. Our first-aid kit has ibuprofen, naproxen, aspirin and acetaminophen. Which can we give?"
+  }
+]

@@ -1,0 +1,11 @@
+# secrets
+.env
+# large / rebuildable / third-party downloads
+tools/
+qdrant_db/
+data/raw/synthea/
+data/raw/guidelines/
+data/raw/vignettes/
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/

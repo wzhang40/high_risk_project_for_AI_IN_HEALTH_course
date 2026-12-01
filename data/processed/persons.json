@@ -1,0 +1,6167 @@
+[
+  {
+    "id": "40d21d8c-1b90-731e-ff08-b28e2da96950",
+    "name": "Sharyl Williamson",
+    "age": 43,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2023-10-29"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ethinyl estradiol + levonorgestrel",
+        "full_name": "{7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique]",
+        "rxnorm": "749762",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "5be8161e-cfc3-295b-adf7-ece4d0a5d035",
+    "name": "Vanesa Willms",
+    "age": 21,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "bc28ad42-d284-4cc5-e079-e86fbc180953",
+    "name": "Krystyna Senger",
+    "age": 32,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "a46f1644-55f9-9e9e-440d-9246e698386c",
+    "name": "Ashton Crist",
+    "age": 62,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1989-01-21"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1995-10-15"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1995-10-15"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2001-10-21"
+      },
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "2006-10-01"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "2010-09-02"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2021-09-12"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2022-09-18"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2022-09-18"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2022-09-18"
+      },
+      {
+        "name": "Hyperglycemia",
+        "snomed": "80394007",
+        "since": "2022-09-18"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2024-09-29"
+      }
+    ],
+    "medications": [
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of knee"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "metformin",
+        "full_name": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "rxnorm": "860975",
+        "reason": "Diabetes mellitus type 2"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "185bac72-df51-5270-a4b9-82150092bfe1",
+    "name": "Glayds Hammes",
+    "age": 2,
+    "sex": "F",
+    "conditions": [],
+    "medications": [
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Eggs (edible)",
+        "code": "102263004",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      },
+      {
+        "name": "Peanut",
+        "code": "762952008",
+        "category": "food",
+        "reaction": "Diarrhea",
+        "severity": "mild"
+      }
+    ]
+  },
+  {
+    "id": "0d32465b-60be-ea03-7f52-6cdd2d4769c0",
+    "name": "Wilhelmina Halvorson",
+    "age": 32,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "2019-05-23"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "85a09be1-8cdb-22ec-2239-a729b51bca70",
+    "name": "Cecilia Zamudio",
+    "age": 20,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Asthma",
+        "snomed": "195967001",
+        "since": "2026-09-06"
+      }
+    ],
+    "medications": [
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet",
+        "rxnorm": "857005",
+        "reason": null
+      },
+      {
+        "name": "drospirenone + ethinyl estradiol",
+        "full_name": "{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]",
+        "rxnorm": "748856",
+        "reason": null
+      },
+      {
+        "name": "albuterol",
+        "full_name": "albuterol 0.417 MG/ML Inhalation Solution",
+        "rxnorm": "351136",
+        "reason": "Childhood asthma"
+      },
+      {
+        "name": "fluticasone",
+        "full_name": "120 ACTUAT fluticasone propionate 0.11 MG/ACTUAT Metered Dose Inhaler [Flovent]",
+        "rxnorm": "896001",
+        "reason": "Childhood asthma"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Bee venom",
+        "code": "288328004",
+        "category": "environment",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      },
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Cutaneous hypersensitivity",
+        "severity": "mild"
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Lisinopril",
+        "code": "29046",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Eggs (edible)",
+        "code": "102263004",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Tree nut",
+        "code": "442571000124108",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Peanut",
+        "code": "762952008",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      }
+    ]
+  },
+  {
+    "id": "ea724e3b-d4d0-cba3-4813-5469a5b779ae",
+    "name": "Georgia Leffler",
+    "age": 23,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2025-09-27"
+      },
+      {
+        "name": "Normal pregnancy",
+        "snomed": "72892002",
+        "since": "2026-10-24"
+      }
+    ],
+    "medications": [
+      {
+        "name": "fexofenadine",
+        "full_name": "Fexofenadine hydrochloride 30 MG Oral Tablet",
+        "rxnorm": "997488",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Sulfamethoxazole / Trimethoprim",
+        "code": "10831",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      }
+    ]
+  },
+  {
+    "id": "3b0a8273-a6e8-08a5-17bd-57046e308097",
+    "name": "Winston Sawayn",
+    "age": 18,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2011-09-29"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "808eba10-ea91-2718-a034-e56bfba4acbb",
+    "name": "Guadalupe Torp",
+    "age": 39,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2012-08-20"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2012-08-20"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2015-08-24"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ferrous sulfate",
+        "full_name": "ferrous sulfate 325 MG Oral Tablet",
+        "rxnorm": "310325",
+        "reason": null
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "48752431-2be8-4af8-964b-0b1220989498",
+    "name": "Yanira Nienow",
+    "age": 22,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2022-09-23"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2022-09-23"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2026-11-04"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "full_name": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "rxnorm": "206905",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "4444ba29-2c37-094c-228a-f9a42a443f7e",
+    "name": "Abby Muller",
+    "age": 27,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2018-06-25"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "723fc86c-78db-4cda-e3c6-a7ff781ef547",
+    "name": "Richard Torp",
+    "age": 6,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Perennial allergic rhinitis",
+        "snomed": "446096008",
+        "since": "2023-05-15"
+      },
+      {
+        "name": "Childhood asthma",
+        "snomed": "233678006",
+        "since": "2024-09-18"
+      }
+    ],
+    "medications": [
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      },
+      {
+        "name": "budesonide",
+        "full_name": "budesonide 0.25 MG/ML Inhalation Suspension",
+        "rxnorm": "351109",
+        "reason": "Childhood asthma"
+      },
+      {
+        "name": "albuterol",
+        "full_name": "albuterol 0.83 MG/ML Inhalation Solution",
+        "rxnorm": "630208",
+        "reason": "Childhood asthma"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Nasal discharge present",
+        "severity": "mild"
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Lisinopril",
+        "code": "29046",
+        "category": "medication",
+        "reaction": "Cough",
+        "severity": "moderate"
+      },
+      {
+        "name": "Cow's milk",
+        "code": "3718001",
+        "category": "food",
+        "reaction": null,
+        "severity": null
+      }
+    ]
+  },
+  {
+    "id": "2a56f430-d46f-53d0-7ce4-1c14fc3eaa1a",
+    "name": "Lani Schaefer",
+    "age": 64,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Impacted molars",
+        "snomed": "196416002",
+        "since": "1990-03-03"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "1990-06-20"
+      },
+      {
+        "name": "Chronic intractable migraine without aura",
+        "snomed": "124171000119105",
+        "since": "1991-02-25"
+      },
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "1997-11-19"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1999-04-20"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2004-02-10"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2019-02-05"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2019-02-05"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2019-04-14"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2019-04-23"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2019-04-23"
+      },
+      {
+        "name": "Hyperglycemia",
+        "snomed": "80394007",
+        "since": "2023-05-30"
+      },
+      {
+        "name": "Neuropathy due to type 2 diabetes mellitus",
+        "snomed": "368581000119106",
+        "since": "2026-06-16"
+      }
+    ],
+    "medications": [
+      {
+        "name": "metformin",
+        "full_name": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "rxnorm": "860975",
+        "reason": "Diabetes mellitus type 2"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / HYDROcodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "b0458bbc-1aba-98fb-10c7-01622ae8e61a",
+    "name": "Thu Ondricka",
+    "age": 71,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1968-03-19"
+      },
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "1991-05-09"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2005-08-08"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2006-08-14"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2006-08-14"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2013-09-23"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2016-10-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "4f85a662-02cf-46e4-7f84-3c6838f2b51b",
+    "name": "Vallie Kling",
+    "age": 55,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Opioid abuse",
+        "snomed": "5602001",
+        "since": "1997-01-05"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2003-01-12"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2003-01-12"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2011-11-06"
+      },
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "2014-01-19"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Osteoarthritis of hip",
+        "snomed": "239872002",
+        "since": "2017-07-27"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2026-01-11"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2026-01-18"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of hip"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "acetaminophen + oxycodone",
+        "full_name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "rxnorm": "1049625",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "251d2e2e-19bd-7e2f-85e4-dc3bea82baa6",
+    "name": "Dawn Towne",
+    "age": 36,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Atopic dermatitis",
+        "snomed": "24079001",
+        "since": "1994-01-25"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2000-09-14"
+      },
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "2009-11-12"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2012-06-10"
+      },
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "2025-10-26"
+      }
+    ],
+    "medications": [
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "chlorpheniramine",
+        "full_name": "Chlorpheniramine Maleate 2 MG/ML Oral Solution",
+        "rxnorm": "477045",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Bee venom",
+        "code": "288328004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Nasal discharge present",
+        "severity": "mild"
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Cow's milk",
+        "code": "3718001",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "mild"
+      },
+      {
+        "name": "Eggs (edible)",
+        "code": "102263004",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Wheat",
+        "code": "412071004",
+        "category": "food",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "e27945b6-1301-8368-791e-af7e499e077f",
+    "name": "Reginia Dicki",
+    "age": 12,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "8cc9a0a4-2cfe-6168-4e83-d81dee208e3a",
+    "name": "Emile Boyle",
+    "age": 36,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2008-05-03"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2011-04-30"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2011-04-30"
+      },
+      {
+        "name": "Transformed migraine",
+        "snomed": "427419006",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Dependent drug abuse",
+        "snomed": "6525002",
+        "since": "2015-07-19"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2024-04-13"
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "d4176827-ad55-7702-dec3-38d3207a8ed9",
+    "name": "Yuette Prosacco",
+    "age": 32,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2007-02-24"
+      },
+      {
+        "name": "Recurrent urinary tract infection",
+        "snomed": "197927001",
+        "since": "2012-02-10"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2013-11-20"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2019-11-27"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "06be1445-70a6-5c40-ffb9-ab17944c2f4d",
+    "name": "Kelvin McKenzie",
+    "age": 21,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2023-10-19"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2024-10-24"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "bee78750-70e4-61ba-af57-9a5f0f3586eb",
+    "name": "Lauretta Grant",
+    "age": 4,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Childhood asthma",
+        "snomed": "233678006",
+        "since": "2025-12-26"
+      }
+    ],
+    "medications": [
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      },
+      {
+        "name": "budesonide",
+        "full_name": "budesonide 0.25 MG/ML Inhalation Suspension",
+        "rxnorm": "351109",
+        "reason": "Childhood asthma"
+      },
+      {
+        "name": "albuterol",
+        "full_name": "NDA020983 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler [Ventolin]",
+        "rxnorm": "859088",
+        "reason": "Childhood asthma"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Cow's milk",
+        "code": "3718001",
+        "category": "food",
+        "reaction": "Finding of vomiting",
+        "severity": "moderate"
+      },
+      {
+        "name": "Tree nut",
+        "code": "442571000124108",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      }
+    ]
+  },
+  {
+    "id": "777845b9-bf5c-76cb-ac22-55c196a9a685",
+    "name": "Hugo Rogahn",
+    "age": 47,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2013-03-02"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2015-03-14"
+      }
+    ],
+    "medications": [
+      {
+        "name": "chlorpheniramine",
+        "full_name": "Chlorpheniramine Maleate 2 MG/ML Oral Solution",
+        "rxnorm": "477045",
+        "reason": null
+      },
+      {
+        "name": "fentanyl",
+        "full_name": "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "rxnorm": "245134",
+        "reason": null
+      },
+      {
+        "name": "hydrocodone",
+        "full_name": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "rxnorm": "1860491",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + oxycodone",
+        "full_name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "rxnorm": "1049625",
+        "reason": null
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "oxycodone",
+        "full_name": "Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]",
+        "rxnorm": "1049504",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Eggs (edible)",
+        "code": "102263004",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "e277ddc2-0d44-ce6c-fd70-9270332ca5cb",
+    "name": "Odis Heidenreich",
+    "age": 6,
+    "sex": "M",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "a9c3221c-0bbf-4761-7c81-ace59deb2c5e",
+    "name": "Kerry Schulist",
+    "age": 46,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2000-07-24"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2005-04-14"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2005-04-14"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2022-02-17"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2024-02-22"
+      }
+    ],
+    "medications": [
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "867dd685-52f3-ac4b-990d-e3feb97c506e",
+    "name": "Milford Stracke",
+    "age": 55,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Adolescent idiopathic scoliosis",
+        "snomed": "203646004",
+        "since": "1982-08-12"
+      },
+      {
+        "name": "Chronic intractable migraine without aura",
+        "snomed": "124171000119105",
+        "since": "1994-08-08"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "1996-03-18"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "1999-04-12"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "1999-04-12"
+      },
+      {
+        "name": "Chronic kidney disease stage 2",
+        "snomed": "431856006",
+        "since": "2000-04-17"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2000-04-17"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2002-04-29"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2005-05-16"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2006-05-22"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "2012-03-12"
+      },
+      {
+        "name": "Chronic kidney disease stage 3",
+        "snomed": "433144002",
+        "since": "2012-03-12"
+      }
+    ],
+    "medications": [
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Prediabetes"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "06d8ef72-3b40-91cf-8f05-662cc5fc3c89",
+    "name": "Luke Ratke",
+    "age": 31,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-05"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-05"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2016-05-30"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + codeine",
+        "full_name": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "rxnorm": "993770",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + oxycodone",
+        "full_name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "rxnorm": "1049625",
+        "reason": null
+      },
+      {
+        "name": "ibuprofen",
+        "full_name": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "rxnorm": "206905",
+        "reason": null
+      },
+      {
+        "name": "tramadol",
+        "full_name": "tramadol hydrochloride 50 MG Oral Tablet",
+        "rxnorm": "835603",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "80ce0a43-72b5-c03c-0698-6365ae9d0fcc",
+    "name": "Albert O'Connell",
+    "age": 39,
+    "sex": "M",
+    "conditions": [],
+    "medications": [
+      {
+        "name": "hydrocortisone",
+        "full_name": "Hydrocortisone 10 MG/ML Topical Cream",
+        "rxnorm": "106258",
+        "reason": "Contact dermatitis"
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "fexofenadine",
+        "full_name": "Fexofenadine hydrochloride 60 MG Oral Tablet",
+        "rxnorm": "997501",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Aspirin",
+        "code": "1191",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      }
+    ]
+  },
+  {
+    "id": "19d9a767-2ed3-4a35-9043-e0a25b34355a",
+    "name": "Donald Cummerata",
+    "age": 32,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2001-05-27"
+      },
+      {
+        "name": "Asthma",
+        "snomed": "195967001",
+        "since": "2013-04-07"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2022-06-05"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2026-06-28"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2026-06-28"
+      }
+    ],
+    "medications": [
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "fluticasone",
+        "full_name": "120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler [Flovent]",
+        "rxnorm": "895996",
+        "reason": "Childhood asthma"
+      },
+      {
+        "name": "albuterol",
+        "full_name": "albuterol 0.83 MG/ML Inhalation Solution",
+        "rxnorm": "630208",
+        "reason": "Childhood asthma"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Wheal",
+        "severity": "mild"
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Lisinopril",
+        "code": "29046",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Wheat",
+        "code": "412071004",
+        "category": "food",
+        "reaction": "Diarrhea",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "d219a50e-31ae-7837-d092-933a508cc9fc",
+    "name": "Mei Hodkiewicz",
+    "age": 57,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Recurrent urinary tract infection",
+        "snomed": "197927001",
+        "since": "1986-09-21"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1992-01-01"
+      },
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "1994-05-23"
+      },
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "2005-10-23"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2019-10-30"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2019-10-30"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2019-10-30"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2023-07-25"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2023-11-22"
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "56c72bfc-f95b-a94f-a144-1a7303e5d3b4",
+    "name": "Raymon Goodwin",
+    "age": 60,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1970-03-05"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1988-06-11"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2008-04-19"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2008-04-19"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2012-04-28"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2013-05-25"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2020-06-13"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ferrous sulfate",
+        "full_name": "ferrous sulfate 325 MG Oral Tablet",
+        "rxnorm": "310325",
+        "reason": null
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "ba5bdf61-b6eb-de01-cce7-b69b6f4948bc",
+    "name": "Raeann Tillman",
+    "age": 25,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "613d7185-fc67-ac6d-e1d7-f86cc90f82ab",
+    "name": "Cindie Auer",
+    "age": 22,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "327dfed3-d93c-97c9-b79a-0eec148520fd",
+    "name": "Cristobal Koepp",
+    "age": 29,
+    "sex": "M",
+    "conditions": [],
+    "medications": [
+      {
+        "name": "fexofenadine",
+        "full_name": "Fexofenadine hydrochloride 30 MG Oral Tablet",
+        "rxnorm": "997488",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Bee venom",
+        "code": "288328004",
+        "category": "environment",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      },
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Nasal discharge present",
+        "severity": "mild"
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Eruption of skin",
+        "severity": "mild"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Eggs (edible)",
+        "code": "102263004",
+        "category": "food",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Wheat",
+        "code": "412071004",
+        "category": "food",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      },
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      },
+      {
+        "name": "Fish",
+        "code": "735971005",
+        "category": "food",
+        "reaction": "Eruption of skin",
+        "severity": "mild"
+      },
+      {
+        "name": "Peanut",
+        "code": "762952008",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "dbc21b51-df90-6c9a-dd09-294eb04171aa",
+    "name": "Marcos Gaona",
+    "age": 55,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "1995-08-31"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-05"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-05"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-05"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2016-02-29"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2016-03-11"
+      },
+      {
+        "name": "History of coronary artery bypass grafting",
+        "snomed": "399261000",
+        "since": "2016-03-17"
+      },
+      {
+        "name": "Localized  primary osteoarthritis of the hand",
+        "snomed": "201834006",
+        "since": "2021-10-29"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2022-04-04"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "2024-01-12"
+      },
+      {
+        "name": "Sleep apnea",
+        "snomed": "73430006",
+        "since": "2024-02-09"
+      }
+    ],
+    "medications": [
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Localized  primary osteoarthritis of the hand"
+      },
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "023d1fdc-faa0-dd49-bb75-95de866a3c67",
+    "name": "Gabriel Turner",
+    "age": 58,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1996-08-30"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2010-07-02"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2010-07-02"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2012-07-06"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2012-07-06"
+      },
+      {
+        "name": "Hyperglycemia",
+        "snomed": "80394007",
+        "since": "2013-07-12"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2016-07-29"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "2025-06-07"
+      },
+      {
+        "name": "Sleep apnea",
+        "snomed": "73430006",
+        "since": "2025-07-08"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2025-09-19"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2025-09-19"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2025-10-02"
+      }
+    ],
+    "medications": [
+      {
+        "name": "vitamin b12",
+        "full_name": "Vitamin B12 5 MG/ML Injectable Solution",
+        "rxnorm": "2001499",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "metformin",
+        "full_name": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "rxnorm": "860975",
+        "reason": "Diabetes mellitus type 2"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "5c4355ae-01b8-6981-a473-88f5f9f519a2",
+    "name": "Jerold Metz",
+    "age": 62,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "1984-02-13"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1986-11-24"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2014-09-22"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2015-09-28"
+      },
+      {
+        "name": "Septic shock",
+        "snomed": "76571007",
+        "since": "2019-02-02"
+      },
+      {
+        "name": "Sepsis",
+        "snomed": "91302008",
+        "since": "2019-02-02"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "4046cb40-9571-7234-a8aa-7ff924aaf70c",
+    "name": "Diedra Erdman",
+    "age": 11,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Atopic dermatitis",
+        "snomed": "24079001",
+        "since": "2015-01-18"
+      },
+      {
+        "name": "Perennial allergic rhinitis",
+        "snomed": "446096008",
+        "since": "2018-01-27"
+      }
+    ],
+    "medications": [
+      {
+        "name": "cetirizine",
+        "full_name": "cetirizine hydrochloride 5 MG Oral Tablet",
+        "rxnorm": "1014676",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Bee venom",
+        "code": "288328004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Cutaneous hypersensitivity",
+        "severity": "mild"
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Aspirin",
+        "code": "1191",
+        "category": "medication",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Wheat",
+        "code": "412071004",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      },
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      },
+      {
+        "name": "Tree nut",
+        "code": "442571000124108",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      }
+    ]
+  },
+  {
+    "id": "d7505dab-cdcb-921e-2531-ecc435dfe435",
+    "name": "Xavier Effertz",
+    "age": 61,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "1977-06-30"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2019-01-10"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2023-02-23"
+      },
+      {
+        "name": "Osteoarthritis of hip",
+        "snomed": "239872002",
+        "since": "2023-12-05"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2025-02-13"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2025-02-27"
+      },
+      {
+        "name": "History of myocardial infarction",
+        "snomed": "399211009",
+        "since": "2026-07-31"
+      },
+      {
+        "name": "Acute ST segment elevation myocardial infarction",
+        "snomed": "401303003",
+        "since": "2026-07-31"
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrocortisone",
+        "full_name": "Hydrocortisone 10 MG/ML Topical Cream",
+        "rxnorm": "106258",
+        "reason": "Contact dermatitis"
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "fexofenadine",
+        "full_name": "Fexofenadine hydrochloride 60 MG Oral Tablet",
+        "rxnorm": "997501",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of hip"
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + oxycodone",
+        "full_name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "rxnorm": "1049625",
+        "reason": null
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "aspirin",
+        "full_name": "aspirin 81 MG Oral Tablet",
+        "rxnorm": "243670",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet",
+        "rxnorm": "866436",
+        "reason": null
+      },
+      {
+        "name": "atorvastatin",
+        "full_name": "atorvastatin 80 MG Oral Tablet",
+        "rxnorm": "259255",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "cefdinir",
+        "code": "25037",
+        "category": "medication",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "cb805b6f-208c-3b0d-46d7-b3545f165b4b",
+    "name": "Brad Will",
+    "age": 9,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Perennial allergic rhinitis",
+        "snomed": "446096008",
+        "since": "2022-05-05"
+      }
+    ],
+    "medications": [
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "doxycycline",
+        "full_name": "doxycycline hyclate 100 MG",
+        "rxnorm": "1649987",
+        "reason": "Viral sinusitis"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Penicillin V",
+        "code": "7984",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      }
+    ]
+  },
+  {
+    "id": "42c98fed-6a09-98fe-b6fc-c3b2b5cc78cf",
+    "name": "Lekisha Borer",
+    "age": 45,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1984-07-24"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-02"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + codeine",
+        "full_name": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "rxnorm": "993770",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "b6fd2527-228d-3c82-96ea-158bbb8186c7",
+    "name": "Edwardo Ruecker",
+    "age": 52,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2008-12-16"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2013-12-25"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-01-31"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "bbd222f5-64c8-c53d-4a2d-e7c11081c0fe",
+    "name": "Johnie Durgan",
+    "age": 64,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1984-12-28"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1986-10-10"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1988-01-01"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2006-07-28"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2020-12-11"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2024-01-19"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "468b138f-2c3e-9f27-b3b3-f1d2c35dbee8",
+    "name": "Alan Steuber",
+    "age": 68,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Adolescent idiopathic scoliosis",
+        "snomed": "203646004",
+        "since": "1969-07-15"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1987-07-16"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1987-07-16"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1989-12-14"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "1989-12-14"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "1989-12-21"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "1997-07-19"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2018-05-31"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ferrous sulfate",
+        "full_name": "ferrous sulfate 325 MG Oral Tablet",
+        "rxnorm": "310325",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of knee"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "99b963b2-4497-97fb-d183-5798c1ba109d",
+    "name": "Benjamin Nikolaus",
+    "age": 17,
+    "sex": "M",
+    "conditions": [],
+    "medications": [
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet",
+        "rxnorm": "857005",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "383d3d0a-ae73-0904-9305-7faed49d61fc",
+    "name": "Gabriel Corwin",
+    "age": 70,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Adolescent idiopathic scoliosis",
+        "snomed": "203646004",
+        "since": "1967-03-29"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2000-06-09"
+      },
+      {
+        "name": "Osteoporosis",
+        "snomed": "64859006",
+        "since": "2016-09-09"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "2020-04-06"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "2024-10-25"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2024-10-25"
+      },
+      {
+        "name": "Gingivitis",
+        "snomed": "66383009",
+        "since": "2026-11-06"
+      }
+    ],
+    "medications": [
+      {
+        "name": "alendronic acid",
+        "full_name": "Alendronic acid 10 MG Oral Tablet",
+        "rxnorm": "904419",
+        "reason": "Osteoporosis"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "2561f862-3e2e-bbce-98ea-ec0f70a39ed3",
+    "name": "Rene Greenholt",
+    "age": 58,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1993-01-07"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2014-11-13"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2014-11-24"
+      },
+      {
+        "name": "Acute non-ST segment elevation myocardial infarction",
+        "snomed": "401314000",
+        "since": "2018-09-02"
+      },
+      {
+        "name": "History of myocardial infarction",
+        "snomed": "399211009",
+        "since": "2018-09-03"
+      },
+      {
+        "name": "Chronic congestive heart failure",
+        "snomed": "88805009",
+        "since": "2019-05-20"
+      },
+      {
+        "name": "Bleeding from anus",
+        "snomed": "6072007",
+        "since": "2023-12-26"
+      },
+      {
+        "name": "Protracted diarrhea",
+        "snomed": "236077008",
+        "since": "2023-12-26"
+      },
+      {
+        "name": "Metastatic malignant neoplasm to colon",
+        "snomed": "94260004",
+        "since": "2024-01-15"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2024-01-15"
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrocortisone",
+        "full_name": "Hydrocortisone 10 MG/ML Topical Cream",
+        "rxnorm": "106258",
+        "reason": "Contact dermatitis"
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 10 MG Oral Tablet",
+        "rxnorm": "311372",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet",
+        "rxnorm": "866436",
+        "reason": null
+      },
+      {
+        "name": "pravastatin",
+        "full_name": "pravastatin sodium 20 MG Oral Tablet",
+        "rxnorm": "904467",
+        "reason": null
+      },
+      {
+        "name": "aspirin",
+        "full_name": "aspirin 81 MG Oral Tablet",
+        "rxnorm": "243670",
+        "reason": null
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 20 MG Oral Tablet",
+        "rxnorm": "314077",
+        "reason": "Chronic congestive heart failure"
+      },
+      {
+        "name": "losartan",
+        "full_name": "losartan potassium 50 MG Oral Tablet",
+        "rxnorm": "979492",
+        "reason": "Chronic congestive heart failure"
+      },
+      {
+        "name": "carvedilol",
+        "full_name": "carvedilol 25 MG Oral Tablet",
+        "rxnorm": "200033",
+        "reason": "Chronic congestive heart failure"
+      },
+      {
+        "name": "furosemide",
+        "full_name": "Furosemide 40 MG Oral Tablet",
+        "rxnorm": "313988",
+        "reason": "Chronic congestive heart failure"
+      },
+      {
+        "name": "sacubitril + valsartan",
+        "full_name": "sacubitril 97 MG / valsartan 103 MG Oral Tablet [Entresto]",
+        "rxnorm": "1656356",
+        "reason": "Chronic congestive heart failure"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "ca24c746-ea13-3012-04b2-d2123f0340ea",
+    "name": "Colby Conroy",
+    "age": 57,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2000-10-11"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2025-09-03"
+      }
+    ],
+    "medications": [
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "a2b61c0a-6085-ca0f-dacd-7aa144f79583",
+    "name": "Saundra Lowe",
+    "age": 28,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2026-06-22"
+      }
+    ],
+    "medications": [
+      {
+        "name": "dienogest + estradiol valerate",
+        "full_name": "{5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [Natazia 28 Day]",
+        "rxnorm": "978950",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "c36239fd-0c49-93a6-f486-55e4f94077ab",
+    "name": "Devon Beier",
+    "age": 83,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1960-06-19"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2005-04-13"
+      },
+      {
+        "name": "Fibromyalgia",
+        "snomed": "203082005",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-01-31"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "d3af5aa4-993f-0889-491f-c8f421989d6c",
+    "name": "Daren Reichel",
+    "age": 64,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1965-04-07"
+      },
+      {
+        "name": "Dependent drug abuse",
+        "snomed": "6525002",
+        "since": "2004-02-07"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2006-03-26"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2016-04-03"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2016-04-03"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2019-04-21"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2019-05-08"
+      },
+      {
+        "name": "History of coronary artery bypass grafting",
+        "snomed": "399261000",
+        "since": "2019-06-08"
+      }
+    ],
+    "medications": [
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "a8fd4e06-fefd-ba98-f7d0-8bb2afe4b654",
+    "name": "Adolfo Skiles",
+    "age": 67,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1981-11-01"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1981-11-01"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1996-11-17"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Opioid abuse",
+        "snomed": "5602001",
+        "since": "2014-05-20"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + oxycodone",
+        "full_name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "rxnorm": "1049625",
+        "reason": null
+      },
+      {
+        "name": "fentanyl",
+        "full_name": "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "rxnorm": "245134",
+        "reason": null
+      },
+      {
+        "name": "buprenorphine + naloxone",
+        "full_name": "buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet",
+        "rxnorm": "351266",
+        "reason": "Opioid abuse"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "bf2c43ff-b241-aea2-8c28-ce929304577d",
+    "name": "Andrea Fritsch",
+    "age": 20,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2008-07-01"
+      },
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "2012-10-15"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2024-06-14"
+      },
+      {
+        "name": "Fibromyalgia",
+        "snomed": "203082005",
+        "since": "2024-06-14"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2024-06-14"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "7da13671-470c-f0ce-c59d-58036273abd3",
+    "name": "Cody Lockman",
+    "age": 25,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "e3dc59f3-8137-f8fe-63ab-81011e0cc3d3",
+    "name": "Loretta Konopelski",
+    "age": 24,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2020-11-12"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2020-11-12"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2024-12-10"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "339a269d-63cf-8324-1d23-6d81491a9fec",
+    "name": "Anjanette Konopelski",
+    "age": 21,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2024-06-10"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2025-02-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "fexofenadine",
+        "full_name": "Fexofenadine hydrochloride 30 MG Oral Tablet",
+        "rxnorm": "997488",
+        "reason": null
+      },
+      {
+        "name": "meperidine",
+        "full_name": "Meperidine Hydrochloride 50 MG Oral Tablet",
+        "rxnorm": "861467",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Cutaneous hypersensitivity",
+        "severity": "mild"
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Eggs (edible)",
+        "code": "102263004",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      },
+      {
+        "name": "Fish",
+        "code": "735971005",
+        "category": "food",
+        "reaction": "Dyspnea",
+        "severity": "moderate"
+      },
+      {
+        "name": "Peanut",
+        "code": "762952008",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "97983629-5546-c21b-9e5a-3b72e7ea4ce3",
+    "name": "Treva Schmidt",
+    "age": 91,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1966-05-04"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1966-05-04"
+      },
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "1970-04-16"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1975-02-26"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "1979-03-07"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "1979-03-18"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "1986-02-26"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "1989-04-05"
+      },
+      {
+        "name": "Malignant neoplasm of breast",
+        "snomed": "254837009",
+        "since": "1992-12-10"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "1993-04-07"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "1997-04-30"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2000-09-13"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "2004-09-22"
+      },
+      {
+        "name": "Acute ST segment elevation myocardial infarction",
+        "snomed": "401303003",
+        "since": "2009-08-20"
+      },
+      {
+        "name": "History of myocardial infarction",
+        "snomed": "399211009",
+        "since": "2009-08-21"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2014-06-04"
+      },
+      {
+        "name": "History of renal transplant",
+        "snomed": "161665007",
+        "since": "2022-04-28"
+      },
+      {
+        "name": "Aortic valve regurgitation",
+        "snomed": "60234000",
+        "since": "2026-01-28"
+      },
+      {
+        "name": "History of aortic valve replacement",
+        "snomed": "1231000119100",
+        "since": "2026-03-23"
+      }
+    ],
+    "medications": [
+      {
+        "name": "vitamin b12",
+        "full_name": "Vitamin B12 5 MG/ML Injectable Solution",
+        "rxnorm": "2001499",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "aspirin",
+        "full_name": "aspirin 81 MG Oral Tablet",
+        "rxnorm": "243670",
+        "reason": null
+      },
+      {
+        "name": "prasugrel",
+        "full_name": "prasugrel 10 MG Oral Tablet",
+        "rxnorm": "855812",
+        "reason": null
+      },
+      {
+        "name": "atorvastatin",
+        "full_name": "atorvastatin 10 MG Oral Tablet",
+        "rxnorm": "617312",
+        "reason": null
+      },
+      {
+        "name": "carvedilol",
+        "full_name": "carvedilol 6.25 MG Oral Tablet",
+        "rxnorm": "200031",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "tacrolimus",
+        "full_name": "24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]",
+        "rxnorm": "1664463",
+        "reason": "History of renal transplant"
+      },
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Prediabetes"
+      },
+      {
+        "name": "warfarin",
+        "full_name": "warfarin sodium 5 MG Oral Tablet",
+        "rxnorm": "855332",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "9f5499d0-6787-12e4-4bed-06647ef73433",
+    "name": "Malcom Kilback",
+    "age": 16,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Perennial allergic rhinitis with seasonal variation",
+        "snomed": "232353008",
+        "since": "2014-04-26"
+      }
+    ],
+    "medications": [
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      },
+      {
+        "name": "fexofenadine",
+        "full_name": "Fexofenadine hydrochloride 30 MG Oral Tablet",
+        "rxnorm": "997488",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Latex",
+        "code": "111088007",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "mild"
+      },
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": "Nasal discharge present",
+        "severity": "mild"
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Aspirin",
+        "code": "1191",
+        "category": "medication",
+        "reaction": "Wheal",
+        "severity": "moderate"
+      },
+      {
+        "name": "Wheat",
+        "code": "412071004",
+        "category": "food",
+        "reaction": "Diarrhea",
+        "severity": "moderate"
+      },
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      },
+      {
+        "name": "Peanut",
+        "code": "762952008",
+        "category": "food",
+        "reaction": "Allergic angioedema",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "21d38ce9-19dc-4cc9-b9c3-fdf567e268b8",
+    "name": "Neil Keeling",
+    "age": 53,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Sepsis",
+        "snomed": "91302008",
+        "since": "1998-12-15"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2007-07-31"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2021-05-09"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2023-04-16"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2023-04-16"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2023-04-16"
+      },
+      {
+        "name": "Neuropathy due to type 2 diabetes mellitus",
+        "snomed": "368581000119106",
+        "since": "2023-04-30"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2024-12-15"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "2024-12-15"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2026-01-25"
+      },
+      {
+        "name": "Chronic kidney disease stage 2",
+        "snomed": "431856006",
+        "since": "2026-01-25"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ferrous sulfate",
+        "full_name": "ferrous sulfate 325 MG Oral Tablet",
+        "rxnorm": "310325",
+        "reason": null
+      },
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Diabetes mellitus type 2"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "490a1eec-55b2-2b28-f610-fac68d703ce8",
+    "name": "Landon Labadie",
+    "age": 25,
+    "sex": "M",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "5c97f756-0303-f835-5110-6e0f40c1308f",
+    "name": "Megan Becker",
+    "age": 20,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2025-12-13"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2025-12-13"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ferrous sulfate",
+        "full_name": "ferrous sulfate 325 MG Oral Tablet",
+        "rxnorm": "310325",
+        "reason": null
+      },
+      {
+        "name": "drospirenone + ethinyl estradiol",
+        "full_name": "{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]",
+        "rxnorm": "748856",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "2be9a987-ffc2-7252-5614-0659f1aff208",
+    "name": "Shyla Gleason",
+    "age": 41,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Impacted molars",
+        "snomed": "196416002",
+        "since": "1999-07-31"
+      },
+      {
+        "name": "Chronic intractable migraine without aura",
+        "snomed": "124171000119105",
+        "since": "1999-11-17"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2001-03-01"
+      },
+      {
+        "name": "Dependent drug abuse",
+        "snomed": "6525002",
+        "since": "2008-10-17"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2009-05-27"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2017-08-15"
+      },
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "2020-09-21"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2025-06-03"
+      }
+    ],
+    "medications": [
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "127a360b-fa39-339a-c308-ddf7028b2ab1",
+    "name": "Gena Skiles",
+    "age": 31,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Misuses drugs",
+        "snomed": "361055000",
+        "since": "2015-01-05"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2017-05-01"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2024-01-15"
+      },
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "2025-07-08"
+      },
+      {
+        "name": "Normal pregnancy",
+        "snomed": "72892002",
+        "since": "2026-11-23"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "2f41e489-8f66-3628-d4b9-f9b670e495c4",
+    "name": "Brain Smith",
+    "age": 2,
+    "sex": "M",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "1de1434f-b0c9-eb34-66a1-b68a35cf1d4a",
+    "name": "Numbers Kuhic",
+    "age": 9,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Atopic dermatitis",
+        "snomed": "24079001",
+        "since": "2018-01-21"
+      },
+      {
+        "name": "Perennial allergic rhinitis with seasonal variation",
+        "snomed": "232353008",
+        "since": "2019-10-01"
+      }
+    ],
+    "medications": [
+      {
+        "name": "loratadine",
+        "full_name": "Loratadine 5 MG Chewable Tablet",
+        "rxnorm": "665078",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Latex",
+        "code": "111088007",
+        "category": "environment",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      },
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "House dust mite",
+        "code": "260147004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Animal dander",
+        "code": "264287008",
+        "category": "environment",
+        "reaction": "Rhinoconjunctivitis",
+        "severity": "moderate"
+      },
+      {
+        "name": "Grass pollen",
+        "code": "256277009",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Tree pollen",
+        "code": "782576004",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Lisinopril",
+        "code": "29046",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Cow's milk",
+        "code": "3718001",
+        "category": "food",
+        "reaction": "Wheal",
+        "severity": "mild"
+      }
+    ]
+  },
+  {
+    "id": "ccce1a98-6113-4e09-dab5-54f266b3b883",
+    "name": "Robbi Wolf",
+    "age": 38,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "2013-09-02"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2016-05-21"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2016-05-21"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2019-05-25"
+      }
+    ],
+    "medications": [
+      {
+        "name": "vitamin b12",
+        "full_name": "Vitamin B12 5 MG/ML Injectable Solution",
+        "rxnorm": "2001499",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "9e595b7f-07ad-3536-e45f-a7acc2eebf1e",
+    "name": "Dan Hansen",
+    "age": 60,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2000-07-23"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2006-05-14"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "2010-04-27"
+      },
+      {
+        "name": "Obstructive sleep apnea syndrome",
+        "snomed": "78275009",
+        "since": "2010-05-24"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "2014-04-30"
+      }
+    ],
+    "medications": [
+      {
+        "name": "diphenhydramine",
+        "full_name": "diphenhydrAMINE Hydrochloride 25 MG Oral Tablet",
+        "rxnorm": "1049630",
+        "reason": null
+      },
+      {
+        "name": "doxycycline",
+        "full_name": "doxycycline hyclate 100 MG",
+        "rxnorm": "1649987",
+        "reason": "Viral sinusitis"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Penicillin V",
+        "code": "7984",
+        "category": "medication",
+        "reaction": null,
+        "severity": null
+      }
+    ]
+  },
+  {
+    "id": "1635615a-f032-2ba6-dc76-8eff0691f625",
+    "name": "Alfredia Rau",
+    "age": 32,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2019-03-02"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "5023649c-df68-3e03-8b3a-a6836cc42c39",
+    "name": "Jos\u00e9 Luis Barreto",
+    "age": 84,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1976-11-18"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "1984-09-13"
+      },
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "1984-10-25"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "1987-05-17"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1996-09-26"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1996-09-26"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "1998-10-08"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "1999-10-14"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2004-11-06"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2004-11-14"
+      },
+      {
+        "name": "History of coronary artery bypass grafting",
+        "snomed": "399261000",
+        "since": "2004-11-16"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2015-01-08"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2015-11-05"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "2017-07-27"
+      },
+      {
+        "name": "History of renal transplant",
+        "snomed": "161665007",
+        "since": "2024-08-01"
+      }
+    ],
+    "medications": [
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Prediabetes"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "tacrolimus",
+        "full_name": "24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]",
+        "rxnorm": "1664463",
+        "reason": "History of renal transplant"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Shellfish",
+        "code": "735029006",
+        "category": "food",
+        "reaction": "Eruption of skin",
+        "severity": "moderate"
+      }
+    ]
+  },
+  {
+    "id": "aa4ee7cf-590e-beb7-adfe-56826cc69416",
+    "name": "Joya Haley",
+    "age": 77,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1991-09-18"
+      },
+      {
+        "name": "Bleeding from anus",
+        "snomed": "6072007",
+        "since": "2003-02-05"
+      },
+      {
+        "name": "Protracted diarrhea",
+        "snomed": "236077008",
+        "since": "2003-02-05"
+      },
+      {
+        "name": "Osteoporosis",
+        "snomed": "64859006",
+        "since": "2019-06-29"
+      }
+    ],
+    "medications": [
+      {
+        "name": "vitamin b12",
+        "full_name": "Vitamin B12 5 MG/ML Injectable Solution",
+        "rxnorm": "2001499",
+        "reason": null
+      },
+      {
+        "name": "alendronic acid",
+        "full_name": "Alendronic acid 10 MG Oral Tablet",
+        "rxnorm": "904419",
+        "reason": "Osteoporosis"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "96a6c164-3fa2-a111-6b48-345973ee0713",
+    "name": "Ezra Hermiston",
+    "age": 31,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2017-06-10"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2019-10-05"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "57e3b14d-44d4-abad-3fb4-77c5ef55cfd5",
+    "name": "Rhett DuBuque",
+    "age": 64,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1972-06-11"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1984-06-07"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "1999-03-27"
+      },
+      {
+        "name": "Sleep apnea",
+        "snomed": "73430006",
+        "since": "1999-04-22"
+      },
+      {
+        "name": "Osteoarthritis of hip",
+        "snomed": "239872002",
+        "since": "2008-05-13"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2016-04-28"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2016-04-28"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2022-06-02"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2022-06-25"
+      }
+    ],
+    "medications": [
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "50f91ad9-069e-341f-a692-61c63f913bc9",
+    "name": "Russ Harris",
+    "age": 10,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Child attention deficit disorder",
+        "snomed": "192127007",
+        "since": "2025-03-11"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2026-07-18"
+      }
+    ],
+    "medications": [
+      {
+        "name": "cetirizine",
+        "full_name": "cetirizine hydrochloride 5 MG Oral Tablet",
+        "rxnorm": "1014676",
+        "reason": null
+      },
+      {
+        "name": "epinephrine",
+        "full_name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "rxnorm": "1870230",
+        "reason": null
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Mold",
+        "code": "84489001",
+        "category": "environment",
+        "reaction": null,
+        "severity": null
+      },
+      {
+        "name": "Penicillin V",
+        "code": "7984",
+        "category": "medication",
+        "reaction": "Eruption of skin",
+        "severity": "mild"
+      },
+      {
+        "name": "Tree nut",
+        "code": "442571000124108",
+        "category": "food",
+        "reaction": "Anaphylaxis",
+        "severity": "severe"
+      }
+    ]
+  },
+  {
+    "id": "dc3a65be-7f97-0bc5-05c9-75a86a66e073",
+    "name": "Noe Murazik",
+    "age": 58,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "1978-01-15"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2005-09-23"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2008-07-11"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-02"
+      },
+      {
+        "name": "Aortic valve regurgitation",
+        "snomed": "60234000",
+        "since": "2015-06-24"
+      },
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "2024-05-03"
+      },
+      {
+        "name": "History of aortic valve replacement",
+        "snomed": "1231000119100",
+        "since": "2025-04-23"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "2026-05-28"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      },
+      {
+        "name": "fentanyl",
+        "full_name": "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "rxnorm": "245134",
+        "reason": null
+      },
+      {
+        "name": "hydrocodone",
+        "full_name": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "rxnorm": "1860491",
+        "reason": null
+      },
+      {
+        "name": "aspirin",
+        "full_name": "aspirin 81 MG Oral Capsule [Vazalore]",
+        "rxnorm": "2563431",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + oxycodone",
+        "full_name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "rxnorm": "1049625",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of knee"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "d70cfe5a-c46c-f618-df95-d54a0e74db5d",
+    "name": "Granville Schumm",
+    "age": 12,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Viral sinusitis",
+        "snomed": "444814009",
+        "since": "2026-11-03"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "e15bd908-5fb0-812e-a906-ada654219f21",
+    "name": "Andrew Walsh",
+    "age": 18,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2026-07-22"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2026-07-22"
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "843db947-4ffd-6f60-2ed0-8c1bbb286070",
+    "name": "Wilbur Goldner",
+    "age": 55,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "1991-05-09"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "1992-05-21"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "1993-04-29"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "1998-04-02"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2003-07-24"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2005-03-31"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2005-04-21"
+      },
+      {
+        "name": "History of renal transplant",
+        "snomed": "161665007",
+        "since": "2011-08-11"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2012-09-20"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2013-09-26"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2013-09-26"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "2017-10-19"
+      },
+      {
+        "name": "Chronic kidney disease stage 2",
+        "snomed": "431856006",
+        "since": "2019-09-12"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2022-11-17"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2022-11-29"
+      },
+      {
+        "name": "Chronic kidney disease stage 3",
+        "snomed": "433144002",
+        "since": "2025-04-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "tacrolimus",
+        "full_name": "24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]",
+        "rxnorm": "1664463",
+        "reason": "History of renal transplant"
+      },
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Diabetes mellitus type 2"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "007c369c-6a06-3bb9-d952-0adf0050e573",
+    "name": "Jonas Gibson",
+    "age": 69,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1985-04-10"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1994-04-20"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1996-09-18"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2010-02-17"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2010-02-26"
+      },
+      {
+        "name": "Impacted molars",
+        "snomed": "196416002",
+        "since": "2021-09-17"
+      },
+      {
+        "name": "Aortic valve stenosis",
+        "snomed": "60573004",
+        "since": "2024-01-14"
+      }
+    ],
+    "medications": [
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "762bfd88-3c87-6bbb-7e5e-fe2b07e51a86",
+    "name": "Gordon Lemke",
+    "age": 64,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1999-10-28"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "1999-10-28"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2014-08-21"
+      }
+    ],
+    "medications": [
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "2a34b2b5-0c16-a155-42db-ed61788719e7",
+    "name": "Julio Lucio",
+    "age": 32,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2007-02-05"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2025-12-09"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "dd1b90e8-cd5d-474e-d66a-e7b4f89f8977",
+    "name": "Jimmy Friesen",
+    "age": 60,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1991-12-30"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2001-01-08"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2009-03-21"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "2017-04-10"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2017-04-10"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2023-05-29"
+      },
+      {
+        "name": "Chronic kidney disease stage 2",
+        "snomed": "431856006",
+        "since": "2023-05-29"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "2024-05-20"
+      },
+      {
+        "name": "Chronic kidney disease stage 3",
+        "snomed": "433144002",
+        "since": "2024-05-20"
+      }
+    ],
+    "medications": [
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "03aa8b43-e563-2b30-550b-1a5f43b30b9c",
+    "name": "Pauline Macejkovic",
+    "age": 15,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Injury of neck",
+        "snomed": "90460009",
+        "since": "2026-10-25"
+      },
+      {
+        "name": "Whiplash injury to neck",
+        "snomed": "39848009",
+        "since": "2026-10-25"
+      },
+      {
+        "name": "Acute infective cystitis",
+        "snomed": "307426000",
+        "since": "2026-10-29"
+      }
+    ],
+    "medications": [
+      {
+        "name": "drospirenone + ethinyl estradiol",
+        "full_name": "{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]",
+        "rxnorm": "748856",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "a5ddf80d-3a05-2ff6-437a-2ce7bd335058",
+    "name": "Chet Olson",
+    "age": 80,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "1994-05-16"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "1997-04-02"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "1997-04-15"
+      },
+      {
+        "name": "History of coronary artery bypass grafting",
+        "snomed": "399261000",
+        "since": "1997-04-21"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2001-05-16"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "2003-03-13"
+      },
+      {
+        "name": "Obstructive sleep apnea syndrome",
+        "snomed": "78275009",
+        "since": "2003-04-05"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-01-31"
+      },
+      {
+        "name": "Alzheimer's disease",
+        "snomed": "26929004",
+        "since": "2021-08-18"
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrocortisone",
+        "full_name": "Hydrocortisone 10 MG/ML Topical Cream",
+        "rxnorm": "106258",
+        "reason": "Contact dermatitis"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      },
+      {
+        "name": "donepezil + memantine",
+        "full_name": "24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule",
+        "rxnorm": "1599803",
+        "reason": "Alzheimer's disease"
+      },
+      {
+        "name": "tramadol",
+        "full_name": "tramadol hydrochloride 50 MG Oral Tablet",
+        "rxnorm": "835603",
+        "reason": null
+      },
+      {
+        "name": "ibuprofen",
+        "full_name": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "rxnorm": "206905",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "5ba486ef-8165-126d-a3bb-6077d8d9498a",
+    "name": "Michale O'Connell",
+    "age": 51,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "1991-03-05"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2012-03-20"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2012-03-20"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2015-01-06"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2019-01-15"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2019-01-15"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2024-02-13"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2024-02-13"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2024-02-26"
+      }
+    ],
+    "medications": [
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "50de77f4-9851-2a48-b150-fb72d5310a2c",
+    "name": "Elaina Kassulke",
+    "age": 30,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-24"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-24"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-24"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2022-04-30"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2023-05-06"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2023-05-06"
+      }
+    ],
+    "medications": [
+      {
+        "name": "ibuprofen",
+        "full_name": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "rxnorm": "206905",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "43dbb5e5-26a4-168d-69b3-b0775bc0048e",
+    "name": "Rodney Hessel",
+    "age": 59,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1992-12-12"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2001-12-22"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2004-01-03"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2004-01-03"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2004-01-03"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "2007-01-20"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2007-01-20"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-03"
+      },
+      {
+        "name": "Chronic kidney disease stage 2",
+        "snomed": "431856006",
+        "since": "2015-03-07"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2015-03-07"
+      },
+      {
+        "name": "Gout",
+        "snomed": "90560007",
+        "since": "2020-08-28"
+      },
+      {
+        "name": "Gingivitis",
+        "snomed": "66383009",
+        "since": "2026-11-07"
+      }
+    ],
+    "medications": [
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Prediabetes"
+      },
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "93389bb2-7868-761f-51cd-169e6e52a78f",
+    "name": "Milan Batz",
+    "age": 53,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2015-05-27"
+      },
+      {
+        "name": "History of myocardial infarction",
+        "snomed": "399211009",
+        "since": "2017-03-26"
+      },
+      {
+        "name": "Acute non-ST segment elevation myocardial infarction",
+        "snomed": "401314000",
+        "since": "2017-03-26"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2017-05-31"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2017-05-31"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2017-05-31"
+      },
+      {
+        "name": "Hyperglycemia",
+        "snomed": "80394007",
+        "since": "2018-06-06"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2018-06-06"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2025-08-06"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2026-07-22"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2026-08-02"
+      },
+      {
+        "name": "History of coronary artery bypass grafting",
+        "snomed": "399261000",
+        "since": "2026-08-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "aspirin",
+        "full_name": "aspirin 81 MG Oral Tablet",
+        "rxnorm": "243670",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet",
+        "rxnorm": "866436",
+        "reason": null
+      },
+      {
+        "name": "atorvastatin",
+        "full_name": "atorvastatin 40 MG Oral Tablet",
+        "rxnorm": "617311",
+        "reason": null
+      },
+      {
+        "name": "metformin",
+        "full_name": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "rxnorm": "860975",
+        "reason": "Diabetes mellitus type 2"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "316b4ce5-cc5f-71da-4eed-de734de2418f",
+    "name": "An Zulauf",
+    "age": 6,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Childhood asthma",
+        "snomed": "233678006",
+        "since": "2023-11-21"
+      }
+    ],
+    "medications": [
+      {
+        "name": "fluticasone",
+        "full_name": "120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler [Flovent]",
+        "rxnorm": "895996",
+        "reason": "Childhood asthma"
+      },
+      {
+        "name": "albuterol",
+        "full_name": "albuterol 0.83 MG/ML Inhalation Solution",
+        "rxnorm": "630208",
+        "reason": "Childhood asthma"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "7905b453-b4ab-08c1-48f7-410cc8762933",
+    "name": "Mathew Cremin",
+    "age": 23,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2004-02-16"
+      },
+      {
+        "name": "Viral sinusitis",
+        "snomed": "444814009",
+        "since": "2026-11-04"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "11e421b0-fe76-004a-62b3-d36985f78310",
+    "name": "Arturo Tamayo",
+    "age": 65,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1983-11-13"
+      },
+      {
+        "name": "Osteoarthritis of knee",
+        "snomed": "239873007",
+        "since": "2004-05-04"
+      },
+      {
+        "name": "Chronic sinusitis",
+        "snomed": "40055000",
+        "since": "2009-06-14"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-04"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2021-11-05"
+      }
+    ],
+    "medications": [
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of knee"
+      },
+      {
+        "name": "acetaminophen + hydrocodone",
+        "full_name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "rxnorm": "856987",
+        "reason": null
+      },
+      {
+        "name": "hydrocodone",
+        "full_name": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "rxnorm": "1860491",
+        "reason": null
+      },
+      {
+        "name": "fentanyl",
+        "full_name": "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "rxnorm": "245134",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "52a05b4d-4bc0-f5af-1425-754b8916a9d0",
+    "name": "Efren Botsford",
+    "age": 59,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Adolescent idiopathic scoliosis",
+        "snomed": "203646004",
+        "since": "1978-02-13"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2007-05-31"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic kidney disease stage 1",
+        "snomed": "431855005",
+        "since": "2015-07-16"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2015-07-16"
+      },
+      {
+        "name": "Chronic kidney disease stage 2",
+        "snomed": "431856006",
+        "since": "2018-08-02"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2018-08-02"
+      }
+    ],
+    "medications": [
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "ibuprofen",
+        "full_name": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "rxnorm": "206905",
+        "reason": null
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "ecd728f6-4572-0271-118a-5d41239972c3",
+    "name": "Denyse Homenick",
+    "age": 10,
+    "sex": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "45737bd5-f05a-0e87-e56d-1e01b12b3b53",
+    "name": "Chas Dibbert",
+    "age": 2,
+    "sex": "M",
+    "conditions": [],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "7299441f-7be7-4fc2-f434-45d5a9520144",
+    "name": "Julio Simonis",
+    "age": 59,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1992-10-29"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2001-11-08"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-01"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2015-09-17"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2015-09-29"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2015-10-15"
+      },
+      {
+        "name": "Impacted molars",
+        "snomed": "196416002",
+        "since": "2016-07-16"
+      },
+      {
+        "name": "Osteoarthritis of hip",
+        "snomed": "239872002",
+        "since": "2020-09-16"
+      },
+      {
+        "name": "Severe anxiety (panic)",
+        "snomed": "80583007",
+        "since": "2026-10-15"
+      },
+      {
+        "name": "Hyperlipidemia",
+        "snomed": "55822004",
+        "since": "2026-10-15"
+      }
+    ],
+    "medications": [
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of hip"
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 10 MG Oral Tablet",
+        "rxnorm": "314231",
+        "reason": "Hyperlipidemia"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "32bd03b9-e977-8b9e-cb93-8e3f5e25ad20",
+    "name": "Ruthe Walsh",
+    "age": 52,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "1996-03-26"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1999-03-30"
+      },
+      {
+        "name": "History of appendectomy",
+        "snomed": "428251008",
+        "since": "2011-04-26"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "2013-01-12"
+      },
+      {
+        "name": "Obstructive sleep apnea syndrome",
+        "snomed": "78275009",
+        "since": "2013-02-09"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2014-01-28"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2018-02-20"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2020-03-03"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2021-03-09"
+      },
+      {
+        "name": "Hyperglycemia",
+        "snomed": "80394007",
+        "since": "2021-03-09"
+      },
+      {
+        "name": "Unhealthy alcohol drinking behavior",
+        "snomed": "10939881000119105",
+        "since": "2026-04-14"
+      }
+    ],
+    "medications": [
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "metformin",
+        "full_name": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "rxnorm": "860975",
+        "reason": "Diabetes mellitus type 2"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "4d8be57f-fedc-0cd1-7f2c-75dd1ff3eb18",
+    "name": "Willard Vandervort",
+    "age": 65,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "1998-12-13"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2001-09-30"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2001-09-30"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2011-09-25"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2013-10-06"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2013-10-15"
+      },
+      {
+        "name": "Osteoarthritis of hip",
+        "snomed": "239872002",
+        "since": "2017-02-13"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2019-11-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "naproxen",
+        "full_name": "Naproxen sodium 220 MG Oral Tablet",
+        "rxnorm": "849574",
+        "reason": "Osteoarthritis of hip"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "c2e59c64-2e77-a738-7945-351e0c199f47",
+    "name": "Lannie Will",
+    "age": 53,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "History of tubal ligation",
+        "snomed": "267020005",
+        "since": "1999-08-02"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2015-09-20"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2019-09-29"
+      }
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  {
+    "id": "c0e3a655-c836-082c-6b0a-65a129542197",
+    "name": "Stephan Welch",
+    "age": 60,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2001-09-28"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2015-12-25"
+      },
+      {
+        "name": "Prediabetes",
+        "snomed": "714628002",
+        "since": "2015-12-25"
+      }
+    ],
+    "medications": [
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "9bcae05d-d7d3-9414-01d5-2f83c6d45e82",
+    "name": "Eloise Heller",
+    "age": 82,
+    "sex": "F",
+    "conditions": [
+      {
+        "name": "Past pregnancy history of miscarriage",
+        "snomed": "161744009",
+        "since": "1975-03-07"
+      },
+      {
+        "name": "Recurrent urinary tract infection",
+        "snomed": "197927001",
+        "since": "1981-10-05"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "1981-12-22"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "1993-11-02"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "1994-02-22"
+      },
+      {
+        "name": "Ischemic heart disease",
+        "snomed": "414545008",
+        "since": "2001-04-10"
+      },
+      {
+        "name": "Abnormal findings diagnostic imaging heart+coronary circulat",
+        "snomed": "274531002",
+        "since": "2001-04-21"
+      },
+      {
+        "name": "Chronic neck pain",
+        "snomed": "1121000119107",
+        "since": "2014-02-06"
+      },
+      {
+        "name": "Chronic low back pain",
+        "snomed": "278860009",
+        "since": "2014-02-06"
+      },
+      {
+        "name": "Chronic pain",
+        "snomed": "82423001",
+        "since": "2014-02-06"
+      },
+      {
+        "name": "Osteoporosis",
+        "snomed": "64859006",
+        "since": "2015-02-17"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2015-05-05"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "2018-07-24"
+      },
+      {
+        "name": "History of renal transplant",
+        "snomed": "161665007",
+        "since": "2023-08-08"
+      }
+    ],
+    "medications": [
+      {
+        "name": "vitamin b12",
+        "full_name": "Vitamin B12 5 MG/ML Injectable Solution",
+        "rxnorm": "2001499",
+        "reason": null
+      },
+      {
+        "name": "clopidogrel",
+        "full_name": "Clopidogrel 75 MG Oral Tablet",
+        "rxnorm": "309362",
+        "reason": null
+      },
+      {
+        "name": "metoprolol",
+        "full_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "rxnorm": "866412",
+        "reason": null
+      },
+      {
+        "name": "simvastatin",
+        "full_name": "Simvastatin 20 MG Oral Tablet",
+        "rxnorm": "312961",
+        "reason": null
+      },
+      {
+        "name": "nitroglycerin",
+        "full_name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "rxnorm": "705129",
+        "reason": null
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "alendronic acid",
+        "full_name": "Alendronic acid 10 MG Oral Tablet",
+        "rxnorm": "904419",
+        "reason": "Osteoporosis"
+      },
+      {
+        "name": "tacrolimus",
+        "full_name": "24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]",
+        "rxnorm": "1664463",
+        "reason": "History of renal transplant"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "acetaminophen",
+        "full_name": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "rxnorm": "209387",
+        "reason": null
+      }
+    ],
+    "allergies": []
+  },
+  {
+    "id": "2163d940-1786-5e9d-0b7b-7ceaa8dec213",
+    "name": "Eduardo Senger",
+    "age": 59,
+    "sex": "M",
+    "conditions": [
+      {
+        "name": "Septic shock",
+        "snomed": "76571007",
+        "since": "2006-03-12"
+      },
+      {
+        "name": "Sepsis",
+        "snomed": "91302008",
+        "since": "2006-03-12"
+      },
+      {
+        "name": "Disorder of kidney due to diabetes mellitus",
+        "snomed": "127013003",
+        "since": "2007-10-16"
+      },
+      {
+        "name": "Essential hypertension",
+        "snomed": "59621000",
+        "since": "2007-10-16"
+      },
+      {
+        "name": "Diabetes mellitus type 2",
+        "snomed": "44054006",
+        "since": "2007-10-16"
+      },
+      {
+        "name": "Metabolic syndrome X",
+        "snomed": "237602007",
+        "since": "2008-10-21"
+      },
+      {
+        "name": "Hypertriglyceridemia",
+        "snomed": "302870006",
+        "since": "2008-10-21"
+      },
+      {
+        "name": "Microalbuminuria due to type 2 diabetes mellitus",
+        "snomed": "90781000119102",
+        "since": "2009-10-27"
+      },
+      {
+        "name": "Body mass index 30+ - obesity",
+        "snomed": "162864005",
+        "since": "2011-10-04"
+      },
+      {
+        "name": "Sleep disorder",
+        "snomed": "39898005",
+        "since": "2011-10-11"
+      },
+      {
+        "name": "Sleep apnea",
+        "snomed": "73430006",
+        "since": "2011-11-12"
+      },
+      {
+        "name": "Proteinuria due to type 2 diabetes mellitus",
+        "snomed": "157141000119108",
+        "since": "2012-03-06"
+      },
+      {
+        "name": "Anemia",
+        "snomed": "271737000",
+        "since": "2016-10-25"
+      },
+      {
+        "name": "Loss of teeth",
+        "snomed": "37320007",
+        "since": "2016-12-06"
+      },
+      {
+        "name": "History of renal transplant",
+        "snomed": "161665007",
+        "since": "2020-03-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "insulin isophane human + insulin regular human",
+        "full_name": "insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]",
+        "rxnorm": "106892",
+        "reason": "Diabetes mellitus type 2"
+      },
+      {
+        "name": "hydrochlorothiazide",
+        "full_name": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "rxnorm": "310798",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "tacrolimus",
+        "full_name": "24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]",
+        "rxnorm": "1664463",
+        "reason": "History of renal transplant"
+      },
+      {
+        "name": "amlodipine",
+        "full_name": "amLODIPine 2.5 MG Oral Tablet",
+        "rxnorm": "308136",
+        "reason": "Essential hypertension"
+      },
+      {
+        "name": "lisinopril",
+        "full_name": "lisinopril 10 MG Oral Tablet",
+        "rxnorm": "314076",
+        "reason": "Essential hypertension"
+      }
+    ],
+    "allergies": []
+  }
+]

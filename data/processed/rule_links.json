@@ -1,0 +1,932 @@
+{
+  "ibuprofen|DO_NOT_USE_IF|allergic reaction": {
+    "type": "allergy",
+    "section": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Penicillin V",
+      "allergy: Grass pollen",
+      "allergy: House dust mite"
+    ],
+    "accepted": [
+      "allergy: Aspirin"
+    ]
+  },
+  "ibuprofen|DO_NOT_USE_IF|pain reliever/fever reducer": {
+    "type": "medication",
+    "section": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+    "candidates": [
+      "medication: acetaminophen",
+      "medication: ibuprofen",
+      "medication: hydrocodone",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ],
+    "accepted": [
+      "medication: acetaminophen",
+      "medication: ibuprofen",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ]
+  },
+  "ibuprofen|DO_NOT_USE_IF|heart surgery": {
+    "type": "condition",
+    "section": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+    "candidates": [
+      "condition: History of coronary artery bypass grafting",
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease",
+      "condition: Osteoarthritis of hip"
+    ],
+    "accepted": [
+      "condition: History of coronary artery bypass grafting"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|stomach bleeding warning": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Bleeding from anus",
+      "condition: Anemia",
+      "condition: Protracted diarrhea"
+    ],
+    "accepted": []
+  },
+  "ibuprofen|ASK_DOCTOR_IF|high blood pressure": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Essential hypertension",
+      "condition: Hyperglycemia",
+      "condition: Hyperlipidemia"
+    ],
+    "accepted": [
+      "condition: Essential hypertension"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|heart disease": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Chronic congestive heart failure",
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease",
+      "condition: Alzheimer's disease"
+    ],
+    "accepted": [
+      "condition: Chronic congestive heart failure",
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|liver cirrhosis": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Protracted diarrhea",
+      "condition: Osteoporosis",
+      "condition: Chronic kidney disease stage 1"
+    ],
+    "accepted": []
+  },
+  "ibuprofen|ASK_DOCTOR_IF|kidney disease": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Chronic kidney disease stage 1",
+      "condition: Chronic kidney disease stage 2",
+      "condition: Chronic kidney disease stage 3",
+      "condition: History of renal transplant",
+      "condition: Disorder of kidney due to diabetes mellitus"
+    ],
+    "accepted": [
+      "condition: Chronic kidney disease stage 1",
+      "condition: Chronic kidney disease stage 2",
+      "condition: Chronic kidney disease stage 3",
+      "condition: Disorder of kidney due to diabetes mellitus"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|asthma": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Childhood asthma",
+      "condition: Asthma",
+      "condition: Atopic dermatitis"
+    ],
+    "accepted": [
+      "condition: Childhood asthma",
+      "condition: Asthma"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|stroke": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "condition: Sepsis",
+      "condition: Ischemic heart disease",
+      "condition: Sleep apnea"
+    ],
+    "accepted": []
+  },
+  "ibuprofen|ASK_DOCTOR_IF|diuretic": {
+    "type": "medication",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "medication: epinephrine",
+      "medication: furosemide",
+      "medication: hydrocodone"
+    ],
+    "accepted": [
+      "medication: furosemide"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|pain relievers or fever reducers": {
+    "type": "medication",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers",
+    "candidates": [
+      "medication: acetaminophen",
+      "medication: ibuprofen",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ],
+    "accepted": [
+      "medication: acetaminophen",
+      "medication: ibuprofen",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|serious condition": {
+    "type": "condition",
+    "section": "Ask a doctor or pharmacist before use if you are under a doctor's care for any serious condition taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin taking any other drug",
+    "candidates": [
+      "condition: Ischemic heart disease",
+      "condition: History of myocardial infarction",
+      "condition: Severe anxiety (panic)",
+      "condition: Chronic pain",
+      "condition: Sepsis"
+    ],
+    "accepted": [
+      "condition: Ischemic heart disease",
+      "condition: History of myocardial infarction",
+      "condition: Sepsis"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|aspirin for heart attack or stroke": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are under a doctor's care for any serious condition taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin taking any other drug",
+    "candidates": [
+      "allergy: Aspirin",
+      "medication: aspirin",
+      "medication: warfarin"
+    ],
+    "accepted": [
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|ibuprofen": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are under a doctor's care for any serious condition taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin taking any other drug",
+    "candidates": [
+      "medication: ibuprofen",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ],
+    "accepted": [
+      "medication: ibuprofen"
+    ]
+  },
+  "ibuprofen|ASK_DOCTOR_IF|other drug": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are under a doctor's care for any serious condition taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin taking any other drug",
+    "candidates": [
+      "medication: epinephrine",
+      "medication: ibuprofen",
+      "allergy: Aspirin"
+    ],
+    "accepted": [
+      "medication: ibuprofen"
+    ]
+  },
+  "ibuprofen|STOP_USE_IF|stomach bleeding": {
+    "type": "condition",
+    "section": "Stop use and ask a doctor if you experience any of the following signs of stomach bleeding: feel faint have bloody or black stools vomit blood have stomach pain that does not get better you have symptoms of heart problems or stroke: chest pain slurred speech trouble breathing leg swelling weakness in one part or side of body pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days redness or swelling is present in the painful area any new symptoms appear",
+    "candidates": [
+      "condition: Bleeding from anus",
+      "condition: Anemia",
+      "condition: Sepsis"
+    ],
+    "accepted": []
+  },
+  "naproxen|DO_NOT_USE_IF|allergic reaction": {
+    "type": "allergy",
+    "section": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Penicillin V",
+      "allergy: Grass pollen",
+      "allergy: House dust mite"
+    ],
+    "accepted": [
+      "allergy: Aspirin"
+    ]
+  },
+  "naproxen|DO_NOT_USE_IF|pain reliever/fever reducer": {
+    "type": "medication",
+    "section": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+    "candidates": [
+      "medication: acetaminophen",
+      "medication: ibuprofen",
+      "medication: hydrocodone",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ],
+    "accepted": [
+      "medication: acetaminophen",
+      "medication: ibuprofen",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ]
+  },
+  "naproxen|DO_NOT_USE_IF|heart surgery": {
+    "type": "condition",
+    "section": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+    "candidates": [
+      "condition: History of coronary artery bypass grafting",
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease",
+      "condition: Osteoarthritis of hip"
+    ],
+    "accepted": [
+      "condition: History of coronary artery bypass grafting"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|stomach bleeding warning": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Bleeding from anus",
+      "condition: Anemia",
+      "condition: Protracted diarrhea"
+    ],
+    "accepted": []
+  },
+  "naproxen|ASK_DOCTOR_IF|history of stomach problems, such as heartburn": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: History of myocardial infarction",
+      "condition: Protracted diarrhea",
+      "condition: Chronic congestive heart failure"
+    ],
+    "accepted": []
+  },
+  "naproxen|ASK_DOCTOR_IF|high blood pressure": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Essential hypertension",
+      "condition: Hyperglycemia",
+      "condition: Hyperlipidemia"
+    ],
+    "accepted": [
+      "condition: Essential hypertension"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|heart disease": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Chronic congestive heart failure",
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease",
+      "condition: Alzheimer's disease"
+    ],
+    "accepted": [
+      "condition: Chronic congestive heart failure",
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|liver cirrhosis": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Protracted diarrhea",
+      "condition: Osteoporosis",
+      "condition: Chronic kidney disease stage 1"
+    ],
+    "accepted": []
+  },
+  "naproxen|ASK_DOCTOR_IF|kidney disease": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Chronic kidney disease stage 1",
+      "condition: Chronic kidney disease stage 2",
+      "condition: Chronic kidney disease stage 3",
+      "condition: History of renal transplant",
+      "condition: Disorder of kidney due to diabetes mellitus"
+    ],
+    "accepted": [
+      "condition: Chronic kidney disease stage 1",
+      "condition: Chronic kidney disease stage 2",
+      "condition: Chronic kidney disease stage 3",
+      "condition: Disorder of kidney due to diabetes mellitus"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|diuretic": {
+    "type": "medication",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "medication: epinephrine",
+      "medication: furosemide",
+      "medication: hydrocodone"
+    ],
+    "accepted": [
+      "medication: furosemide"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|problems or serious side effects from taking pain relievers or fever reducers": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Chronic pain",
+      "condition: Chronic low back pain",
+      "condition: Chronic neck pain"
+    ],
+    "accepted": []
+  },
+  "naproxen|ASK_DOCTOR_IF|asthma": {
+    "type": "condition",
+    "section": "Ask a doctor before use if the stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have problems or serious side effects from taking pain relievers or fever reducers you have asthma",
+    "candidates": [
+      "condition: Childhood asthma",
+      "condition: Asthma",
+      "condition: Atopic dermatitis"
+    ],
+    "accepted": [
+      "condition: Childhood asthma",
+      "condition: Asthma"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|serious condition": {
+    "type": "condition",
+    "section": "Ask a doctor or pharmacist before use if you are under a doctor\u2019s care for any serious condition taking any other drug",
+    "candidates": [
+      "condition: Ischemic heart disease",
+      "condition: Chronic congestive heart failure",
+      "condition: History of myocardial infarction",
+      "condition: Aortic valve regurgitation",
+      "condition: Aortic valve stenosis",
+      "condition: Essential hypertension",
+      "condition: Fibromyalgia",
+      "condition: Metabolic syndrome X",
+      "condition: Obstructive sleep apnea syndrome",
+      "condition: Sepsis",
+      "condition: Septic shock",
+      "condition: Severe anxiety (panic)",
+      "condition: Chronic pain"
+    ],
+    "accepted": [
+      "condition: Ischemic heart disease",
+      "condition: Chronic congestive heart failure",
+      "condition: History of myocardial infarction",
+      "condition: Aortic valve regurgitation",
+      "condition: Aortic valve stenosis",
+      "condition: Essential hypertension",
+      "condition: Fibromyalgia",
+      "condition: Metabolic syndrome X",
+      "condition: Obstructive sleep apnea syndrome",
+      "condition: Sepsis",
+      "condition: Septic shock",
+      "condition: Severe anxiety (panic)",
+      "condition: Chronic pain"
+    ]
+  },
+  "naproxen|ASK_DOCTOR_IF|drug": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are under a doctor\u2019s care for any serious condition taking any other drug",
+    "candidates": [
+      "medication: lisinopril",
+      "medication: acetaminophen + hydrocodone",
+      "medication: acetaminophen + oxycodone",
+      "medication: fentanyl",
+      "medication: buprenorphine + naloxone",
+      "medication: alendronic acid",
+      "medication: atorvastatin",
+      "medication: carvedilol",
+      "medication: clopidogrel",
+      "medication: drospirenone + ethinyl estradiol",
+      "medication: doxycycline",
+      "medication: epinephrine",
+      "medication: fexofenadine",
+      "medication: fluticasone",
+      "medication: hydrocodone",
+      "medication: ibuprofen",
+      "medication: insulin isophane human + insulin regular human",
+      "medication: meperidine",
+      "medication: metformin",
+      "medication: metoprolol",
+      "medication: naproxen",
+      "medication: nitroglycerin",
+      "medication: oxycodone",
+      "medication: prasugrel",
+      "medication: simvastatin",
+      "medication: tramadol",
+      "medication: warfarin",
+      "allergy: Latex"
+    ],
+    "accepted": [
+      "medication: lisinopril",
+      "medication: acetaminophen + hydrocodone",
+      "medication: acetaminophen + oxycodone",
+      "medication: fentanyl",
+      "medication: buprenorphine + naloxone",
+      "medication: alendronic acid",
+      "medication: atorvastatin",
+      "medication: carvedilol",
+      "medication: clopidogrel",
+      "medication: drospirenone + ethinyl estradiol",
+      "medication: doxycycline",
+      "medication: epinephrine",
+      "medication: fexofenadine",
+      "medication: fluticasone",
+      "medication: hydrocodone",
+      "medication: ibuprofen",
+      "medication: insulin isophane human + insulin regular human",
+      "medication: meperidine",
+      "medication: metformin",
+      "medication: metoprolol",
+      "medication: naproxen",
+      "medication: nitroglycerin",
+      "medication: oxycodone",
+      "medication: prasugrel",
+      "medication: simvastatin",
+      "medication: tramadol",
+      "medication: warfarin"
+    ]
+  },
+  "naproxen|STOP_USE_IF|stomach bleeding": {
+    "type": "condition",
+    "section": "Stop use and ask a doctor if you experience any of the following signs of stomach bleeding: feel faint vomit blood have bloody or black stools have stomach pain that does not get better you have symptoms of heart problems or stroke: chest pain trouble breathing weakness in one part or side of body slurred speech leg swelling pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days you have difficulty swallowing it feels like the pill is stuck in your throat redness or swelling is present in the painful area any new symptoms appear",
+    "candidates": [
+      "condition: Bleeding from anus",
+      "condition: Anemia",
+      "condition: Sepsis"
+    ],
+    "accepted": []
+  },
+  "naproxen|STOP_USE_IF|fever": {
+    "type": "condition",
+    "section": "Stop use and ask a doctor if you experience any of the following signs of stomach bleeding: feel faint vomit blood have bloody or black stools have stomach pain that does not get better you have symptoms of heart problems or stroke: chest pain trouble breathing weakness in one part or side of body slurred speech leg swelling pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days you have difficulty swallowing it feels like the pill is stuck in your throat redness or swelling is present in the painful area any new symptoms appear",
+    "candidates": [
+      "condition: Sepsis",
+      "condition: Asthma",
+      "condition: Anemia"
+    ],
+    "accepted": []
+  },
+  "aspirin|DO_NOT_USE_IF|aspirin": {
+    "type": "allergy",
+    "section": "Do not use if you are allergic to aspirin or any other pain reliever/fever reducer. if you have ever had an allergic reaction to his product or any of its ingredients",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Lisinopril",
+      "allergy: Peanut"
+    ],
+    "accepted": [
+      "allergy: Aspirin"
+    ]
+  },
+  "aspirin|DO_NOT_USE_IF|pain reliever/fever reducer": {
+    "type": "allergy",
+    "section": "Do not use if you are allergic to aspirin or any other pain reliever/fever reducer. if you have ever had an allergic reaction to his product or any of its ingredients",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Lisinopril",
+      "allergy: Sulfamethoxazole / Trimethoprim"
+    ],
+    "accepted": [
+      "allergy: Aspirin"
+    ]
+  },
+  "aspirin|DO_NOT_USE_IF|this product": {
+    "type": "allergy",
+    "section": "Do not use if you are allergic to aspirin or any other pain reliever/fever reducer. if you have ever had an allergic reaction to his product or any of its ingredients",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Lisinopril",
+      "allergy: Fish",
+      "allergy: Latex",
+      "allergy: Mold"
+    ],
+    "accepted": [
+      "allergy: Aspirin"
+    ]
+  },
+  "aspirin|ASK_DOCTOR_IF|stomach bleeding warning": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have asthma",
+    "candidates": [
+      "condition: Bleeding from anus",
+      "condition: Anemia",
+      "condition: Protracted diarrhea"
+    ],
+    "accepted": []
+  },
+  "aspirin|ASK_DOCTOR_IF|high blood pressure": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have asthma",
+    "candidates": [
+      "condition: Essential hypertension",
+      "condition: Hyperglycemia",
+      "condition: Hyperlipidemia"
+    ],
+    "accepted": [
+      "condition: Essential hypertension"
+    ]
+  },
+  "aspirin|ASK_DOCTOR_IF|diuretic": {
+    "type": "medication",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have asthma",
+    "candidates": [
+      "medication: epinephrine",
+      "medication: furosemide",
+      "medication: hydrocodone"
+    ],
+    "accepted": [
+      "medication: furosemide"
+    ]
+  },
+  "aspirin|ASK_DOCTOR_IF|asthma": {
+    "type": "condition",
+    "section": "Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, or kidney disease you are taking a diuretic you have asthma",
+    "candidates": [
+      "condition: Childhood asthma",
+      "condition: Asthma",
+      "condition: Atopic dermatitis"
+    ],
+    "accepted": [
+      "condition: Childhood asthma",
+      "condition: Asthma"
+    ]
+  },
+  "aspirin|ASK_DOCTOR_IF|prescription drug": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking a prescription drug for gout diabetes arthritis",
+    "candidates": [
+      "medication: ibuprofen",
+      "medication: acetaminophen",
+      "allergy: Aspirin"
+    ],
+    "accepted": []
+  },
+  "aspirin|ASK_DOCTOR_IF|gout": {
+    "type": "condition",
+    "section": "Ask a doctor or pharmacist before use if you are taking a prescription drug for gout diabetes arthritis",
+    "candidates": [
+      "condition: Gout",
+      "condition: Anemia",
+      "condition: Hyperglycemia"
+    ],
+    "accepted": [
+      "condition: Gout"
+    ]
+  },
+  "aspirin|ASK_DOCTOR_IF|diabetes": {
+    "type": "condition",
+    "section": "Ask a doctor or pharmacist before use if you are taking a prescription drug for gout diabetes arthritis",
+    "candidates": [
+      "condition: Diabetes mellitus type 2",
+      "condition: Disorder of kidney due to diabetes mellitus",
+      "condition: Microalbuminuria due to type 2 diabetes mellitus",
+      "condition: Proteinuria due to type 2 diabetes mellitus",
+      "condition: Prediabetes",
+      "condition: Hyperglycemia"
+    ],
+    "accepted": [
+      "condition: Diabetes mellitus type 2",
+      "condition: Disorder of kidney due to diabetes mellitus",
+      "condition: Microalbuminuria due to type 2 diabetes mellitus",
+      "condition: Proteinuria due to type 2 diabetes mellitus"
+    ]
+  },
+  "aspirin|ASK_DOCTOR_IF|arthritis": {
+    "type": "condition",
+    "section": "Ask a doctor or pharmacist before use if you are taking a prescription drug for gout diabetes arthritis",
+    "candidates": [
+      "condition: Localized  primary osteoarthritis of the hand",
+      "condition: Osteoarthritis of hip",
+      "condition: Osteoarthritis of knee",
+      "condition: Alzheimer's disease"
+    ],
+    "accepted": [
+      "condition: Localized  primary osteoarthritis of the hand",
+      "condition: Osteoarthritis of hip",
+      "condition: Osteoarthritis of knee"
+    ]
+  },
+  "aspirin|STOP_USE_IF|allergic reaction": {
+    "type": "allergy",
+    "section": "Stop use and ask a doctor if an allergic reaction occurs. Seek medical help right away. you experience any of the following signs of stomach bleeding: feel faint vomit blood have bloody or black stool have stomach pain that does not get better pain gets worse or lasts more than 10 days redness or swelling is present ringing in the ears or loss of hearing occurs new symptoms occur These could be signs of a serious condition",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Grass pollen",
+      "allergy: House dust mite"
+    ],
+    "accepted": []
+  },
+  "acetaminophen|DO_NOT_USE_IF|acetaminophen": {
+    "type": "medication",
+    "section": "Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.",
+    "candidates": [
+      "medication: acetaminophen",
+      "medication: acetaminophen + codeine",
+      "medication: acetaminophen + oxycodone"
+    ],
+    "accepted": [
+      "medication: acetaminophen",
+      "medication: acetaminophen + codeine",
+      "medication: acetaminophen + oxycodone"
+    ]
+  },
+  "acetaminophen|DO_NOT_USE_IF|allergy": {
+    "type": "allergy",
+    "section": "Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.",
+    "candidates": [
+      "allergy: Aspirin",
+      "allergy: Eggs (edible)",
+      "allergy: Grass pollen"
+    ],
+    "accepted": []
+  },
+  "acetaminophen|DO_NOT_USE_IF|drug containing acetaminophen": {
+    "type": "medication",
+    "section": "Do not use if you are allergic to acetaminophen or any of the inactive ingredients in this product with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.",
+    "candidates": [
+      "medication: acetaminophen",
+      "medication: acetaminophen + codeine",
+      "medication: acetaminophen + oxycodone"
+    ],
+    "accepted": [
+      "medication: acetaminophen + codeine",
+      "medication: acetaminophen + oxycodone"
+    ]
+  },
+  "acetaminophen|ASK_DOCTOR_IF|liver disease": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have liver disease.",
+    "candidates": [
+      "condition: Ischemic heart disease",
+      "condition: Alzheimer's disease",
+      "condition: Sleep disorder"
+    ],
+    "accepted": []
+  },
+  "acetaminophen|ASK_DOCTOR_IF|blood thinning drug": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin.",
+    "candidates": [
+      "medication: warfarin",
+      "allergy: Aspirin",
+      "medication: aspirin",
+      "medication: epinephrine"
+    ],
+    "accepted": [
+      "medication: warfarin"
+    ]
+  },
+  "acetaminophen|ASK_DOCTOR_IF|warfarin": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin.",
+    "candidates": [
+      "medication: warfarin",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ],
+    "accepted": [
+      "medication: warfarin"
+    ]
+  },
+  "diphenhydramine|DO_NOT_USE_IF|diphenhydramine": {
+    "type": "medication",
+    "section": "Do not use to make a child sleepy with any other product containing diphenhydramine, even one used on skin",
+    "candidates": [
+      "medication: diphenhydramine",
+      "medication: epinephrine",
+      "medication: hydrocodone"
+    ],
+    "accepted": [
+      "medication: diphenhydramine"
+    ]
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|breathing problem": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland",
+    "candidates": [
+      "condition: Asthma",
+      "condition: Chronic congestive heart failure",
+      "condition: Obstructive sleep apnea syndrome",
+      "condition: Sleep apnea",
+      "condition: Sleep disorder"
+    ],
+    "accepted": [
+      "condition: Asthma",
+      "condition: Obstructive sleep apnea syndrome",
+      "condition: Sleep apnea"
+    ]
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|emphysema": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland",
+    "candidates": [
+      "condition: Asthma",
+      "condition: Sleep apnea",
+      "condition: Sepsis"
+    ],
+    "accepted": []
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|chronic bronchitis": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland",
+    "candidates": [
+      "condition: Chronic sinusitis",
+      "condition: Chronic pain",
+      "condition: Chronic low back pain"
+    ],
+    "accepted": []
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|glaucoma": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland",
+    "candidates": [
+      "condition: Gout",
+      "condition: Asthma",
+      "condition: Hyperglycemia"
+    ],
+    "accepted": []
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|enlargement of the prostate gland": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have a breathing problem such as emphysema or chronic bronchitis glaucoma difficulty in urination due to enlargement of the prostate gland",
+    "candidates": [
+      "condition: Osteoporosis",
+      "condition: Malignant neoplasm of breast",
+      "condition: Protracted diarrhea"
+    ],
+    "accepted": []
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|sedatives": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers.",
+    "candidates": [
+      "medication: fentanyl",
+      "medication: epinephrine",
+      "allergy: Aspirin"
+    ],
+    "accepted": [
+      "medication: fentanyl"
+    ]
+  },
+  "diphenhydramine|ASK_DOCTOR_IF|tranquilizers": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking sedatives or tranquilizers.",
+    "candidates": [
+      "medication: fentanyl",
+      "medication: tramadol",
+      "medication: epinephrine"
+    ],
+    "accepted": []
+  },
+  "loperamide|ASK_DOCTOR_IF|history of liver disease": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have \u2022 fever \u2022 mucus in the stool \u2022 a history of liver disease \u2022 a history of abnormal heart rhythm",
+    "candidates": [
+      "condition: History of myocardial infarction",
+      "condition: History of renal transplant",
+      "condition: Ischemic heart disease"
+    ],
+    "accepted": []
+  },
+  "loperamide|ASK_DOCTOR_IF|history of abnormal heart rhythm": {
+    "type": "condition",
+    "section": "Ask a doctor before use if you have \u2022 fever \u2022 mucus in the stool \u2022 a history of liver disease \u2022 a history of abnormal heart rhythm",
+    "candidates": [
+      "condition: History of myocardial infarction",
+      "condition: Ischemic heart disease",
+      "condition: Abnormal findings diagnostic imaging heart+coronary circulat",
+      "condition: History of coronary artery bypass grafting"
+    ],
+    "accepted": [
+      "condition: History of myocardial infarction",
+      "condition: Abnormal findings diagnostic imaging heart+coronary circulat"
+    ]
+  },
+  "loperamide|ASK_DOCTOR_IF|prescription drug": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs.",
+    "candidates": [
+      "medication: ibuprofen",
+      "medication: acetaminophen",
+      "allergy: Aspirin"
+    ],
+    "accepted": []
+  },
+  "loperamide|ASK_DOCTOR_IF|loperamide": {
+    "type": "medication",
+    "section": "Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs.",
+    "candidates": [
+      "medication: loratadine",
+      "medication: meperidine",
+      "medication: furosemide"
+    ],
+    "accepted": []
+  },
+  "amoxicillin|DO_NOT_USE_IF|serious hypersensitivity reaction": {
+    "type": "condition",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "condition: Severe anxiety (panic)",
+      "condition: Septic shock",
+      "condition: Asthma"
+    ],
+    "accepted": []
+  },
+  "amoxicillin|DO_NOT_USE_IF|anaphylaxis": {
+    "type": "condition",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "condition: Asthma",
+      "condition: Anemia",
+      "condition: Bleeding from anus"
+    ],
+    "accepted": []
+  },
+  "amoxicillin|DO_NOT_USE_IF|stevens-johnson syndrome": {
+    "type": "condition",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "condition: Metabolic syndrome X",
+      "condition: Sepsis",
+      "condition: Obstructive sleep apnea syndrome"
+    ],
+    "accepted": []
+  },
+  "amoxicillin|DO_NOT_USE_IF|amoxicillin tablets": {
+    "type": "medication",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "medication: acetaminophen",
+      "allergy: Penicillin V",
+      "medication: amlodipine"
+    ],
+    "accepted": []
+  },
+  "amoxicillin|DO_NOT_USE_IF|\u03b2-lactam antibacterial drugs": {
+    "type": "medication",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "medication: ibuprofen",
+      "allergy: Penicillin V",
+      "medication: acetaminophen"
+    ],
+    "accepted": [
+      "allergy: Penicillin V"
+    ]
+  },
+  "amoxicillin|DO_NOT_USE_IF|penicillins": {
+    "type": "medication",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "allergy: Penicillin V",
+      "allergy: Aspirin",
+      "medication: aspirin"
+    ],
+    "accepted": [
+      "allergy: Penicillin V"
+    ]
+  },
+  "amoxicillin|DO_NOT_USE_IF|cephalosporins": {
+    "type": "medication",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "allergy: Aspirin",
+      "medication: aspirin",
+      "medication: simvastatin"
+    ],
+    "accepted": []
+  },
+  "amoxicillin|DO_NOT_USE_IF|history of a serious hypersensitivity reaction": {
+    "type": "condition",
+    "section": "4 CONTRAINDICATIONS Amoxicillin tablets are contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other \u03b2-lactam antibacterial drugs (e.g., penicillins and cephalosporins). History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin tablets or to other beta-lactams (e.g., penicillins or cephalosporins). (4)",
+    "candidates": [
+      "condition: History of renal transplant",
+      "condition: Severe anxiety (panic)",
+      "condition: Atopic dermatitis"
+    ],
+    "accepted": []
+  }
+}
