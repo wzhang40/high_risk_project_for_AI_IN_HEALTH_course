@@ -145,6 +145,20 @@ Each item is also explained in a comment at the place in the code where it matte
 | LLM writes Cypher | 0/4 worked; one invented a label and returned 0 rows | fixed templates |
 | Drug warnings as plain facts at the end | retrieved but ignored (ibuprofen recommended) | warnings first, plain words, required `medicine_notes` |
 
+### Learned while building the notebook (after the freeze)
+| Tried | Result | Lesson / fix |
+|---|---|---|
+| Unlimited lists in JSON schemas | the model sometimes kept adding list items (one 41,000-character answer; Georgia's "which painkiller?" sign list never ended) | `maxItems` on every list + a per-call `num_predict` cap |
+| Retry a broken answer with another seed | identical broken answer | at temperature 0 the seed has no effect; retry at temperature 0.5 instead |
+| `maxLength` on strings to stop long answers | strings cut mid-sentence; the model drifted into another language | don't use it; cap the total answer length (`num_predict` 512) instead |
+| `cmd \| tail` to check a run | exit code 0 although the notebook failed | check the real exit code |
+
+**Known bug in the frozen `src/` pipeline (tag `v1.0-pipeline`):** `m6_graphrag.extract_signs`
+has no list or length limit. For the question *"Georgia has a bad headache after a long day of
+hiking … Which can we give?"* the model produced 8,087 tokens (3.5 minutes) and the call crashed
+with invalid JSON. The evaluation did not hit it (its medicine question was worded differently).
+Fix for a v1.1: the notebook's `chat_json` (`maxItems`, `num_predict`, retry, `None` fallback).
+
 ### Known remaining errors
 - `ibuprofen DO_NOT_USE_IF 'pain reliever/fever reducer'` is still linked to people who *take*
   ibuprofen (7B model limit).

@@ -10,7 +10,9 @@ knowledge graph).
 
 - Design, planned vs done, what worked and what didn't: [`PLAN.md`](PLAN.md)
 - Draft report: [`results/REPORT.md`](results/REPORT.md); result tables: [`results/report.md`](results/report.md)
-- Compact version in one notebook: [`notebooks/offgrid_triage_poc.ipynb`](notebooks/offgrid_triage_poc.ipynb)
+- Compact version in one notebook: [`notebooks/offgrid_triage_poc.ipynb`](notebooks/offgrid_triage_poc.ipynb) —
+  runnable pipeline **and** report/tutorial (abstract, introduction, related work with 32 references,
+  research question, background for every method, results, discussion, limitations)
 
 ## Requirements
 
@@ -53,7 +55,8 @@ conda activate hrp-kg
 jupyter lab notebooks/offgrid_triage_poc.ipynb
 ```
 The notebook checks packages, Ollama models, Neo4j and raw data first and stops if something is
-missing. It **clears the Neo4j graph** (Community edition has one database); rebuild the full
+missing. It runs in about 9 minutes on a laptop with an RTX 4070 (8 GB), on a subset: 6 hikers,
+8 IFRC topics, 3 painkillers, 9 test vignettes. It **clears the Neo4j graph** (Community edition has one database); rebuild the full
 graph afterwards with `python src/m4_build_graph.py`.
 
 ## Results in one paragraph
